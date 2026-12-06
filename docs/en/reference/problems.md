@@ -53,9 +53,9 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `The moving platform in '...' runs out of the room.` | The platform's run takes it past the room's border. | Shorten **Run X** or **Run Y**. |
 | `Run mode is on, but no room is marked as a run template.` | Run mode has no rooms to make floors from. | Tick rooms on the [Run](../studio/run.md) page, or turn Run mode off. |
 | `No run template opens on both sides, so no floor can be longer than two rooms.` | No marked room has open doorways on its left and right. | Mark rooms that open on both sides. |
-| `No run template opens to the right, so a floor cannot start.` | No marked room can be a floor's first room. | Mark a room with an open doorway on its right side. |
-| `No run template opens to the left, so a floor cannot end.` | No marked room can be a floor's last room. | Mark a room with an open doorway on its left side. |
-| `Run upgrade '...' has a missing or repeated id.` | Two upgrades share an id, or one has none, so the profile cannot tell them apart. | Give each upgrade its own id on the Run page. |
+| `No run template opens to the right, so no floor has a first room.` | No marked room can be a floor's first room. | Mark a room with an open doorway on its right side. |
+| `No run template opens to the left, so no floor has a last room.` | No marked room can be a floor's last room. | Mark a room with an open doorway on its left side. |
+| `Run upgrade '...' has a missing or repeated id.` | Two upgrades share an id, or one has none, so the profile mixes them up. | Give each upgrade its own id on the Run page. |
 | `Run upgrade '...' names an unknown ability '...'.` | An Ability upgrade names no ability the game knows. | Pick the ability in the upgrade's row. |
 | `Run upgrade '...' names gear '...' that is not in the world's gear.` | A Gear upgrade names a piece the gear list does not have. | Pick a piece in the upgrade's row. |
 
@@ -82,7 +82,7 @@ Run mode's errors keep **RUN** off the title screen and disable **▶ Play Test 
 | `The chest in '...' is in a room the new-game route never reaches.` | The chest's room is not on any path a new game can walk. | Link the room, or move the chest to a room the hero reaches. |
 | `The merchant in '...' is in a room the new-game route never reaches.` | As above, for a merchant. | Link the room, or move the merchant. |
 | `The red key in '...' opens nothing: there is no red door.` | A key has no locked door of its colour. | Place a **Locked door** of that colour, or remove the key. |
-| `The red door in '...' is 2 tiles tall; it needs 4 open tiles above its floor to close the way.` | Rock, a ledge or spikes stop the door before it is 4 tiles tall, so the hero may jump over it. The same message names an iron door by its id. | Give the door a gap of 4 open tiles above its floor. |
+| `The red door in '...' is 2 tiles tall; it needs 4 open tiles above its floor to close the way.` | Rock, a ledge or spikes stop the door before it is 4 tiles tall, so the hero can jump over it. The same message names an iron door by its id. | Give the door a gap of 4 open tiles above its floor. |
 | `The moving platform in '...' runs through rock.` | Rock lies on the platform's path. | Clear the path or change **Run X** and **Run Y**. |
 | `The crumbling platform in '...' needs three open tiles under its top.` | There is too little room under the platform for the hero to fall. | Open the tiles under it, or move it. |
 | `A gear item has no id, so a save can never remember it.` | A piece in the gear list has an empty id. | Type an **Id** on the Gear page. |

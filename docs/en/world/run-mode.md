@@ -48,7 +48,7 @@ The line at the bottom left shows the floor, the souls of this run and the seed.
 
 "Open doorway" means the same test the Map page uses: the two tiles of wall the doorway opens must lead to tiles that are not rock or spikes, with no object in the way.
 
-When a room is copied, the story's things stay behind: the Player Start, save stones, relics, the Ending Altar, keys, locked doors, levers and iron doors. Enemies, torches, platforms, upgrades, chests and merchants come along. Each enemy appears by the floor's **Enemies** share and may turn elite by its **Elites** chance. A chest holds a random piece of gear half the time, otherwise gold.
+When a room is copied, the story's things stay behind: the Player Start, save stones, relics, the Ending Altar, keys, locked doors, levers and iron doors. Enemies, torches, platforms, upgrades, chests and merchants come along. Each enemy appears by the floor's **Enemies** share and can turn elite by its **Elites** chance. A chest holds a random piece of gear half the time, otherwise gold.
 
 !!! tip
     Rooms the story already crosses from left to right make good templates: you know they can be crossed. Runs give the hero the **start abilities** you set, so a room that needs an ability the run does not give can trap the hero.

@@ -1,6 +1,6 @@
 # Run
 
-The Run page sets up [Run mode](../world/run-mode.md): which rooms runs may copy, the floors, what a run starts with, the souls, and the upgrades souls buy. It also shows the floors a seed makes and starts a run as a play test.
+The Run page sets up [Run mode](../world/run-mode.md): which rooms runs copy, the floors, what a run starts with, the souls, and the upgrades souls buy. It also shows the floors a seed makes and starts a run as a play test.
 
 ## What you need
 
@@ -22,7 +22,7 @@ One row per room of the world.
 
 | Column | What it shows |
 |---|---|
-| Tick box | Runs may copy this room. The same switch is **Run template** in the Room page's side panel. |
+| Tick box | Runs can copy this room. The same switch is **Run template** in the Room page's side panel. |
 | Room | The room's name. Click it to open the room on the Room page. |
 | Size | Screens across × down. |
 | Doorways | `◀` an open doorway on the left side, `▶` on the right side; `boss` when the room holds a boss. |
@@ -74,7 +74,7 @@ The preview draws the floor's rooms as boxes in the floor's biome colour, each w
 ## Workflow
 
 1. Tick **Run mode on**.
-2. Tick the rooms runs may use, or press **Tick rooms open on both sides**.
+2. Tick the rooms runs can use, or press **Tick rooms open on both sides**.
 3. Set the floors, the start and the upgrades.
 4. Step through a few seeds and floors in the preview.
 5. Press **▶ Play Test Run**.

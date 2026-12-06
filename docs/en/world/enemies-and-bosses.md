@@ -35,7 +35,7 @@ Touching any enemy costs the hero one heart. Enemies come back each time the her
 | Spitter | `Spitter` | 3 | Stands still and spits a bolt along a clear line at a hero within 11 tiles across and 4 tiles up or down. A sword hit sends the bolt back at the enemies. |
 | Shield | `ShieldKnight` | 6 | Blocks hits from the side it faces and answers with a shield bash. Hit it from behind, or from above with the down slam. |
 | Archer | `BoneArcher` | 3 | Keeps its distance. It draws for 0.7 seconds, then shoots an arrow in an arc that lands on the hero, from up to 13 tiles away. It backs off when the hero comes within 3.5 tiles. Guard stops an arrow; a parry sends it back. |
-| Wisp | `LanternWisp` | 2 | Floats through walls toward a hero within 14 tiles. Close up it flares for half a second, then dashes at the hero. A hit scatters it for 1.3 seconds: it cannot hurt or be hit until it gathers again. |
+| Wisp | `LanternWisp` | 2 | Floats through walls toward a hero within 14 tiles. Close up it flares for half a second, then dashes at the hero. A hit scatters it for 1.3 seconds: it neither hurts nor takes hits until it gathers again. |
 | Leaper | `BogLeaper` | 4 | Lurks low. When the hero comes within 7 tiles it coils for a moment, then springs in an arc at the hero. After it lands it sits stunned for 0.9 seconds: that is the time to hit it. |
 
 ## Gate Warden (Boss)
