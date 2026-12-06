@@ -61,6 +61,7 @@ Units are tiles (one tile is 16 pixels) and seconds. Speeds are tiles per second
 | Attack Damage | 1 | Damage of one sword hit. The third hit of the combo deals double. |
 | Hit Stop | 0.06 | Freeze on a normal hit (seconds). |
 | Finisher Hit Stop | 0.11 | Freeze on the third hit of the combo (seconds). |
+| Number Every Hit | off | Show a damage number over the enemy for every hit. Off: only the third hit of the combo and the down strike show one. |
 | Enemy Knockback | 7 | Knockback given to enemies. The finisher and the down slam push harder. |
 | Recoil | 4 | Push back on the hero after a hit on the ground (tiles/s). |
 
