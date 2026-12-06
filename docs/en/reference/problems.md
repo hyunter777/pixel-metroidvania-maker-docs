@@ -1,0 +1,82 @@
+# Problems list
+
+The Studio checks the world after every change and lists each mistake it finds. This page gives every error and warning message, what it means and how to fix it.
+
+## What you need
+
+- A world open in the Studio (`Tools > Pixel Metroidvania Maker > Studio`).
+
+## Where it is
+
+- The Problems list is in the side panel and, in full, on the [Check](../studio/check.md) page.
+- The status line at the bottom of the Studio shows the counts; clicking it opens the Check page.
+- Code: `Assets/PixelMetroidvania/Runtime/Data/WorldCheck.cs`.
+
+## Reading the list
+
+| Part | Meaning |
+|---|---|
+| `Problems: none — ready to play.` | The world has no errors and no warnings. |
+| `Problems: 1 error(s), 2 warning(s)` | The counts of each level. |
+| Red error icon | Something is broken: the world loads, but a part of it does not work. **▶ Play from Start** asks "The world has errors (see Problems). Play anyway?" |
+| Yellow warning icon | The world plays, but a rule of good design is broken. |
+| Click a line | A doorway problem shows the doorway on the map; an object problem opens the room and picks the object; a room problem opens the room. The place blinks yellow. A line about the whole world has no place to show. |
+
+In the messages below, `'...'` stands for a room name, `<Kind>` for an object kind such as `DashRelic` or `Warden` (see [Tiles and objects](tiles-and-objects.md)), and `X` for an ability name: Dash, Double Jump, Wall Jump or Down Slam.
+
+## Errors
+
+| Message | Meaning | Fix |
+|---|---|---|
+| `No world.` | The Studio has no world asset to check. | Pick a world asset or press **New World**. |
+| `The world has no rooms.` | The world asset holds no room. | Add a room with **Add Room** on the Map page. |
+| `No start room is set.` | The world's start room id names no room, for example after the start room was removed by hand. | Select a room and press **Make start room** in the side panel, pick **Start room** on the Settings page, or place a **Start** object. |
+| `Room '...' has a missing or repeated id.` | A room has an empty id or the same id as another room. Doorways, saves and the start room find rooms by id. | Press **Show World File** on the Settings page and give the room a unique `id` in the Inspector, or delete the copy. |
+| `Room '...' has no size.` | The room is zero screens wide or tall. | Set **Width** and **Height** in the side panel (1 or more). |
+| `Rooms '...' and '...' overlap.` | Two rooms cover the same cell. | Click the problem and move one room to free cells with **Select / Move**. |
+| `<Kind> in '...' is outside the room.` | An object sits past the room's border. | Click the problem, then move the object inside the room with its **X** and **Y** fields, or delete it. |
+| `<Kind> in '...' has no id, so the save does not remember it.` | A relic, boss or heart vessel has no save id, so the save has no way to mark it as taken or beaten. | Delete it and place it again with the palette (the palette gives it an id), or type a unique id in the Inspector. |
+| `Room '...' is behind a X gate, but the X relic is out of reach before it.` | The only way into the room passes an `X` gate, and the relic that opens it lies beyond that gate. | Move the relic in front of the gate, or add a path to the relic that does not pass the gate. |
+| `Room '...' is behind a X gate, but the X relic is out of reach before it (it is inside).` | As above, and the relic sits in that same room. | Move the relic out of the room, in front of the gate. |
+
+## Warnings
+
+| Message | Meaning | Fix |
+|---|---|---|
+| `The start room has no Player Start; the player appears in its middle.` | A new game starts in the start room, but no Player Start marks the spot. The hero appears at the room's save stone, or else on open floor near the middle. | Place a **Start** object where the hero begins. |
+| `A doorway is listed twice.` | Two doorway entries share one border. | Click the border with **Link / Gate** until no marker is left, then click it once more to add one doorway. |
+| `A doorway leads to an empty cell (x, y).` | One side of the doorway has no room, for example after a room was removed by hand. The cell is given in map cells. | Add a room on that cell with **Add Room**, or move the room one cell and back with **Select / Move** (a move drops doorways that lead out of the moved rooms) and link its real neighbours again. |
+| `A doorway sits inside room '...' and does nothing.` | Both cells of the doorway belong to the same room, for example after rooms were joined by hand. | Change the room's **Width** or **Height** and back: a resize removes doorways between the room's own cells. |
+| `<Kind> in '...' is buried in rock at x,y.` | The object stands on a Rock tile, so the hero never reaches it. Torches and Flyers are not checked. | Erase the rock at that tile, or move the object to an open tile. |
+| `There is more than one Player Start; the one in the start room is used.` | The world holds several Player Start objects. | Remove the extra **Start** objects. Placing one with the palette removes the others. |
+| `There is no save point.` | The world has no save stone. A fall then sends the hero back to the start of the game. | Place at least one **Save** object. |
+| `There is no boss.` | The world has no Gate Warden or Cinder Harrier. | Place **Boss** or **Boss 2** in a wide room. |
+| `There are two X relics; the second does nothing.` | Two relics grant the same ability. | Keep one relic per ability. |
+| `A X gate has no X relic anywhere in the world.` | A gate needs an ability that no relic in the world grants. | Place the relic that opens it, or set the doorway back to a plain doorway with **Link / Gate**. |
+| `Room '...' has no doorway path from the start room.` | No chain of doorways leads from the start room to this room, even with every ability. | Link the room to a room the hero reaches. |
+
+## Workflow
+
+1. Open the **Check** page.
+2. Fix the errors first, from the top of the list.
+3. Click each line to see the place, then use the fix in the tables above.
+4. Fix or accept each warning.
+5. Read the route line: it counts every room when no doorway or relic is missing.
+
+## Figure
+
+![The Problems list on the Check page](../../assets/ref-problems.png)
+The Problems list on the Check page, with two rooms that no doorway reaches.
+
+## Check your result
+
+- The list reads `Problems: none — ready to play.`
+- **▶ Play from Start** starts without the errors dialog.
+
+## Related pages
+
+- [Check](../studio/check.md)
+- [Map](../studio/map.md)
+- [Abilities and gates](../world/abilities-and-gates.md)
+- [Rooms and doorways](../world/rooms-and-doorways.md)
+- [Tiles and objects](tiles-and-objects.md)

@@ -1,0 +1,10 @@
+# Derived from 1122.pixel-quest-maker-docs/.gitignore
+site/
+.build/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.log
+bin/
+obj/

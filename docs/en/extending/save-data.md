@@ -1,0 +1,87 @@
+# Save data
+
+The game saves each slot as a plain JSON file. This page describes the file, its version number, the ids it stores, the backup copy, and how to add a field without breaking older saves.
+
+## What you need
+
+- Nothing for reading save files: any text editor opens them.
+- A code editor for adding a field.
+
+## Where it is
+
+- Code: `Runtime/Game/SaveSystem.cs` holds `SaveData`, `SlotInfo` and `SaveSystem`.
+- Folder: `Application.persistentDataPath/PixelMetroidvania`. On Windows this is `%USERPROFILE%\AppData\LocalLow\<company>\<product>\PixelMetroidvania`.
+- The Studio's **Settings** page has an **Open Save Folder** button that opens this folder.
+
+| File | Content |
+| --- | --- |
+| `slot0.json`, `slot1.json`, `slot2.json` | The three slots of the title menu (`SaveSystem.SlotCount` is 3). |
+| `slot0.json.bak`, ... | The previous version of each slot. |
+| `slot9.json` | The scratch slot of Studio play tests. The menu never shows it, and each play test starts it fresh. |
+| `settings.json` | Player settings: volumes, screen size, screen shake, hit stop and key binds. |
+
+## Fields of `SaveData`
+
+| Field | Meaning |
+| --- | --- |
+| `version` | Format version of the file. The current version is 2. |
+| `worldTitle` | Title of the world the slot belongs to. |
+| `roomId`, `x`, `y`, `facing` | Where the hero stands and which way the hero faces. |
+| `maxHealth`, `health` | Hearts owned and hearts filled. |
+| `abilities` | Owned abilities, by name (for example `"Dash"`). |
+| `openedGates` | Opened gates, by doorway key: cell x, cell y and direction, for example `"3_1_Right"`. |
+| `taken` | Collected relics and heart vessels, by save id. |
+| `defeated` | Beaten bosses, by save id. |
+| `visitedCells` | Map cells the hero has entered, for the map screen. |
+| `playSeconds`, `savedUtc` | Total play time and the time the slot was written (ISO 8601). |
+| `playTime`, `savedAt` | Older fields, kept for compatibility. |
+
+### Save ids
+
+An object's save id is the id the Studio gave it when you placed it, such as `relic_dash_room3`, `boss_room5`, `heart_room7` or `save_room2`. An object without an id uses the room id and its index in the room, such as `room3_4`. Because those index ids change when objects are added or removed, the Check page reports an error for a relic, boss or heart vessel without its own id.
+
+## Versions and safety
+
+- **Version.** `SaveData.CurrentVersion` is 2. A file without a `version` key counts as version 1.
+- **Upgrade.** `Migrate` upgrades an older file in memory when it is read, one version at a time. The step from version 1 to version 2 gave play time and the timestamp their own fields.
+- **Newer files.** A file with a version above the build's is refused and left untouched, so an older build does not wipe a newer save by reading it. The Console shows a warning with both version numbers, and the slot list shows the slot as BROKEN.
+- **Safe writes.** A save first writes `slotN.json.tmp`, copies the current file to `slotN.json.bak`, then puts the new file in place.
+- **Broken files.** A slot that does not parse falls back to its `.bak` copy, with a warning in the Console. The title menu shows an unreadable slot as BROKEN.
+
+The slot list on the title screen shows each slot's room, play time and completion percentage.
+
+## Workflow: add a field
+
+1. Add the field to `SaveData` with a default that suits old files.
+2. Raise `CurrentVersion` by one.
+3. Add a `case` for the previous version to `Migrate` that fills the field for older files:
+
+    ```csharp
+    public const int CurrentVersion = 3;
+    public int deaths;                     // version 3
+
+    // in Migrate:
+    case 2:     // 2 -> 3: deaths start at zero
+        d.deaths = 0;
+        break;
+    ```
+
+Never rename or reuse a field name. The JSON stores fields by name, so an old file would lose the value without any message.
+
+## Figure
+
+![Save slot list on the title screen](../../assets/extend-save.png)
+The slot list on the title screen, with room, play time and completion for each slot.
+
+## Check your result
+
+1. Play the sample game, save at a save stone, and quit.
+2. Press **Open Save Folder** on the Studio's Settings page and open `slot0.json` (or the slot you used).
+3. The file shows `"version": 2`, your room id and the ids of what you collected.
+
+## Related pages
+
+- [Menus, saves and settings](../game/menus-and-saves.md)
+- [Save stones, hearts and relics](../world/pickups.md)
+- [Play Test page](../studio/play-test.md)
+- [Settings page](../studio/settings.md)

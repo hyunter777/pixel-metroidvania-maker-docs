@@ -1,0 +1,104 @@
+# Derived from 1122.pixel-quest-maker-docs/mkdocs.yml
+site_name: Pixel Metroidvania Maker
+site_description: User guides and reference manual for Pixel Metroidvania Maker.
+site_url: https://hyunter777.github.io/pixel-metroidvania-maker-docs/
+repo_url: https://github.com/hyunter777/pixel-metroidvania-maker-docs
+edit_uri: ''
+copyright: Copyright © FlyCat
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+  - navigation.sections
+  - navigation.top
+  - navigation.footer
+  - search.suggest
+  - search.highlight
+  - content.code.copy
+  - content.tabs.link
+  palette:
+  - scheme: slate
+    primary: indigo
+    accent: amber
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light mode
+  - scheme: default
+    primary: indigo
+    accent: amber
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+plugins:
+- search:
+    lang: en
+- i18n:
+    docs_structure: folder
+    languages:
+    - locale: en
+      name: English
+      default: true
+      build: true
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- tables
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.tabbed:
+    alternate_style: true
+- toc:
+    permalink: true
+nav:
+- Introduction:
+  - Welcome: index.md
+  - Feature overview: introduction/features.md
+  - Requirements: introduction/requirements.md
+- Getting started:
+  - Installation: getting-started/installation.md
+  - Sample game: getting-started/sample-game.md
+  - Controls: getting-started/controls.md
+  - First world in ten minutes: getting-started/first-world.md
+- Studio:
+  - Overview: studio/index.md
+  - Map: studio/map.md
+  - Room templates: studio/templates.md
+  - Room: studio/room.md
+  - Enemies: studio/enemies.md
+  - Check: studio/check.md
+  - Play Test: studio/play-test.md
+  - Settings: studio/settings.md
+  - Keys and mouse: studio/keys.md
+- World design:
+  - Rooms and doorways: world/rooms-and-doorways.md
+  - Abilities and gates: world/abilities-and-gates.md
+  - Save stones, hearts and relics: world/pickups.md
+  - Enemies and bosses: world/enemies-and-bosses.md
+  - Biomes: world/biomes.md
+- The game:
+  - Menus, saves and settings: game/menus-and-saves.md
+- Extending:
+  - Hero feel: extending/feel.md
+  - Boss numbers: extending/boss-numbers.md
+  - Replacing the art: extending/art.md
+  - Sounds and music: extending/sounds.md
+  - Adding an ability: extending/new-ability.md
+  - Adding an enemy: extending/new-enemy.md
+  - Save data: extending/save-data.md
+- Reference:
+  - Menus and assets: reference/menus.md
+  - Problems list: reference/problems.md
+  - Tiles and objects: reference/tiles-and-objects.md
+  - FAQ: reference/faq.md
+  - Troubleshooting: reference/troubleshooting.md
+  - Changelog: reference/changelog.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn
