@@ -32,6 +32,7 @@ The footer shows the keys for the screen, for example `ENTER SELECT   < > CHANGE
 | CONTINUE | Continues the slot saved most recently. Disabled when no slot has a readable save. |
 | NEW GAME | Opens the slot list. An empty or broken slot starts a new game at once; a used slot asks `OVERWRITE SLOT n?` with YES and NO. |
 | LOAD | Opens the slot list. Choosing a used slot continues it; an empty row does nothing. Disabled when every slot is empty. |
+| RUN | Opens the run menu: START RUN, SAME SEED, UPGRADES. Only in worlds with [Run mode](../world/run-mode.md) on. |
 | SETTINGS | Opens the settings menu. |
 | QUIT | Quits the game (in the Unity Editor, stops Play Mode). |
 
@@ -110,6 +111,8 @@ The keyboard keys can be rebound. Gamepad buttons are fixed: see [Controls](../g
 | `slot0.json`, `slot1.json`, `slot2.json` | The three slots (SLOT 1 to SLOT 3). |
 | `slot0.json.bak` (and so on) | The previous version of the slot, kept on every write. |
 | `slot9.json` | The scratch slot of Studio play tests. It never touches the three menu slots. |
+| `slot8.json` | The scratch slot a run plays in, removed when the run ends. |
+| `run_<world title>.json` | Run mode's souls, bought upgrades and records for one world. |
 | `settings.json` | Volumes, screen shake, hit stop, screen size and key binds. |
 
 All files are plain JSON in the folder `PixelMetroidvania` under Unity's `Application.persistentDataPath`.

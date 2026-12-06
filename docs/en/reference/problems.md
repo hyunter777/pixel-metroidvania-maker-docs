@@ -51,6 +51,16 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `The lever in '...' names no iron door.` | The lever's **Opens** is empty. | Pick an iron door in **Opens**. |
 | `The lever in '...' names '...', which is not an iron door.` | The lever names a door that was removed or is something else. | Pick an iron door in **Opens**. |
 | `The moving platform in '...' runs out of the room.` | The platform's run takes it past the room's border. | Shorten **Run X** or **Run Y**. |
+| `Run mode is on, but no room is marked as a run template.` | Run mode has no rooms to make floors from. | Tick rooms on the [Run](../studio/run.md) page, or turn Run mode off. |
+| `No run template opens on both sides, so no floor can be longer than two rooms.` | No marked room has open doorways on its left and right. | Mark rooms that open on both sides. |
+| `No run template opens to the right, so a floor cannot start.` | No marked room can be a floor's first room. | Mark a room with an open doorway on its right side. |
+| `No run template opens to the left, so a floor cannot end.` | No marked room can be a floor's last room. | Mark a room with an open doorway on its left side. |
+| `Run upgrade '...' has a missing or repeated id.` | Two upgrades share an id, or one has none, so the profile cannot tell them apart. | Give each upgrade its own id on the Run page. |
+| `Run upgrade '...' names an unknown ability '...'.` | An Ability upgrade names no ability the game knows. | Pick the ability in the upgrade's row. |
+| `Run upgrade '...' names gear '...' that is not in the world's gear.` | A Gear upgrade names a piece the gear list does not have. | Pick a piece in the upgrade's row. |
+
+
+Run mode's errors keep **RUN** off the title screen and disable **▶ Play Test Run**. The Check page lists them as warnings, so an unfinished Run mode never stops the story game.
 
 ## Warnings
 
@@ -77,6 +87,10 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `The crumbling platform in '...' needs three open tiles under its top.` | There is too little room under the platform for the hero to fall. | Open the tiles under it, or move it. |
 | `A gear item has no id, so a save can never remember it.` | A piece in the gear list has an empty id. | Type an **Id** on the Gear page. |
 | `Gear '...' can never be found: no chest holds it and no merchant sells it.` | A piece that no chest, merchant or starting weapon hands out. The Gear page shows it as **Never found**. | Put it in a chest or on a merchant's stock, or remove it. |
+| `Run template '...' opens only to the left; runs use it only as a floor's last room.` | The room has an open doorway on one side only (or only to the right: a first room). | Fine for an end room; open its other side to use it anywhere. |
+| `Run template '...' has no open doorway on its left or right side; runs never use it.` | The room opens only up or down, or not at all. A boss room needs its left side open. | Open a side doorway, or untick the room. |
+| `No boss room is a run template; the last floor ends at a way out instead of a boss.` | Runs have no boss to finish on. | Tick a boss room that opens on its left side. |
+| `Only N run templates open on both sides; floors of M rooms will repeat rooms.` | Long floors use some rooms twice. | Mark more rooms, or make floors shorter. |
 
 ## Workflow
 

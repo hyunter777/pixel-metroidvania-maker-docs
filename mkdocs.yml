@@ -68,6 +68,7 @@ nav:
   - Room: studio/room.md
   - Enemies: studio/enemies.md
   - Gear: studio/gear.md
+  - Run: studio/run.md
   - Check: studio/check.md
   - Play Test: studio/play-test.md
   - Settings: studio/settings.md
@@ -81,6 +82,7 @@ nav:
   - Enemies and bosses: world/enemies-and-bosses.md
   - Combat and gear: world/combat-and-gear.md
   - Keys, levers, platforms and fast travel: world/devices.md
+  - Run mode: world/run-mode.md
   - Biomes: world/biomes.md
 - The game:
   - Menus, saves and settings: game/menus-and-saves.md

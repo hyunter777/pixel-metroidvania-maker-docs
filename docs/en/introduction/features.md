@@ -16,6 +16,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Enemies | Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp, Bog Leaper |
 | Bosses | Gate Warden (ground, hammer, shockwaves, leap) and Cinder Harrier (air, dives, bolt volleys), each with a second phase; the room seals during the fight |
 | Pickups | Save stones (save, heal, respawn point), heart vessels (one more heart), sword shards (more sword damage), mana vessels (more mana), relics; mana and health orbs dropped by enemies |
+| Run mode | Runs made fresh from rooms marked as templates: floors of rooms side by side, a boss at the bottom, a fall ends the run; souls buy upgrades that last; seeds and records |
 | Ending | An Ending Altar that shows the ending screen with time, completion and credits, and marks the slot as cleared |
 | Map and completion | A map of visited rooms and a gear screen in the pause menu; a completion percentage per save |
 | Saves | Three slots with room, play time, completion, gold and gear; a backup of the last good save |
@@ -24,7 +25,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 
 ## The sample world
 
-30 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. See [Sample game](../getting-started/sample-game.md).
+30 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 
@@ -34,6 +35,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Room | Tiles, secret walls and objects (chests, merchants, elites included) with a preview in the game's own tiles |
 | Enemies | Enemy and boss cards; drops and gold per enemy; fight a boss at once; boss numbers |
 | Gear | Weapons, sub-weapons and charms with their numbers and prices; where each is found; each merchant's stock |
+| Run | Rooms used as run templates with their doorways, floors, start, souls, upgrades, a seed preview and a run play test |
 | Check | Problems, completion table, route, the secrets, shortcuts and ending table, and gear and gold |
 | Play Test | Abilities, hearts and spawn point for a test |
 | Settings | Title, ending text, credits, start room, biome of new rooms, skill and upgrade numbers, art and file shortcuts |

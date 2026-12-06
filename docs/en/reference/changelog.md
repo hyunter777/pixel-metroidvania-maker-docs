@@ -10,6 +10,28 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
 
+## Run set: Run mode
+
+The run set adds a second way to play every world: runs made fresh from rooms you mark, a few floors deep, with a boss at the bottom.
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| Runs | **RUN** on the title screen. Floors of template rooms laid side by side in the floor's biome; the way down in each floor's last room; a boss room at the bottom. |
+| Fall | A fall ends the run. Gold and gear go; souls stay. |
+| Souls and upgrades | Souls from enemies, elites, bosses and floors. Upgrades bought from RUN > UPGRADES: hearts, gold, mana, abilities, gear. |
+| Seeds and records | The seed shows in play and on the end screen; SAME SEED plays it again. Runs, wins, deepest floor and fastest win are kept. |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| Run page | Templates with their doorways, floors, start abilities and hearts, souls, upgrades, a seed preview of each floor, and **▶ Play Test Run**. |
+| Room page | **Run template** in the side panel. |
+| Check page | Run messages: no templates, rooms that open on one side only, no boss room, too few templates, unknown upgrades. |
+| Sample world | Sixteen run templates and three floors. |
+
 ## World set: new enemies, devices and backgrounds
 
 The world set adds three enemies, six world devices with fast travel between save stones, and new art for every area.

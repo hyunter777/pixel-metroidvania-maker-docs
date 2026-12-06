@@ -19,6 +19,7 @@ The game saves each slot as a plain JSON file. This page describes the file, its
 | `slot0.json.bak`, ... | The previous version of each slot. |
 | `slot9.json` | The scratch slot of Studio play tests. The menu never shows it, and each play test starts it fresh. |
 | `settings.json` | Player settings: volumes, screen size, screen shake, hit stop and key binds. |
+| `run_<world title>.json` | [Run mode](../world/run-mode.md)'s `RunProfile`: souls, bought upgrade ids, runs, wins, deepest floor, fastest win and last seed (version 1). An unreadable file starts a fresh profile. |
 
 ## Fields of `SaveData`
 
