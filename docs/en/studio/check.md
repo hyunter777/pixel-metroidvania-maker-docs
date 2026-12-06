@@ -1,6 +1,6 @@
 # Check
 
-The Check page tells you whether the world is ready to play: what a full run finds, the order a new game finds the abilities in, and every problem with a click that takes you to it.
+The Check page tells you whether the world is ready to play: what a full run finds, the order a new game finds the abilities in, the secrets and the ending, and every problem with a click that takes you to it.
 
 ## What you need
 
@@ -12,12 +12,13 @@ The Check page tells you whether the world is ready to play: what a full run fin
 
 ## What a full run finds
 
-A table of rooms, relics, hearts and bosses with their count, the points each one is worth and their share of the 100% a save shows.
+A table of rooms, relics, hearts, upgrades and bosses with their count, the points each one is worth and their share of the 100% a save shows.
 
 | Kind | Points each |
 |---|---|
 | Room | 1 |
 | Heart vessel | 2 |
+| Upgrade (sword shard or mana vessel) | 2 |
 | Relic | 3 |
 | Boss | 4 |
 
@@ -25,7 +26,20 @@ The line under the table says what one of each is worth in this world. A save re
 
 ## Route
 
-The order a new game finds the abilities in, walking only through rooms it can already reach, for example `25/25 rooms, 4 abilities: Dash > DoubleJump > WallJump > Slam`. Fewer reachable rooms than rooms in the world means a doorway is missing or a relic is locked behind its own gate.
+The order a new game finds the abilities in, walking only through rooms it can already reach, for example `29/29 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`. Fewer reachable rooms than rooms in the world means a doorway is missing or a relic is locked behind its own gate.
+
+## Secrets, shortcuts and the ending
+
+| Row | What it shows |
+|---|---|
+| **Secret walls** | How many secret walls the world holds |
+| **Shortcut doors** | How many doorways hold a shortcut door |
+| **Rune seals** | How many doorways only the Spirit Bolt opens |
+| **Sword shards** | How many are placed; hover to read the damage each adds |
+| **Mana vessels** | How many are placed; hover to read the mana each adds |
+| **Ending altar** | `reachable` when a new game walks to it, `NOT reachable` when no route from the start leads to it, `none` when the world has no altar |
+
+With a reachable altar, a line under the table reminds you that the check only tests whether the altar is reachable. To make it the last stop, place it behind the bosses or the last gate. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md).
 
 ## Problems
 
@@ -62,3 +76,4 @@ The page shows `Problems: none — ready to play.` and the route reaches every r
 - [Problems list](../reference/problems.md)
 - [Abilities and gates](../world/abilities-and-gates.md)
 - [Save stones, hearts and relics](../world/pickups.md)
+- [Secrets, shortcuts and the ending](../world/secrets-and-ending.md)

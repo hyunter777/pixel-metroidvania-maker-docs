@@ -1,6 +1,6 @@
 # Enemies
 
-The Enemies page lists every enemy kind and both bosses with what they do and where they are in the world. From a boss card you start a fight at once and change the boss numbers.
+The Enemies page lists every enemy kind and both bosses with what they do and where they are in the world. Under each enemy you set what it drops. From a boss card you start a fight at once and change the boss numbers.
 
 ## What you need
 
@@ -22,9 +22,20 @@ One card for each of the five enemies: Crawler, Flyer, Brute, Spitter and Shield
 | Count | How many are placed and in how many rooms, or **Not in this world** |
 | **Show** | Opens the next room that holds this enemy on the Room page and picks it. Press again for the next one (**Show 1/6**, **Show 2/6** …) |
 
+## Drops
+
+A **Drops** row sits under each enemy card.
+
+| Slider | What it sets |
+|---|---|
+| **Mana orbs** | Mana orbs the enemy leaves when it is beaten, 0 to 6 |
+| **Health orb** | The chance that it also leaves a health orb, 0% to 100% |
+
+A change is saved in `Assets/PixelMetroidvania/Data/FeelSettings.asset` at once and applies to every world in the project. The shipped values are listed in [Skills, mana and upgrades](../world/skills-and-upgrades.md#enemy-drops).
+
 ## Boss cards
 
-One card each for the Gate Warden and the Cinder Harrier.
+One card each for the Gate Warden and the Cinder Harrier. The line under the name ends with `drops 6 mana orbs and a health orb`: a boss always leaves the same.
 
 | Part | What it does |
 |---|---|
@@ -54,3 +65,4 @@ The Enemies page of the sample world.
 - [Enemies and bosses](../world/enemies-and-bosses.md)
 - [Boss numbers](../extending/boss-numbers.md)
 - [Play Test](play-test.md)
+- [Skills, mana and upgrades](../world/skills-and-upgrades.md)

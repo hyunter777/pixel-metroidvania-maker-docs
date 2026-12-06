@@ -50,7 +50,7 @@ Open the Enemies page and unfold **Numbers** under the boss card. Change health,
 
 ### How is the completion percentage worked out?
 
-Each room visited counts 1, each relic 3, each heart vessel 2 and each boss 4. The percentage is the share of the world's total; it reads 100% only when everything is found. See [Save stones, hearts and relics](../world/pickups.md).
+Each room visited counts 1, each relic 3, each heart vessel, sword shard or mana vessel 2 and each boss 4. The percentage is the share of the world's total; it reads 100% only when everything is found. See [Save stones, hearts and relics](../world/pickups.md).
 
 ### Can I use my own art and sounds?
 

@@ -1,6 +1,6 @@
 # Map
 
-The Map page shows the whole world as a grid of screens. Here you add rooms, move them, link them with doorways and choose which ability opens each doorway.
+The Map page shows the whole world as a grid of screens. Here you add rooms, move them, link them with doorways, choose which ability opens each doorway, and set shortcut doors.
 
 ## What you need
 
@@ -22,7 +22,8 @@ One cell is one screen of the game: 40 tiles across and 23 tiles down. A room co
 | `☠` | The room has a boss |
 | Gold outline | A picked room |
 | Red outline | A room with an error |
-| Small square on a border | A doorway; its colour shows the gate (legend at the bottom: Doorway, Dash gate, Air gate, Claw gate, Strike gate) |
+| Small square on a border | A doorway; its colour shows the gate (legend at the bottom: Doorway, Dash gate, Air gate, Claw gate, Strike gate, Rune gate, Shortcut) |
+| Bright bar on a shortcut marker | The side the shortcut door opens from |
 
 Each room shows a small picture of its tiles. When a room is too small for its name, hover over it to read the whole name.
 
@@ -41,9 +42,9 @@ Each room shows a small picture of its tiles. When a room is too small for its n
 |---|---|
 | **Select / Move** | Click a room to pick it. `Shift` + click adds or removes a room from the picked group. Drag on empty space to pick every room inside the box. Drag a picked room to move the whole group. Double-click a room to open it on the Room page |
 | **Add Room** | Shows the [template list](templates.md) on the left. Click an empty cell to place the picked template there |
-| **Link / Gate** | Click near the border between two rooms. Each click moves that doorway one step: doorway, Dash gate, Air gate, Claw gate, Strike gate (floor and ceiling doorways only), no doorway |
+| **Link / Gate** | Click near the border between two rooms. Each click moves that doorway one step: doorway, Dash gate, Air gate, Claw gate, then Strike gate (floor and ceiling doorways) or Rune gate (side doorways), shortcut door opening from the left or the room below, shortcut door opening from the right or the room above, no doorway |
 
-The line next to the tools repeats what the current tool does.
+The line next to the tools repeats what the current tool does. After each click with **Link / Gate**, a short note names the new state, for example `Rune gate` or `Shortcut door (opens from the left)`. Hover over a doorway marker to read the same name.
 
 ## Moving and deleting rooms
 
@@ -69,7 +70,7 @@ With several rooms picked, the panel shows their count, **Delete n rooms** and *
 
 1. Choose **Add Room**, pick a template and click an empty cell next to a room.
 2. Choose **Select / Move** and drag the new room where you want it.
-3. Choose **Link / Gate** and click the border between two rooms until the gate you want shows.
+3. Choose **Link / Gate** and click the border between two rooms until the gate or shortcut door you want shows.
 4. Press `F` to see the whole world.
 
 ## Figure
@@ -87,4 +88,5 @@ The Check page and the status line show `Route:` with every room reachable.
 - [Room templates](templates.md)
 - [Rooms and doorways](../world/rooms-and-doorways.md)
 - [Abilities and gates](../world/abilities-and-gates.md)
+- [Secrets, shortcuts and the ending](../world/secrets-and-ending.md)
 - [Keys and mouse](keys.md)

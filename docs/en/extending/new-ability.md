@@ -1,11 +1,11 @@
 # Adding an ability
 
-A new ability is a code change: one value in the `Ability` enum, the relic that grants it, the gate it opens and the move itself. This page lists every place in the code that knows the four shipped abilities, in the order to change them.
+A new ability is a code change: one value in the `Ability` enum, the relic that grants it, the gate it opens and the move itself. This page lists every place in the code that knows the five shipped abilities, in the order to change them.
 
 ## What you need
 
 - A code editor and basic C# knowledge.
-- The four shipped abilities as models: Dash, Double Jump (Air relic), Wall Jump (Claw relic) and Down Slam (Strike relic).
+- The five shipped abilities as models: Dash, Double Jump (Air relic), Wall Jump (Claw relic), Down Slam (Strike relic) and Spirit Bolt (Bolt relic).
 - A gate tile and a relic sprite for the new ability, at 16 pixels per tile.
 
 ## Where it is
@@ -17,6 +17,7 @@ A new ability is a code change: one value in the `Ability` enum, the relic that 
 | `Runtime/Data/ArtSet.cs`, `Editor/KitArt.cs` | Sprite slots and the importer that fills them. |
 | `Runtime/Game/RoomView.cs` | `RoomView.GateSprite`: the closed-gate tile for each ability. |
 | `Runtime/Game/Player.cs` | The moves and the gate breaking. |
+| `Runtime/Game/GameSkills.cs` | The Spirit Bolt in flight (`SpiritShot`), which breaks rune seals. |
 | `Runtime/Game/MetroidvaniaGame.cs` | Relic spawning in `LoadRoom`, the unlock message in `OnRelic`, gate lights. |
 | `Editor/Studio.cs`, `Editor/StudioRoom.cs`, `Editor/StudioMap.cs`, `Editor/StudioMenus.cs` | Brush, palette group, gate cycle and colour, play test choices. |
 
@@ -30,8 +31,8 @@ A new ability is a code change: one value in the `Ability` enum, the relic that 
 1. In `Runtime/Data/WorldData.cs`, append the ability to `Ability` and its relic to the end of `EntityKind`:
 
     ```csharp
-    public enum Ability { None = 0, Dash = 1, DoubleJump = 2, WallJump = 3, Slam = 4, Glide = 5 }
-    // EntityKind: ..., Harrier, HeartVessel, GlideRelic }
+    public enum Ability { None = 0, Dash = 1, DoubleJump = 2, WallJump = 3, Slam = 4, Bolt = 5, Glide = 6 }
+    // EntityKind: ..., HeartVessel, BoltRelic, SwordShard, ManaVessel, EndingAltar, GlideRelic }
     ```
 
 2. In `Runtime/Data/Abilities.cs`, add it to `All`, and add a `case` to `RelicAbility`, `RelicFor`, `Label` and `RelicIdBase`:
@@ -47,10 +48,10 @@ A new ability is a code change: one value in the `Ability` enum, the relic that 
 4. Teach the Studio about it:
     - Add a brush to the `Brushes` table in `Editor/Studio.cs`, with a label such as `"Glide relic"`, `entity = true`, the new kind and a colour.
     - Add that label to the `"Relics"` group of `PaletteGroups` in `Editor/StudioRoom.cs`, so it shows on the Room page.
-    - Add a step to the gate cycle in `ClickLink` (`Editor/StudioMap.cs`) and the ability's colour to `GateColors` in the same file. Every gate ability needs an entry in `GateColors`.
+    - Add a step to the gate cycle in `ClickLink` (`Editor/StudioMap.cs`) and the ability's colour to `GateColors` in the same file. Every gate ability needs an entry in `GateColors`. The cycle ends with the shortcut door steps; put the new gate before them. The Strike gate step shows how to offer a gate only in floor and ceiling doorways, and the Rune gate step only in side doorways.
     - Add its short name to `GateLabel` in `Editor/Studio.cs`, and its sprite to `EntitySprite`.
     - Add it to `TestOrder` and `TestNames` in `Editor/StudioMenus.cs`, so the Play Test page can give it.
-5. Teach the hero the move in `Runtime/Game/Player.cs`. Check `Has(Ability.Glide)` where the move starts. To break the gate, call `game.BreakGate(gate)` when the move meets a gate of this ability: the dash and the slam break their gate on contact during the move, and `TouchSeals` breaks wind and thorn seals when a hero who owns the ability touches them.
+5. Teach the hero the move in `Runtime/Game/Player.cs`. Check `Has(Ability.Glide)` where the move starts. To break the gate, call `game.BreakGate(gate)` when the move meets a gate of this ability: the dash and the slam break their gate on contact during the move, `TouchSeals` breaks wind and thorn seals when a hero who owns the ability touches them, and a flying `SpiritShot` breaks a rune seal it meets.
 6. In `Runtime/Game/MetroidvaniaGame.cs`:
     - Add the relic kind to the relic `case`s in `LoadRoom`, so the relic appears in its room.
     - Add a `case` to the unlock message switch in `OnRelic`. Without it the pickup shows the Dash message.

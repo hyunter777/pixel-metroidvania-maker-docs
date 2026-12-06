@@ -9,7 +9,7 @@ The Studio and the game, working on the same world.
 ## The loop
 
 1. Lay out rooms on the [Map](studio/map.md), starting from [room templates](studio/templates.md).
-2. Shape each [Room](studio/room.md): rock, ledges, spikes, save stones, enemies, bosses and relics.
+2. Shape each [Room](studio/room.md): rock, ledges, spikes, secret walls, save stones, upgrades, enemies, bosses, relics and the Ending Altar.
 3. Lock doorways behind [abilities](world/abilities-and-gates.md) so the world opens up as the hero grows.
 4. Read the [Check](studio/check.md) page: problems, completion and the route a new game takes.
 5. Press **▶ Play from Start** and play it.

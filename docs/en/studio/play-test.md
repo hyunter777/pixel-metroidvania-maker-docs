@@ -14,7 +14,7 @@ The Play Test page sets what the hero has when you test one room: abilities, hea
 
 | Setting | What it does |
 |---|---|
-| Abilities the hero has | Dash, Double jump, Wall jump, Down strike. **All** and **None** set every box |
+| Abilities the hero has | Dash, Double jump, Wall jump, Down strike, Spirit bolt. **All** and **None** set every box |
 | Hearts | **The normal number** (from the hero feel settings), or any number from 1 to 10 |
 | Where the hero appears | **At the room's Player Start (or its save stone)** or **At the room's save stone (or its Player Start)**. A room with neither puts the hero on open floor near the middle, or by the wall away from a boss |
 

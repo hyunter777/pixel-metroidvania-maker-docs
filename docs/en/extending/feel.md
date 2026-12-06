@@ -1,6 +1,6 @@
 # Hero feel
 
-The hero's movement, attacks and damage come from one asset of numbers, `FeelSettings`. This page lists every group and field, its unit and its shipped value, so you can tune the hero without code.
+The hero's movement, attacks, mana, skills, enemy drops and damage come from one asset of numbers, `FeelSettings`. This page lists every group and field, its unit and its shipped value, so you can tune the hero without code.
 
 ## What you need
 
@@ -58,12 +58,53 @@ Units are tiles (one tile is 16 pixels) and seconds. Speeds are tiles per second
 | --- | --- | --- |
 | Combo Window | 0.28 | Seconds in which the next press continues the combo. |
 | Attack Lunge | 3 | Forward push of a swing on the ground (tiles/s). The second and third hits push further. |
-| Attack Damage | 1 | Damage of one sword hit. The third hit of the combo deals double. |
+| Attack Damage | 1 | Damage of one sword hit before sword shards. The third hit of the combo deals double. |
 | Hit Stop | 0.06 | Freeze on a normal hit (seconds). |
 | Finisher Hit Stop | 0.11 | Freeze on the third hit of the combo (seconds). |
 | Number Every Hit | off | Show a damage number over the enemy for every hit. Off: only the third hit of the combo and the down strike show one. |
 | Enemy Knockback | 7 | Knockback given to enemies. The finisher and the down slam push harder. |
 | Recoil | 4 | Push back on the hero after a hit on the ground (tiles/s). |
+| Up Slash | on | Up + Attack swings over the head, on the ground and in the air. |
+| Shard Damage | 1 | Extra sword damage per sword shard picked up. |
+
+### Mana
+
+| Field | Shipped value | What it does |
+| --- | --- | --- |
+| Max Mana | 6 | Mana pips a new game has room for. |
+| Mana Per Vessel | 2 | Pips each mana vessel adds. |
+| Mana Per Hit | 1 | Mana gained per sword hit on an enemy, and per enemy hit by a down slam. |
+| Mana Per Finisher | 2 | Mana gained by the third hit of the combo. |
+| Mana Per Orb | 1 | Mana a mana orb gives back. |
+
+### Heal
+
+| Field | Shipped value | What it does |
+| --- | --- | --- |
+| Heal Time | 0.8 | Seconds the heal key is held for one heal. A hit stops it. |
+| Heal Cost | 3 | Mana spent per heal. |
+| Heal Amount | 1 | Hearts given back per heal. |
+
+### Spirit Bolt
+
+| Field | Shipped value | What it does |
+| --- | --- | --- |
+| Bolt Cost | 2 | Mana spent per bolt. |
+| Bolt Damage | 2 | Damage of one bolt. |
+| Bolt Speed | 18 | Speed of the bolt (tiles/s). |
+| Bolt Life | 0.9 | Seconds the bolt flies before it fades. |
+| Bolt Cooldown | 0.3 | Shortest time between two bolts (seconds). |
+
+### Drops
+
+| Field | Shipped value | What it does |
+| --- | --- | --- |
+| Mana Orbs Per Kill | 2 | Mana orbs an enemy drops when its kind is not in the **Drops** list. |
+| Health Orb Chance | 0.2 | Chance (0 to 1) of a health orb for a kind not in the **Drops** list. |
+| Drops | 5 entries | One entry per enemy kind: **Kind**, **Mana Orbs** and **Health Chance**. Shipped: Crawler 1 and 0.15, Flyer 1 and 0.15, Spitter 2 and 0.2, Brute 3 and 0.35, Shield Knight 3 and 0.35. |
+| Secret Wall Hits | 3 | Sword hits a secret wall takes before it breaks. |
+
+Bosses do not use this group: they always drop 6 mana orbs and a health orb. The **Drops** row on the Studio's Enemies page edits the same list, and the **Skills and upgrades** fold-out on the Settings page edits the Mana, Heal and Spirit Bolt groups. See [Skills, mana and upgrades](../world/skills-and-upgrades.md).
 
 ### Damage
 
@@ -98,7 +139,7 @@ With the shipped values this gives a gravity of about 80.8 tiles/s² and a launc
 
 Two more rules:
 
-- A heart vessel adds one heart to the save during play, so a playthrough ends with more hearts than **Max Health**.
+- A heart vessel adds one heart to the save during play, so a playthrough ends with more hearts than **Max Health**. In the same way, each mana vessel adds **Mana Per Vessel** to **Max Mana**.
 - The hit stop fields only apply while **HIT STOP** is ON in the game's settings menu.
 
 ## Workflow
@@ -111,7 +152,7 @@ Two more rules:
 ## Figure
 
 ![FeelSettings asset in the Inspector](../../assets/extend-feel.png)
-The `FeelSettings` asset in the Inspector, with its six groups.
+The `FeelSettings` asset in the Inspector, with its ten groups: Run to Attack on the left, and Mana to Abilities further down the list on the right.
 
 ## Check your result
 
@@ -124,4 +165,5 @@ The `FeelSettings` asset in the Inspector, with its six groups.
 - [Controls](../getting-started/controls.md)
 - [Rooms and doorways](../world/rooms-and-doorways.md) (jump reach for room layout)
 - [Abilities and gates](../world/abilities-and-gates.md)
+- [Skills, mana and upgrades](../world/skills-and-upgrades.md)
 - [Menus and assets](../reference/menus.md)

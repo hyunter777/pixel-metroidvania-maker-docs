@@ -1,6 +1,6 @@
 # Abilities and gates
 
-The hero finds four abilities, each granted by a relic, and each ability opens one kind of gate. This page lists the abilities, their relics and gates, which doorways take which gate, and how the route check follows them.
+The hero finds five abilities, each granted by a relic, and each ability opens one kind of gate. This page lists the abilities, their relics and gates, which doorways take which gate, and how the route check follows them.
 
 ## What you need
 
@@ -22,8 +22,9 @@ The hero finds four abilities, each granted by a relic, and each ability opens o
 | `DoubleJump` | Air relic | `DoubleJumpRelic` | Double Jump | WIND STEP UNLOCKED | A second jump in the air at 90% of the ground jump speed. |
 | `WallJump` | Claw relic | `WallJumpRelic` | Wall Jump | CLIMBING CLAWS UNLOCKED | Hold toward a wall while falling to slide down it, press Jump to kick off. Touching a wall restores the air dash and the double jump. |
 | `Slam` | Strike relic | `SlamRelic` | Down Slam | DOWN STRIKE UNLOCKED | Down + Attack in the air: a short hop, then a plunge that deals 2 damage to every enemy within 2.6 tiles of the landing. |
+| `Bolt` | Bolt relic | `BoltRelic` | Spirit Bolt | SPIRIT BOLT UNLOCKED | The skill key casts a bolt that flies level for 2 mana and deals 2 damage. Taking the relic fills the mana. See [Skills, mana and upgrades](skills-and-upgrades.md). |
 
-The relic names Dash, Air, Claw and Strike are the names on the Studio palette and the map legend. A world holds one relic per ability; a second relic of the same ability does nothing.
+The relic names Dash, Air, Claw, Strike and Bolt are the names on the Studio palette and the map legend. A world holds one relic per ability; a second relic of the same ability does nothing.
 
 ## Gate kinds
 
@@ -34,6 +35,8 @@ The relic names Dash, Air, Claw and Strike are the names on the Studio palette a
 | Air gate | Double Jump | Wind seal | It fades when the hero touches it with the double jump. |
 | Claw gate | Wall Jump | Thorn seal | It fades when the hero touches it with the wall jump. |
 | Strike gate | Down Slam | Cracked floor | The hero lands a down slam on it and breaks it. |
+| Rune gate | Spirit Bolt | Rune seal | A Spirit Bolt that hits it breaks it. |
+| Shortcut | Nothing | Shortcut door | The hero strikes it from the side it opens from. See [Secrets, shortcuts and the ending](secrets-and-ending.md). |
 
 An opened gate is stored in the save by its doorway, so it stays open after the next save stone. The game shows a coloured light at each closed gate, and the map screen shows closed gates as violet bars.
 
@@ -43,27 +46,28 @@ Each click with **Link / Gate** on the same border moves the doorway one step al
 
 | Doorway direction | Cycle |
 |---|---|
-| Side doorway (rooms side by side) | Doorway → Dash → Air → Claw → removed |
-| Floor/ceiling doorway (rooms stacked) | Doorway → Dash → Air → Claw → Strike → removed |
+| Side doorway (rooms side by side) | Doorway → Dash → Air → Claw → Rune → shortcut door opening from the left → shortcut door opening from the right → removed |
+| Floor/ceiling doorway (rooms stacked) | Doorway → Dash → Air → Claw → Strike → shortcut door opening from the room below → shortcut door opening from the room above → removed |
 
-- The Strike gate exists only in floor/ceiling doorways.
+- The Strike gate exists only in floor/ceiling doorways. A cracked floor in a side doorway is an error on the Check page.
+- The Rune gate exists only in side doorways, because the Spirit Bolt flies level. A rune seal in a floor or ceiling doorway is an error on the Check page.
 - The dash breaks a crystal wall it runs into from the side, so a Dash gate belongs in a side doorway.
 - Air and Claw gates open on touch and work in both directions.
 
-On the map, each doorway marker has its own colour: Doorway pale grey, Dash violet, Air light blue, Claw green, Strike orange. When the map is zoomed in, a gate marker carries the first letter of its name (D, A, C, S).
+On the map, each doorway marker has its own colour: Doorway pale grey, Dash violet, Air light blue, Claw green, Strike orange, Rune rose, Shortcut gold. When the map is zoomed in, a gate marker carries the first letter of its name (D, A, C, S, R), and a shortcut door carries a two-way arrow (⇄) with a bright bar on the side it opens from.
 
 ## Route check
 
-The Studio walks the world the way a new game does. It starts in the room that holds the Player Start, passes every open doorway, picks up each relic in a room it reaches, and then passes the gates that relic opens. It repeats until nothing new opens.
+The Studio walks the world the way a new game does. It starts in the room that holds the Player Start, passes every open doorway, passes a shortcut door only from the side it opens from, picks up each relic in a room it reaches, and then passes the gates that relic opens. It repeats until nothing new opens.
 
 The result is the route line at the bottom of the Studio and on the Check page, for example:
 
-`Route: 25/25 rooms, 4 abilities: Dash > DoubleJump > WallJump > Slam`
+`Route: 29/29 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`
 
 | Part | Meaning |
 |---|---|
-| `25/25 rooms` | Rooms a new game reaches, out of all rooms |
-| `4 abilities` | Relics found on the way (`1 ability`, or `no abilities`) |
+| `29/29 rooms` | Rooms a new game reaches, out of all rooms |
+| `5 abilities` | Relics found on the way (`1 ability`, or `no abilities`) |
 | `Dash > DoubleJump > ...` | The order the abilities are found |
 
 The route check uses room links only. It does not test jumps inside a room, so play test each gated path.
@@ -76,6 +80,9 @@ Problems the gate rules report (the full list is in [Problems list](../reference
 | `A X gate has no X relic anywhere in the world.` | Warning |
 | `There are two X relics; the second does nothing.` | Warning |
 | `Room '...' has no doorway path from the start room.` | Warning |
+| `A rune seal sits in a floor or ceiling doorway; a spirit bolt flies level and can never reach it. Use a side doorway.` | Error |
+| `A cracked floor sits in a side doorway; a strike only breaks floors. Use a floor or ceiling doorway.` | Error |
+| `A doorway has both an ability gate and a shortcut door; the door only shows once the gate is open.` | Warning |
 
 ## Workflow
 
@@ -103,5 +110,7 @@ Doorway colours on the Map page and a crystal wall in the game.
 - [Check](../studio/check.md)
 - [Play Test](../studio/play-test.md)
 - [Save stones, hearts and relics](pickups.md)
+- [Skills, mana and upgrades](skills-and-upgrades.md)
+- [Secrets, shortcuts and the ending](secrets-and-ending.md)
 - [Adding an ability](../extending/new-ability.md)
 - [Problems list](../reference/problems.md)

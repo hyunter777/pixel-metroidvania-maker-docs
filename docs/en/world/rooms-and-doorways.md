@@ -69,6 +69,7 @@ Keep the three tiles inside each opening (hero height) free of rock, spikes and 
 | `=` | Ledge | One-way platform: the hero jumps up through it and stands on it. Down + Jump drops through. |
 | `^` | Spikes | Hazard: touching it costs one heart and puts the hero back on the last safe ground. |
 | `w` | Back wall | Wall behind the room. No collision. |
+| `x` | Secret wall | Solid like rock until three sword hits break it. See [Secrets, shortcuts and the ending](secrets-and-ending.md). |
 
 The full list with object kinds is in [Tiles and objects](../reference/tiles-and-objects.md).
 
@@ -104,7 +105,7 @@ Bell Tower, a room two screens high, on the Map page (left) and the Room page (r
 ## Check your result
 
 - The **Check** page lists no doorway warnings ("A doorway leads to an empty cell", "A doorway sits inside room").
-- The route line counts every room, for example `25/25 rooms` in the sample world.
+- The route line counts every room, for example `29/29 rooms` in the sample world.
 - **▶ Play Test Room** lets the hero walk through each doorway of the room.
 
 ## Related pages

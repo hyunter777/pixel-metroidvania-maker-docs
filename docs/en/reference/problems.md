@@ -22,7 +22,7 @@ The Studio checks the world after every change and lists each mistake it finds. 
 | Yellow warning icon | The world plays, but a rule of good design is broken. |
 | Click a line | A doorway problem shows the doorway on the map; an object problem opens the room and picks the object; a room problem opens the room. The place blinks yellow. A line about the whole world has no place to show. |
 
-In the messages below, `'...'` stands for a room name, `<Kind>` for an object kind such as `DashRelic` or `Warden` (see [Tiles and objects](tiles-and-objects.md)), and `X` for an ability name: Dash, Double Jump, Wall Jump or Down Slam.
+In the messages below, `'...'` stands for a room name, `<Kind>` for an object kind such as `DashRelic` or `Warden` (see [Tiles and objects](tiles-and-objects.md)), and `X` for an ability name: Dash, Double Jump, Wall Jump, Down Slam or Spirit Bolt.
 
 ## Errors
 
@@ -35,9 +35,11 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `Room '...' has no size.` | The room is zero screens wide or tall. | Set **Width** and **Height** in the side panel (1 or more). |
 | `Rooms '...' and '...' overlap.` | Two rooms cover the same cell. | Click the problem and move one room to free cells with **Select / Move**. |
 | `<Kind> in '...' is outside the room.` | An object sits past the room's border. | Click the problem, then move the object inside the room with its **X** and **Y** fields, or delete it. |
-| `<Kind> in '...' has no id, so the save does not remember it.` | A relic, boss or heart vessel has no save id, so the save has no way to mark it as taken or beaten. | Delete it and place it again with the palette (the palette gives it an id), or type a unique id in the Inspector. |
+| `<Kind> in '...' has no id, so the save does not remember it.` | A relic, boss, heart vessel, sword shard or mana vessel has no save id, so the save has no way to mark it as taken or beaten. | Delete it and place it again with the palette (the palette gives it an id), or type a unique id in the Inspector. |
 | `Room '...' is behind a X gate, but the X relic is out of reach before it.` | The only way into the room passes an `X` gate, and the relic that opens it lies beyond that gate. | Move the relic in front of the gate, or add a path to the relic that does not pass the gate. |
 | `Room '...' is behind a X gate, but the X relic is out of reach before it (it is inside).` | As above, and the relic sits in that same room. | Move the relic out of the room, in front of the gate. |
+| `A rune seal sits in a floor or ceiling doorway; a spirit bolt flies level and can never reach it. Use a side doorway.` | A Rune gate sits between stacked rooms. The Spirit Bolt flies level, so it never hits the seal. | Click the doorway with **Link / Gate** to set another gate, or put the rune seal in a side doorway. |
+| `A cracked floor sits in a side doorway; a strike only breaks floors. Use a floor or ceiling doorway.` | A Strike gate sits between rooms side by side. The down slam breaks only a floor under the hero. | Click the doorway with **Link / Gate** to set another gate, or put the cracked floor in a floor or ceiling doorway. |
 
 ## Warnings
 
@@ -51,9 +53,11 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `There is more than one Player Start; the one in the start room is used.` | The world holds several Player Start objects. | Remove the extra **Start** objects. Placing one with the palette removes the others. |
 | `There is no save point.` | The world has no save stone. A fall then sends the hero back to the start of the game. | Place at least one **Save** object. |
 | `There is no boss.` | The world has no Gate Warden or Cinder Harrier. | Place **Boss** or **Boss 2** in a wide room. |
+| `There is no Ending Altar, so the game has no ending.` | The world holds no Ending Altar, so a player never reaches the ending screen. | Place an **Ending altar** (group Objects) in the last room. |
+| `A doorway has both an ability gate and a shortcut door; the door only shows once the gate is open.` | The doorway holds a gate and a shortcut door, for example after a hand edit of the world asset. The game shows the gate first. | Click the doorway with **Link / Gate** until its marker is gone, then click again until it shows the gate or the shortcut door you want. |
 | `There are two X relics; the second does nothing.` | Two relics grant the same ability. | Keep one relic per ability. |
 | `A X gate has no X relic anywhere in the world.` | A gate needs an ability that no relic in the world grants. | Place the relic that opens it, or set the doorway back to a plain doorway with **Link / Gate**. |
-| `Room '...' has no doorway path from the start room.` | No chain of doorways leads from the start room to this room, even with every ability. | Link the room to a room the hero reaches. |
+| `Room '...' has no doorway path from the start room.` | No chain of doorways leads from the start room to this room, even with every ability. A shortcut door counts only from the side it opens from. | Link the room to a room the hero reaches, or turn the shortcut door so it opens from the side the hero arrives on. |
 
 ## Workflow
 

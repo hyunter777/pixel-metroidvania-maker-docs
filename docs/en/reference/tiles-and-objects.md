@@ -23,6 +23,7 @@ Palette group **Terrain**.
 | `=` | Ledge | One-way | Platform the hero jumps up through and stands on. Down + Jump drops through it. |
 | `^` | Spikes | Hazard | Touching it costs one heart and puts the hero back on the last safe ground. |
 | `w` | Back wall | None | Wall tile behind the room, for depth. |
+| `x` | Secret wall | Solid | Looks like rock with faint cracks on faces open to air. Breaks after 3 sword hits and becomes air; the save keeps it broken. Objects on it get a `buried in rock` warning. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md). |
 
 Erasing a tile (right drag) leaves back wall inside the room, and air on the outer wall, the two floor rows and the top row. The Box tool (R, or Shift+drag) fills a box with a Terrain brush.
 
@@ -47,20 +48,24 @@ The number is the value stored in the world asset; the list only grows at the en
 | 12 | `ShieldKnight` | Shield (Enemies) | Blocks hits from the side it faces and answers with a shield bash. 6 hits. | None |
 | 13 | `Harrier` | Boss 2 (Bosses) | The Cinder Harrier: hovers, dives, throws bolt volleys and sweeps in its second phase. Seals the room while the fight lasts. 20 hits. | `boss_<room id>` |
 | 14 | `HeartVessel` | Heart (Objects) | One more heart, and every heart refilled. | `heart_<room id>` |
+| 15 | `BoltRelic` | Bolt relic (Relics) | Grants the Spirit Bolt and fills the mana; opens Rune gates. | `relic_bolt_<room id>` |
+| 16 | `SwordShard` | Sword shard (Objects) | Sword damage +1. | `shard_<room id>` |
+| 17 | `ManaVessel` | Mana vessel (Objects) | Two more mana pips, and the mana filled. | `vessel_<room id>` |
+| 18 | `EndingAltar` | Ending altar (Objects) | Up or Confirm in front of it saves the game and shows the ending screen. | None |
 
 Save id rules:
 
 - The Studio gives the id the moment the object is placed. A second object of the same id in the world gets `_2`, then `_3`.
 - Renaming a room does not change the ids.
 - Any unique id works; the sample world uses short ids such as `save_gate`, `relic_air` and `boss_harrier`.
-- The save file lists relics and heart vessels taken and bosses beaten by these ids. Save stone ids are used by the route check.
-- An object without an id is known to the game as `<room id>_<index>`, its place in the room's object list. Relics, heart vessels and bosses without an id get an error on the Check page.
+- The save file lists relics, heart vessels, sword shards and mana vessels taken and bosses beaten by these ids. Save stone ids are used by the route check.
+- An object without an id is known to the game as `<room id>_<index>`, its place in the room's object list. Relics, heart vessels, sword shards, mana vessels and bosses without an id get an error on the Check page.
 
 ## Placing rules
 
 - Objects are placed one per click, never by dragging.
 - One object per tile. Placing an object on a tile that holds one replaces it.
-- An object placed on rock turns that tile into back wall, so the object has room.
+- An object placed on rock or on a secret wall turns that tile into back wall, so the object has room.
 - An object stands on its tile: place ground objects on the tile just above the floor.
 - Click a placed object with the Paint tool to pick it; drag it to move it, or press Delete to remove it.
 
@@ -79,7 +84,7 @@ The palette groups on the Room page.
 ## Check your result
 
 - Each object shows its palette name above it on the Room page.
-- Relics, heart vessels, save stones and bosses show a **Save id** when picked.
+- Relics, heart vessels, sword shards, mana vessels, save stones and bosses show a **Save id** when picked.
 - The Check page shows no `has no id` error and no `buried in rock` warning.
 
 ## Related pages

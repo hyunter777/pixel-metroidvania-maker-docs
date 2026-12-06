@@ -43,7 +43,7 @@ There are three slots, SLOT 1 to SLOT 3. Each row shows one of these values:
 |---|---|
 | `EMPTY` | No save file. |
 | `BROKEN` | A file is there but the game reads neither it nor its backup, or it comes from a newer build. |
-| Room, time, percent | The room name of the last save, the play time as hours and minutes, and the completion percentage, for example `RUINED GATE  0:12  9%`. |
+| Room, time, percent | The room name of the last save, the play time as hours and minutes, and the completion percentage, for example `RUINED GATE  0:12  9%`. A slot that reached the ending adds `CLEAR`. |
 
 The completion percentage is explained in [Save stones, hearts and relics](../world/pickups.md#completion).
 
@@ -93,7 +93,7 @@ Pause, Confirm, Attack or Jump closes the map and returns to the pause menu on t
 
 ## Controls (key rebinding)
 
-The controls list has one row per action: LEFT, RIGHT, UP, DOWN, JUMP, ATTACK, DASH, CONFIRM and PAUSE. Each row shows its keys, for example `Z / SPACE / K` for JUMP.
+The controls list has one row per action: LEFT, RIGHT, UP, DOWN, JUMP, ATTACK, DASH, SKILL, HEAL, CONFIRM and PAUSE. Each row shows its keys, for example `Z / SPACE / K` for JUMP.
 
 1. Choose a row. The prompt `PRESS A KEY FOR JUMP` (with the action's name) appears.
 2. Press a key. It replaces every key of that action.
@@ -118,8 +118,10 @@ When the game writes a slot:
 - When a new game starts (the slot is taken at once).
 - At every save stone.
 - When a boss falls (only the win is added to the saved file).
+- When a secret wall breaks or a shortcut door opens (only that change is added to the saved file).
+- At the Ending Altar.
 
-Each write goes to a temporary file first and keeps the previous file as the `.bak` copy. When a slot file is unreadable, the game reads the backup instead. A slot file from a newer build is left untouched and shows as `BROKEN`. The save format is version 2; see [Save data](../extending/save-data.md).
+Each write goes to a temporary file first and keeps the previous file as the `.bak` copy. When a slot file is unreadable, the game reads the backup instead. A slot file from a newer build is left untouched and shows as `BROKEN`. The save format is version 3; see [Save data](../extending/save-data.md).
 
 ## Workflow
 
