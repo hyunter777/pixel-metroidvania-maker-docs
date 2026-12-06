@@ -15,7 +15,7 @@ Without a gear list the world plays as before: no coins, chests hold gold, merch
 | Guard | Hold Guard (`Q`, `G`, left trigger) | The hero raises the shield and walks slowly. A touch or a bolt from the front does no damage; the hero slides back a little and the enemy is pushed away |
 | Parry | Press Guard just before a hit lands | The enemy is stunned for about a second (less for bosses), its next hit taken is a critical hit, a spitter's bolt flies back, the screen flashes and the hero gains 2 mana |
 
-Hits from behind, spikes and the Gate Warden's slam cannot be blocked. A strike breaks a Shield Knight's guard only with a weapon that breaks guards (the Warden's Cleaver finisher), or from above.
+Hits from behind, spikes and the Gate Warden's slam go through the guard. A strike breaks a Shield Knight's guard only with a weapon that breaks guards (the Warden's Cleaver finisher), or from above.
 
 The numbers are in **Feel Settings**: parry window, hit stop, guard walk speed and push.
 
@@ -66,7 +66,7 @@ Gold is saved. A fall keeps it all by default; **Feel Settings > Gold Lost On De
 
 ## Chests
 
-A chest opens on any strike: a sword hit, a knife or a bomb blast. It gives its piece of gear (a short message says where to put it on) or, when it holds no gear, a handful of gold. An opened chest stays open in the save. Each piece of gear should be in one chest only; the Check page reports two chests with the same gear.
+A chest opens on any strike: a sword hit, a knife or a bomb blast. It gives its piece of gear (a short message says where to put it on) or, when it holds no gear, a handful of gold. An opened chest stays open in the save. Put each piece of gear in one chest only; the Check page reports two chests with the same gear.
 
 ## The merchant
 

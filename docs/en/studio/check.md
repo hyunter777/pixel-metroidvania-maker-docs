@@ -52,7 +52,7 @@ With a reachable altar, a line under the table reminds you that the check only t
 | **Shops** | Gold to buy everything the merchants sell |
 | **One pass** | Gold from beating every enemy once and opening every gold chest |
 
-A line under the table compares the two. Enemies come back when a room is entered again, so the shops may ask for more than one pass pays. A world without a gear list shows one line instead. See [Gear](gear.md).
+A line under the table compares the two. Enemies come back when a room is entered again, so the shops can ask for more than one pass pays. A world without a gear list shows one line instead. See [Gear](gear.md).
 
 ## Problems
 

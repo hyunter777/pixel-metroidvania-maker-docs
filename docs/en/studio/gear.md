@@ -12,7 +12,7 @@ The Gear page lists the world's weapons, sub-weapons and charms, edits their num
 
 ## The gear list
 
-**Gear list** at the top is the world's gear catalog asset. Several worlds may share one. A world without one shows **New gear list**: it makes an empty catalog beside the world asset with one starting weapon, a plain sword.
+**Gear list** at the top is the world's gear catalog asset. Several worlds can share one. A world without one shows **New gear list**: it makes an empty catalog beside the world asset with one starting weapon, a plain sword.
 
 **Starting weapon** is the weapon every new game starts with.
 

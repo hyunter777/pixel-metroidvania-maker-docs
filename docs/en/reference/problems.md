@@ -45,7 +45,7 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `The merchant in '...' sells nothing.` | A merchant with an empty stock. | Add pieces with **Add to the shop…** in the side panel or on the Gear page, or delete the merchant. |
 | `The merchant in '...' has an empty item in its stock.` | A blank row in the stock, for example after a hand edit. | Remove the row with ✕. |
 | `The merchant in '...' sells gear '...', which is not in the world's gear list.` | The stock names a piece the gear list does not have. | Remove the row with ✕, or add the piece back on the Gear page. |
-| `Gear id '...' is used twice, so a save cannot tell the two apart.` | Two pieces in the gear list share an id. | Give one of them a new **Id** on the Gear page. |
+| `Gear id '...' is used twice, so a save would mix the two up.` | Two pieces in the gear list share an id. | Give one of them a new **Id** on the Gear page. |
 
 ## Warnings
 
