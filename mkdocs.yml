@@ -67,6 +67,7 @@ nav:
   - Room templates: studio/templates.md
   - Room: studio/room.md
   - Enemies: studio/enemies.md
+  - Gear: studio/gear.md
   - Check: studio/check.md
   - Play Test: studio/play-test.md
   - Settings: studio/settings.md
@@ -78,6 +79,7 @@ nav:
   - Skills, mana and upgrades: world/skills-and-upgrades.md
   - Secrets, shortcuts and the ending: world/secrets-and-ending.md
   - Enemies and bosses: world/enemies-and-bosses.md
+  - Combat and gear: world/combat-and-gear.md
   - Biomes: world/biomes.md
 - The game:
   - Menus, saves and settings: game/menus-and-saves.md

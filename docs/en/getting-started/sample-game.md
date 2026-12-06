@@ -12,11 +12,12 @@ The kit ships with a finished sample world. Play it to see every feature at work
 | Heart vessels | 4 |
 | Sword shards | 2 |
 | Mana vessels | 2 |
-| Secret walls | 4 |
+| Secret walls | 5 |
 | Shortcut doors | 2 |
 | Rune seals | 2 |
 | Bosses | 2: the Gate Warden and the Cinder Harrier |
 | Ending Altar | 1, in the Dawn Altar |
+| Gear | 11 pieces: 4 weapons, 2 sub-weapons, 5 charms; 6 chests, 1 merchant, 2 elites. See [Combat and gear](../world/combat-and-gear.md) |
 
 A new game starts in the Ruined Gate. The route check of the sample world reads `29/29 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`.
 
@@ -29,7 +30,7 @@ A new game starts in the Ruined Gate. The route check of the sample world reads 
 | Ink Archive | West of the Sunken Library, behind a rune seal | A mana vessel behind a secret wall |
 | Dawn Altar | East of Ember Summit, past both bosses | The Ending Altar |
 
-The four secret walls hide a mana vessel in a niche of the Ruined Gate, a heart vessel in a niche of the Wind Gallery, a sword shard above the ceiling of the Root Tunnel, and a mana vessel in the Ink Archive.
+The five secret walls hide a mana vessel in a niche of the Ruined Gate, a heart vessel in a niche of the Wind Gallery, a sword shard above the ceiling of the Root Tunnel, the Iron Heart chest behind a cracked face in the Root Tunnel's low rock, and a mana vessel in the Ink Archive.
 
 The two shortcut doors lead from the Sunken Vault back to the Echo Well (it opens from the vault side), and from the Ivy Nook down to the Ruined Gate (a down slam from above opens it).
 

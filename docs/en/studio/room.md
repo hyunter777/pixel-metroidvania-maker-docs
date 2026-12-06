@@ -26,7 +26,7 @@ The Room page shows the picked room at full size. Here you place tiles, secret w
 | Group | Brushes |
 |---|---|
 | Terrain | Air, Rock, Ledge, Spikes, Back wall, Secret wall |
-| Objects | Start, Save, Torch, Heart, Sword shard, Mana vessel, Ending altar |
+| Objects | Start, Save, Torch, Heart, Sword shard, Mana vessel, Ending altar, Chest, Merchant |
 | Enemies | Crawler, Flyer, Brute, Spitter, Shield |
 | Bosses | Boss (Gate Warden), Boss 2 (Cinder Harrier) |
 | Relics | Dash relic, Air relic, Claw relic, Strike relic, Bolt relic |
@@ -54,11 +54,14 @@ When an object is picked, the side panel shows it:
 | Field | What it does |
 |---|---|
 | X / Y | Tiles from the left and up from the bottom of the room |
-| **Save id** | For save stones, relics, heart vessels, sword shards, mana vessels and bosses: the name the save uses to remember that it was taken or beaten |
+| **Save id** | For save stones, relics, heart vessels, sword shards, mana vessels, chests and bosses: the name the save uses to remember that it was taken, opened or beaten |
+| **Elite** | Enemies only: makes it an elite (ember-gold rim, tougher, more gold). The line under it shows the gold it drops. On the room an elite has a gold outline |
+| **Holds** | Chests only: a piece of gear from the world's gear list, or **Gold**. A warning shows when another chest holds the same piece |
+| **Sells** | Merchants only: the stock in shop order with prices, ▲ ▼ to reorder, ✕ to take out, **Add to the shop…** and the total. Without a gear list the merchant stays away in the game |
 | **Delete object** | Removes it (or press `Delete`) |
 | **Unpick** | Clears the pick |
 
-Save ids are made when the object is placed, for example `save_room3`, `relic_dash_room5` or `shard_room7`. Renaming the room later keeps the id, so existing saves keep working.
+Save ids are made when the object is placed, for example `save_room3`, `relic_dash_room5`, `shard_room7` or `chest_room2`. Renaming the room later keeps the id, so existing saves keep working.
 
 ## Workflow
 
@@ -70,9 +73,9 @@ Save ids are made when the object is placed, for example `save_room3`, `relic_da
 
 ## Figure
 
-![The Room page with the game tile preview and a picked save stone.](../../assets/studio-room.png)
+![The Room page with the game tile preview and the merchant picked, its stock in the side panel.](../../assets/studio-room.png)
 
-The Room page with **Game tiles** on and an object picked.
+The Room page with **Game tiles** on and the merchant picked.
 
 ## Check your result
 

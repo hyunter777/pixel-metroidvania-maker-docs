@@ -52,13 +52,15 @@ The number is the value stored in the world asset; the list only grows at the en
 | 16 | `SwordShard` | Sword shard (Objects) | Sword damage +1. | `shard_<room id>` |
 | 17 | `ManaVessel` | Mana vessel (Objects) | Two more mana pips, and the mana filled. | `vessel_<room id>` |
 | 18 | `EndingAltar` | Ending altar (Objects) | Up or Confirm in front of it saves the game and shows the ending screen. | None |
+| 19 | `Merchant` | Merchant (Objects) | Up in front of it opens the shop; sells its stock list. Shown only in a world with a gear list. | None |
+| 20 | `Chest` | Chest (Objects) | Any strike opens it; gives its piece of gear, or 20 gold when it holds none. Stays open in the save. | `chest_<room id>` |
 
 Save id rules:
 
 - The Studio gives the id the moment the object is placed. A second object of the same id in the world gets `_2`, then `_3`.
 - Renaming a room does not change the ids.
 - Any unique id works; the sample world uses short ids such as `save_gate`, `relic_air` and `boss_harrier`.
-- The save file lists relics, heart vessels, sword shards and mana vessels taken and bosses beaten by these ids. Save stone ids are used by the route check.
+- The save file lists relics, heart vessels, sword shards and mana vessels taken, chests opened and bosses beaten by these ids. Save stone ids are used by the route check.
 - An object without an id is known to the game as `<room id>_<index>`, its place in the room's object list. Relics, heart vessels, sword shards, mana vessels and bosses without an id get an error on the Check page.
 
 ## Placing rules

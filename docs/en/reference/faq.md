@@ -8,7 +8,7 @@ Short answers to the questions that come up most when building a world with the 
 
 ## Where it is
 
-The answers refer to the Studio pages (Map, Room, Enemies, Check, Play Test, Settings), the assets in `Assets/PixelMetroidvania/Data`, and the game's own menus.
+The answers refer to the Studio pages (Map, Room, Enemies, Gear, Check, Play Test, Settings), the assets in `Assets/PixelMetroidvania/Data`, and the game's own menus.
 
 ## Questions
 

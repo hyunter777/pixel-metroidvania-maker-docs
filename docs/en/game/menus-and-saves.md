@@ -55,6 +55,7 @@ Press Escape (gamepad Start or Select) during play.
 |---|---|
 | RESUME | Back to the game. |
 | MAP | Opens the map screen. |
+| GEAR | Opens the gear screen: the weapon, the sub-weapon and two charm slots. Shown when the world has a gear list; see [Combat and gear](../world/combat-and-gear.md). |
 | SETTINGS | Opens the settings menu. |
 | QUIT TO TITLE | Back to the title menu. Progress since the last save stone is not kept. |
 
@@ -119,9 +120,10 @@ When the game writes a slot:
 - At every save stone.
 - When a boss falls (only the win is added to the saved file).
 - When a secret wall breaks or a shortcut door opens (only that change is added to the saved file).
+- When a chest opens or a piece of gear is bought (the chest, the gear and the gold are added to the saved file).
 - At the Ending Altar.
 
-Each write goes to a temporary file first and keeps the previous file as the `.bak` copy. When a slot file is unreadable, the game reads the backup instead. A slot file from a newer build is left untouched and shows as `BROKEN`. The save format is version 3; see [Save data](../extending/save-data.md).
+Each write goes to a temporary file first and keeps the previous file as the `.bak` copy. When a slot file is unreadable, the game reads the backup instead. A slot file from a newer build is left untouched and shows as `BROKEN`. The save format is version 4; see [Save data](../extending/save-data.md).
 
 ## Workflow
 

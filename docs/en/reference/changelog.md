@@ -1,6 +1,6 @@
 # Changelog
 
-This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set update follows it.
+This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set and the combat and gear set follow it.
 
 ## What you need
 
@@ -9,6 +9,45 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 ## Where it is
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
+
+## Combat and gear set
+
+The combat and gear set adds guard and parry, weapons, sub-weapons, charms, gold, chests, a merchant and elite enemies, and the Studio gets a Gear page to edit and check them.
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| Guard and parry | Hold Guard to raise the shield: a touch or a bolt from the front does no damage. Pressed just before a hit lands it is a parry: the enemy is stunned, its next hit taken is a critical hit, a bolt flies back and the hero gains 2 mana. |
+| Weapons | The weapon sets the combo: damage, hits (2 to 4), swing speed, reach, lunge, push and the finisher. A finisher can break a Shield Knight's guard. |
+| Sub-weapons | Throwing knives (a fast straight knife) and the fire bomb (an arc and a blast that hits every enemy near it, opens chests and shakes secret walls), each with a cooldown shown on the HUD slot. |
+| Charms | Two charm slots: extra hearts, mana per hit, run speed, parry window, coin magnet. |
+| Gold | Enemies drop coins that fly to the hero; the purse sits under the mana row. A fall keeps the gold by default. |
+| Chests | Open on any strike and give their gear, or gold when they hold none. An opened chest stays open. |
+| Merchant | Up in front of the merchant opens the shop. Owned items show OWNED; a sub-weapon or charm bought into an empty slot is put on at once. |
+| Pause > GEAR | Weapon, sub-weapon and two charm slots, with the description and numbers of the piece picked. |
+| Elites | Any placed enemy can be an elite: an ember-gold rim and a diamond overhead, more health and damage, a quicker pace, three times the gold and a sure health orb. |
+| Controls | Two new actions: GUARD (`Q`, `G`, gamepad left trigger, held) and SUB-WEAPON (`E`, `B`, gamepad right trigger). Heal moves to the left shoulder alone and dash to the East button or right shoulder. An older `settings.json` gets the new actions with their default keys. |
+| Sounds | Shield block, parry, coin, buy, equip, chest, knife, bomb fuse and bomb blast. |
+| Saves | Save format version 4, with `gold`, `ownedGear`, `equippedWeapon`, `equippedSub`, `equippedCharms` and `openedChests`. Older files are upgraded when they are read. |
+
+### Sample world
+
+| Content | Count |
+| --- | --- |
+| Gear | 11 pieces: 4 weapons, 2 sub-weapons, 5 charms |
+| Chests | 6: 4 with gear (Mossy Hall, Far Bank, Drowned Stair, Root Tunnel behind a cracked face) and 2 with gold |
+| Merchant | 1 in Lantern Rest, selling 6 pieces for 440 gold in all |
+| Elites | 2: a Shield Knight in Thorn Climb and a Spitter in Moss Loft |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| Gear page | A seventh page (key `7`): the gear list, the starting weapon, every piece with where it is found, an editor for its numbers, new, duplicate and remove, and each merchant's stock. |
+| Room page | Chest and Merchant objects; an **Elite** box on enemies, a **Holds** field on chests and a **Sells** list on merchants. |
+| Enemies page | A **Gold** row per enemy kind. |
+| Check page | A **Gear and gold** table: pieces in chests, for sale and never found, and how the shop prices compare with the gold one pass pays. New problems for gear that is missing or in two chests. |
 
 ## Core set
 

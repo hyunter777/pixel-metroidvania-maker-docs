@@ -15,7 +15,7 @@ Open **Tools > Pixel Metroidvania Maker > Studio**. The window opens on the last
 | Area | Where | What it holds |
 |---|---|---|
 | Top bar | Top row | The world field, **New World**, **Undo**, **Redo**, **▶ Play Test Room**, **▶ Play from Start**, **Keys** and **Side Panel** |
-| Left menu | Left column | Six pages: **Map**, **Room**, **Enemies**, **Check**, **Play Test**, **Settings**. Keys `1` to `6` open them in the same order |
+| Left menu | Left column | Seven pages: **Map**, **Room**, **Enemies**, **Gear**, **Check**, **Play Test**, **Settings**. Keys `1` to `6` open Map to Settings in the order Map, Room, Enemies, Check, Play Test, Settings; `7` opens Gear |
 | Centre | Middle | The page you picked |
 | Side panel | Right column | The picked object and the picked room (name, size, biome, start room, delete, **Save as Template**), then the problems list |
 | Status line | Bottom row | Rooms, relics, hearts and bosses in the world, the problem count and the route a new game takes. Click it to open the **Check** page |

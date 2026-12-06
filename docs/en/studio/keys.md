@@ -10,7 +10,7 @@ Every Studio key comes from one table, and the **Keys** button on the top bar sh
 
 | Key | What it does |
 |---|---|
-| `1` to `6` (also on the number pad) | Opens Map, Room, Enemies, Check, Play Test, Settings |
+| `1` to `7` (also on the number pad) | Opens Map, Room, Enemies, Check, Play Test, Settings, Gear |
 | `P` | **▶ Play Test Room** for the picked room |
 | `Ctrl+Z` / `Ctrl+Y` | Undo and redo (Unity's own keys) |
 

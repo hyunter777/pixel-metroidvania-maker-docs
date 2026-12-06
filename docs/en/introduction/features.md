@@ -7,6 +7,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Area | What is included |
 |---|---|
 | Hero | Run, variable-height jump, three-hit sword combo, up slash, dash on the ground and once in the air, hurt and respawn |
+| Combat and gear | Guard and parry; four weapons with their own combos; throwing knives and a fire bomb as sub-weapons; two charm slots; gold from enemies; chests; a merchant; elite enemies |
 | Mana and skills | A mana bar filled by sword hits; a held heal that turns mana into a heart; the Spirit Bolt, a ranged shot paid with mana |
 | Abilities | Dash, double jump, wall jump, down slam and Spirit Bolt, each from a relic (Dash, Air, Claw, Strike, Bolt) |
 | Gates | A doorway can need an ability: crystal wall (Dash), wind seal (Air), thorn seal (Claw), cracked floor (Strike), rune seal (Bolt) |
@@ -15,23 +16,24 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Bosses | Gate Warden (ground, hammer, shockwaves, leap) and Cinder Harrier (air, dives, bolt volleys), each with a second phase; the room seals during the fight |
 | Pickups | Save stones (save, heal, respawn point), heart vessels (one more heart), sword shards (more sword damage), mana vessels (more mana), relics; mana and health orbs dropped by enemies |
 | Ending | An Ending Altar that shows the ending screen with time, completion and credits, and marks the slot as cleared |
-| Map and completion | A map of visited rooms in the pause menu; a completion percentage per save |
-| Saves | Three slots with room, play time and completion; a backup of the last good save |
+| Map and completion | A map of visited rooms and a gear screen in the pause menu; a completion percentage per save |
+| Saves | Three slots with room, play time, completion, gold and gear; a backup of the last good save |
 | Settings | Sound volumes, screen mode and size, screen shake, hit stop, key rebinding |
 | Look | 640x360 pixel-perfect screen, 2D lights, three biomes (Keep, Cave, Ruins) with their own tiles, backgrounds, light and music |
 
 ## The sample world
 
-29 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, four secret walls, two shortcut doors, two bosses and the Ending Altar. See [Sample game](../getting-started/sample-game.md).
+29 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 
 | Page | What it does |
 |---|---|
 | Map | Zoomable map of the world; add, move, delete and link rooms; set gates and shortcut doors |
-| Room | Tiles, secret walls and objects with a preview in the game's own tiles |
-| Enemies | Enemy and boss cards; drops per enemy; fight a boss at once; boss numbers |
-| Check | Problems, completion table, route, and the secrets, shortcuts and ending table |
+| Room | Tiles, secret walls and objects (chests, merchants, elites included) with a preview in the game's own tiles |
+| Enemies | Enemy and boss cards; drops and gold per enemy; fight a boss at once; boss numbers |
+| Gear | Weapons, sub-weapons and charms with their numbers and prices; where each is found; each merchant's stock |
+| Check | Problems, completion table, route, the secrets, shortcuts and ending table, and gear and gold |
 | Play Test | Abilities, hearts and spawn point for a test |
 | Settings | Title, ending text, credits, start room, biome of new rooms, skill and upgrade numbers, art and file shortcuts |
 

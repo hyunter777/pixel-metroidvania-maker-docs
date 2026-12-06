@@ -35,11 +35,17 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `Room '...' has no size.` | The room is zero screens wide or tall. | Set **Width** and **Height** in the side panel (1 or more). |
 | `Rooms '...' and '...' overlap.` | Two rooms cover the same cell. | Click the problem and move one room to free cells with **Select / Move**. |
 | `<Kind> in '...' is outside the room.` | An object sits past the room's border. | Click the problem, then move the object inside the room with its **X** and **Y** fields, or delete it. |
-| `<Kind> in '...' has no id, so the save does not remember it.` | A relic, boss, heart vessel, sword shard or mana vessel has no save id, so the save has no way to mark it as taken or beaten. | Delete it and place it again with the palette (the palette gives it an id), or type a unique id in the Inspector. |
+| `<Kind> in '...' has no id, so the save does not remember it.` | A relic, boss, heart vessel, sword shard, mana vessel or chest has no save id, so the save has no way to mark it as taken, beaten or opened. | Delete it and place it again with the palette (the palette gives it an id), or type a unique id in the Inspector. |
 | `Room '...' is behind a X gate, but the X relic is out of reach before it.` | The only way into the room passes an `X` gate, and the relic that opens it lies beyond that gate. | Move the relic in front of the gate, or add a path to the relic that does not pass the gate. |
 | `Room '...' is behind a X gate, but the X relic is out of reach before it (it is inside).` | As above, and the relic sits in that same room. | Move the relic out of the room, in front of the gate. |
 | `A rune seal sits in a floor or ceiling doorway; a spirit bolt flies level and can never reach it. Use a side doorway.` | A Rune gate sits between stacked rooms. The Spirit Bolt flies level, so it never hits the seal. | Click the doorway with **Link / Gate** to set another gate, or put the rune seal in a side doorway. |
 | `A cracked floor sits in a side doorway; a strike only breaks floors. Use a floor or ceiling doorway.` | A Strike gate sits between rooms side by side. The down slam breaks only a floor under the hero. | Click the doorway with **Link / Gate** to set another gate, or put the cracked floor in a floor or ceiling doorway. |
+| `The chest in '...' holds gear '...', which is not in the world's gear list.` | The chest names a piece that the gear list does not have, for example after the piece was removed by hand. | Pick the chest on the Room page and choose a piece or **Gold** in **Holds**. |
+| `Two chests hold gear '...': one in '...' and one in '...'.` | One piece is in two chests; the second chest would give nothing new. | Give one of the chests another piece or **Gold**. |
+| `The merchant in '...' sells nothing.` | A merchant with an empty stock. | Add pieces with **Add to the shop…** in the side panel or on the Gear page, or delete the merchant. |
+| `The merchant in '...' has an empty item in its stock.` | A blank row in the stock, for example after a hand edit. | Remove the row with ✕. |
+| `The merchant in '...' sells gear '...', which is not in the world's gear list.` | The stock names a piece the gear list does not have. | Remove the row with ✕, or add the piece back on the Gear page. |
+| `Gear id '...' is used twice, so a save cannot tell the two apart.` | Two pieces in the gear list share an id. | Give one of them a new **Id** on the Gear page. |
 
 ## Warnings
 
@@ -58,6 +64,10 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `There are two X relics; the second does nothing.` | Two relics grant the same ability. | Keep one relic per ability. |
 | `A X gate has no X relic anywhere in the world.` | A gate needs an ability that no relic in the world grants. | Place the relic that opens it, or set the doorway back to a plain doorway with **Link / Gate**. |
 | `Room '...' has no doorway path from the start room.` | No chain of doorways leads from the start room to this room, even with every ability. A shortcut door counts only from the side it opens from. | Link the room to a room the hero reaches, or turn the shortcut door so it opens from the side the hero arrives on. |
+| `The chest in '...' is in a room the new-game route never reaches.` | The chest's room is not on any path a new game can walk. | Link the room, or move the chest to a room the hero reaches. |
+| `The merchant in '...' is in a room the new-game route never reaches.` | As above, for a merchant. | Link the room, or move the merchant. |
+| `A gear item has no id, so a save can never remember it.` | A piece in the gear list has an empty id. | Type an **Id** on the Gear page. |
+| `Gear '...' can never be found: no chest holds it and no merchant sells it.` | A piece that no chest, merchant or starting weapon hands out. The Gear page shows it as **Never found**. | Put it in a chest or on a merchant's stock, or remove it. |
 
 ## Workflow
 

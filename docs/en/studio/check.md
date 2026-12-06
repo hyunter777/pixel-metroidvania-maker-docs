@@ -12,7 +12,7 @@ The Check page tells you whether the world is ready to play: what a full run fin
 
 ## What a full run finds
 
-A table of rooms, relics, hearts, upgrades and bosses with their count, the points each one is worth and their share of the 100% a save shows.
+A table of rooms, relics, hearts, upgrades, bosses and gear chests with their count, the points each one is worth and their share of the 100% a save shows.
 
 | Kind | Points each |
 |---|---|
@@ -21,6 +21,7 @@ A table of rooms, relics, hearts, upgrades and bosses with their count, the poin
 | Upgrade (sword shard or mana vessel) | 2 |
 | Relic | 3 |
 | Boss | 4 |
+| Chest with gear | 3 |
 
 The line under the table says what one of each is worth in this world. A save reads 100% only when everything is found.
 
@@ -40,6 +41,18 @@ The order a new game finds the abilities in, walking only through rooms it can a
 | **Ending altar** | `reachable` when a new game walks to it, `NOT reachable` when no route from the start leads to it, `none` when the world has no altar |
 
 With a reachable altar, a line under the table reminds you that the check only tests whether the altar is reachable. To make it the last stop, place it behind the bosses or the last gate. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md).
+
+## Gear and gold
+
+| Row | What it shows |
+|---|---|
+| **Gear** | Pieces in the world's gear list |
+| **In chests** / **For sale** | Pieces a chest holds / a merchant sells |
+| **Never found** | Pieces no chest holds and no merchant sells (the starting weapon aside) |
+| **Shops** | Gold to buy everything the merchants sell |
+| **One pass** | Gold from beating every enemy once and opening every gold chest |
+
+A line under the table compares the two. Enemies come back when a room is entered again, so the shops may ask for more than one pass pays. A world without a gear list shows one line instead. See [Gear](gear.md).
 
 ## Problems
 

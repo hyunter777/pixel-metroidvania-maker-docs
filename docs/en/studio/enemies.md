@@ -31,6 +31,8 @@ A **Drops** row sits under each enemy card.
 | **Mana orbs** | Mana orbs the enemy leaves when it is beaten, 0 to 6 |
 | **Health orb** | The chance that it also leaves a health orb, 0% to 100% |
 
+A **Gold** row under it sets the gold the enemy drops (0 to 40) and shows what an elite of that kind drops. Coins drop only in a world with a gear list; see [Combat and gear](../world/combat-and-gear.md#gold).
+
 A change is saved in `Assets/PixelMetroidvania/Data/FeelSettings.asset` at once and applies to every world in the project. The shipped values are listed in [Skills, mana and upgrades](../world/skills-and-upgrades.md#enemy-drops).
 
 ## Boss cards
@@ -66,3 +68,4 @@ The Enemies page of the sample world.
 - [Boss numbers](../extending/boss-numbers.md)
 - [Play Test](play-test.md)
 - [Skills, mana and upgrades](../world/skills-and-upgrades.md)
+- [Gear](gear.md)

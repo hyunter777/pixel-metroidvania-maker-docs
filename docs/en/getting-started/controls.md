@@ -10,9 +10,11 @@ This page lists the default keys and gamepad buttons and what each action does. 
 | Up / Down | Up and Down arrows, or `W` and `S` | Left stick, d-pad |
 | Jump | `Z`, `Space`, `K` | South button |
 | Attack | `X`, `J` | West button |
-| Dash | `C`, `L`, `Left Shift` | East button, right shoulder, right trigger |
+| Dash | `C`, `L`, `Left Shift` | East button, right shoulder |
 | Skill (Spirit Bolt) | `V`, `U` | North button |
-| Heal (hold) | `F`, `O` | Left shoulder, left trigger |
+| Heal (hold) | `F`, `O` | Left shoulder |
+| Guard (hold) | `Q`, `G` | Left trigger |
+| Sub-weapon | `E`, `B` | Right trigger |
 | Confirm / interact | `Enter`, Up arrow, `W` | D-pad up |
 | Pause / back | `Escape` | Start, Select |
 
@@ -23,13 +25,17 @@ This page lists the default keys and gamepad buttons and what each action does. 
 - **Up + Attack**: an up slash over the head, on the ground or in the air.
 - **Skill**: casts the Spirit Bolt once its relic is found. It costs mana.
 - **Heal**: hold it on the ground to turn mana into a heart. A hit, leaving the ground or another action stops it.
+- **Guard**: hold it to raise the shield. A hit from the front does no damage and pushes the hero back a little. Press it just before a hit lands to **parry**: the enemy is stunned, its next hit taken is a critical hit, a bolt flies back, and you gain mana. The hero walks slowly while guarding. Boss slams cannot be blocked.
+- **Sub-weapon**: throws the sub-weapon in hand (knives or a fire bomb). The HUD slot under the purse darkens while it cools down.
 - **Dash**: once on the ground and once in the air. It carries the hero over gaps and breaks crystal walls.
 - **Up at a save stone**: saves the game and refills the hearts.
 - **Up at the Ending Altar**: ends the game and shows the ending screen.
 - **Walk into a relic, a heart vessel, a sword shard or a mana vessel** to take it.
-- **Pause**: opens RESUME, MAP, SETTINGS and QUIT TO TITLE. **MAP** shows the rooms you have visited.
+- **Up at a merchant**: opens the shop.
+- **Strike a chest** (sword, knife or bomb blast) to open it.
+- **Pause**: opens RESUME, MAP, GEAR, SETTINGS and QUIT TO TITLE. **MAP** shows the rooms you have visited; **GEAR** is where you change the weapon, the sub-weapon and the two charms (it is there when the world has gear).
 
-The double jump, wall jump, down slam and Spirit Bolt come from relics; see [Abilities and gates](../world/abilities-and-gates.md). Mana, the heal and the Spirit Bolt are explained in [Skills, mana and upgrades](../world/skills-and-upgrades.md).
+The double jump, wall jump, down slam and Spirit Bolt come from relics; see [Abilities and gates](../world/abilities-and-gates.md). Mana, the heal and the Spirit Bolt are explained in [Skills, mana and upgrades](../world/skills-and-upgrades.md). Guard, parry, weapons, gold and chests are in [Combat and gear](../world/combat-and-gear.md).
 
 ## Figure
 
