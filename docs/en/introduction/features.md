@@ -12,7 +12,8 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Abilities | Dash, double jump, wall jump, down slam and Spirit Bolt, each from a relic (Dash, Air, Claw, Strike, Bolt) |
 | Gates | A doorway can need an ability: crystal wall (Dash), wind seal (Air), thorn seal (Claw), cracked floor (Strike), rune seal (Bolt) |
 | Secrets and shortcuts | Secret walls that break under the sword; shortcut doors that open from one side only |
-| Enemies | Crawler, Flyer, Brute, Spitter, Shield Knight |
+| World devices | Red, blue and gold keys and locked doors; levers and iron doors; moving and crumbling platforms; fast travel between save stones |
+| Enemies | Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp, Bog Leaper |
 | Bosses | Gate Warden (ground, hammer, shockwaves, leap) and Cinder Harrier (air, dives, bolt volleys), each with a second phase; the room seals during the fight |
 | Pickups | Save stones (save, heal, respawn point), heart vessels (one more heart), sword shards (more sword damage), mana vessels (more mana), relics; mana and health orbs dropped by enemies |
 | Ending | An Ending Altar that shows the ending screen with time, completion and credits, and marks the slot as cleared |
@@ -23,7 +24,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 
 ## The sample world
 
-29 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites. See [Sample game](../getting-started/sample-game.md).
+30 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 

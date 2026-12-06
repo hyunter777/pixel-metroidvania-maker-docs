@@ -1,6 +1,6 @@
 # Enemies and bosses
 
-The kit has five enemies and two bosses. This page lists their health and behaviour, the two phases of each boss, how a boss room seals its doors, and where to place each one.
+The kit has eight enemies and two bosses. This page lists their health and behaviour, the two phases of each boss, how a boss room seals its doors, and where to place each one.
 
 ## What you need
 
@@ -9,10 +9,10 @@ The kit has five enemies and two bosses. This page lists their health and behavi
 
 ## Where it is
 
-- Enemies are placed on the [Room](../studio/room.md) page, palette group **Enemies** (Crawler, Flyer, Brute, Spitter, Shield). Bosses are in the group **Bosses** (Boss, Boss 2).
+- Enemies are placed on the [Room](../studio/room.md) page, palette group **Enemies** (Crawler, Flyer, Brute, Spitter, Shield, Archer, Wisp, Leaper). Bosses are in the group **Bosses** (Boss, Boss 2).
 - The [Enemies](../studio/enemies.md) page lists each kind with its health, a **Show** button and, for bosses, **▶ Fight** and the **Numbers** fold-out.
 - Boss numbers live in `Assets/PixelMetroidvania/Data/WardenBoss.asset` and `Assets/PixelMetroidvania/Data/HarrierBoss.asset`. See [Boss numbers](../extending/boss-numbers.md).
-- Code: `Assets/PixelMetroidvania/Runtime/Game/Enemies.cs`, `Assets/PixelMetroidvania/Runtime/Game/Enemies3.cs`, `Assets/PixelMetroidvania/Runtime/Game/Warden.cs` and `Assets/PixelMetroidvania/Runtime/Game/Harrier.cs`.
+- Code: `Assets/PixelMetroidvania/Runtime/Game/Enemies.cs`, `Assets/PixelMetroidvania/Runtime/Game/Enemies3.cs`, `Assets/PixelMetroidvania/Runtime/Game/Enemies4.cs`, `Assets/PixelMetroidvania/Runtime/Game/Warden.cs` and `Assets/PixelMetroidvania/Runtime/Game/Harrier.cs`.
 
 ## Damage the hero deals
 
@@ -34,6 +34,9 @@ Touching any enemy costs the hero one heart. Enemies come back each time the her
 | Brute | `Brute` | 6 | Patrols, then lowers its horns and charges when the hero is level with it. |
 | Spitter | `Spitter` | 3 | Stands still and spits a bolt along a clear line at a hero within 11 tiles across and 4 tiles up or down. A sword hit sends the bolt back at the enemies. |
 | Shield | `ShieldKnight` | 6 | Blocks hits from the side it faces and answers with a shield bash. Hit it from behind, or from above with the down slam. |
+| Archer | `BoneArcher` | 3 | Keeps its distance. It draws for 0.7 seconds, then shoots an arrow in an arc that lands on the hero, from up to 13 tiles away. It backs off when the hero comes within 3.5 tiles. Guard stops an arrow; a parry sends it back. |
+| Wisp | `LanternWisp` | 2 | Floats through walls toward a hero within 14 tiles. Close up it flares for half a second, then dashes at the hero. A hit scatters it for 1.3 seconds: it cannot hurt or be hit until it gathers again. |
+| Leaper | `BogLeaper` | 4 | Lurks low. When the hero comes within 7 tiles it coils for a moment, then springs in an arc at the hero. After it lands it sits stunned for 0.9 seconds: that is the time to hit it. |
 
 ## Gate Warden (Boss)
 
@@ -71,6 +74,9 @@ Touching any enemy costs the hero one heart. Enemies come back each time the her
 - Place a ground enemy on the tile just above the floor. An object placed on rock turns that tile into back wall so the object has room.
 - Give a Brute a long, flat floor for its charge.
 - Place a Spitter where the hero comes into a clear line of sight, not behind a wall.
+- Give an Archer a ledge or a far end of the room, so the hero has to cross open ground under its arrows.
+- A Wisp passes through rock, so it can guard a shaft or a narrow climb.
+- Give a Leaper a floor with room in front of it to land.
 - Give the Gate Warden a floor at least 20 tiles wide and at least 10 tiles of open height; a two-screen room works well (the sample's Warden Arena is 2x1 screens).
 - Give the Cinder Harrier open air: it hovers about 5 tiles above the floor and sweeps the full width of the room.
 - Leave room near a doorway outside the 4-tile margin, so the hero enters before the doors close.

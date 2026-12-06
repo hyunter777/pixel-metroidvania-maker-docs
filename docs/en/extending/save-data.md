@@ -24,7 +24,7 @@ The game saves each slot as a plain JSON file. This page describes the file, its
 
 | Field | Meaning |
 | --- | --- |
-| `version` | Format version of the file. The current version is 4. |
+| `version` | Format version of the file. The current version is 5. |
 | `worldTitle` | Title of the world the slot belongs to. |
 | `roomId`, `x`, `y`, `facing` | Where the hero stands and which way the hero faces. |
 | `maxHealth`, `health` | Hearts owned and hearts filled. |
@@ -45,6 +45,8 @@ The game saves each slot as a plain JSON file. This page describes the file, its
 | `equippedSub` | The sub-weapon in hand, by gear id; empty means none (version 4). |
 | `equippedCharms` | Up to two worn charms, by gear id (version 4). |
 | `openedChests` | Opened chests, by save id (version 4). |
+| `keys` | Key colours the hero holds, for example `"red"` (version 5). |
+| `stones` | Save stones the hero has used, by save id; these are the fast-travel points (version 5). Opened doors and pulled levers go in `openedGates`, taken keys in `taken`. |
 
 ### Save ids
 
@@ -52,8 +54,8 @@ An object's save id is the id the Studio gave it when you placed it, such as `re
 
 ## Versions and safety
 
-- **Version.** `SaveData.CurrentVersion` is 4. A file without a `version` key counts as version 1.
-- **Upgrade.** `Migrate` upgrades an older file in memory when it is read, one version at a time. The step from version 1 to version 2 gave play time and the timestamp their own fields. The step from version 2 to version 3 starts `mana` at 0, `brokenWalls` empty, `cleared` off and `clearSeconds` at 0. The step from version 3 to version 4 starts `gold` at 0 and the gear lists and `openedChests` empty, with the starting weapon in hand.
+- **Version.** `SaveData.CurrentVersion` is 5. A file without a `version` key counts as version 1.
+- **Upgrade.** `Migrate` upgrades an older file in memory when it is read, one version at a time. The step from version 1 to version 2 gave play time and the timestamp their own fields. The step from version 2 to version 3 starts `mana` at 0, `brokenWalls` empty, `cleared` off and `clearSeconds` at 0. The step from version 3 to version 4 starts `gold` at 0 and the gear lists and `openedChests` empty, with the starting weapon in hand. The step from version 4 to version 5 starts `keys` and `stones` empty.
 - **Newer files.** A file with a version above the build's is refused and left untouched, so an older build does not wipe a newer save by reading it. The Console shows a warning with both version numbers, and the slot list shows the slot as BROKEN.
 - **Safe writes.** A save first writes `slotN.json.tmp`, copies the current file to `slotN.json.bak`, then puts the new file in place.
 - **Broken files.** A slot that does not parse falls back to its `.bak` copy, with a warning in the Console. The title menu shows an unreadable slot as BROKEN.
@@ -69,11 +71,11 @@ Most changes reach the slot file at a save stone. A broken secret wall, an opene
 3. Add a `case` for the previous version to `Migrate` that fills the field for older files:
 
     ```csharp
-    public const int CurrentVersion = 5;
-    public int deaths;                     // version 5
+    public const int CurrentVersion = 6;
+    public int deaths;                     // version 6
 
     // in Migrate:
-    case 4:     // 4 -> 5: deaths start at zero
+    case 5:     // 5 -> 6: deaths start at zero
         d.deaths = 0;
         break;
     ```

@@ -19,7 +19,7 @@ The Room page shows the picked room at full size. Here you place tiles, secret w
 | **Paint (B)** | Left drag places the brush. Click an object to pick it |
 | **Erase (E)** | Left drag erases |
 | **Box (R)** | Drag a box to fill it with a terrain brush. `Shift` + drag does the same with any tool; a box with the right button or the Erase tool clears it |
-| Brush groups | **Terrain**, **Objects**, **Enemies**, **Bosses**, **Relics**; the brushes of the open group show below |
+| Brush groups | **Terrain**, **Objects**, **Enemies**, **Bosses**, **Relics**, **Devices**; the brushes of the open group show below |
 
 ## Brushes
 
@@ -27,8 +27,9 @@ The Room page shows the picked room at full size. Here you place tiles, secret w
 |---|---|
 | Terrain | Air, Rock, Ledge, Spikes, Back wall, Secret wall |
 | Objects | Start, Save, Torch, Heart, Sword shard, Mana vessel, Ending altar, Chest, Merchant |
-| Enemies | Crawler, Flyer, Brute, Spitter, Shield |
+| Enemies | Crawler, Flyer, Brute, Spitter, Shield, Archer, Wisp, Leaper |
 | Bosses | Boss (Gate Warden), Boss 2 (Cinder Harrier) |
+| Devices | Key, Locked door, Lever, Iron door, Moving platform, Crumbling platform. See [Keys, levers, platforms and fast travel](../world/devices.md) |
 | Relics | Dash relic, Air relic, Claw relic, Strike relic, Bolt relic |
 
 Every brush is listed with its meaning in [Tiles and objects](../reference/tiles-and-objects.md).

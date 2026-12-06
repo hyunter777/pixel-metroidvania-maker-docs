@@ -12,7 +12,7 @@ The Enemies page lists every enemy kind and both bosses with what they do and wh
 
 ## Enemy cards
 
-One card for each of the five enemies: Crawler, Flyer, Brute, Spitter and Shield Knight.
+One card for each of the eight enemies: Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp and Bog Leaper.
 
 | Part | What it shows |
 |---|---|

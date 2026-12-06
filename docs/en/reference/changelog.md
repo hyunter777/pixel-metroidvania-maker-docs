@@ -1,6 +1,6 @@
 # Changelog
 
-This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set and the combat and gear set follow it.
+This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set and the world set follow it.
 
 ## What you need
 
@@ -9,6 +9,30 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 ## Where it is
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
+
+## World set: new enemies, devices and backgrounds
+
+The world set adds three enemies, six world devices with fast travel between save stones, and new art for every area.
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| Enemies | Bone Archer (arrows in an arc, backs away), Lantern Wisp (floats through walls, scatters when hit), Bog Leaper (springs at the hero, then sits stunned). |
+| Keys and locked doors | Red, blue and gold keys; a key opens every door of its colour. |
+| Levers and iron doors | A strike on a lever lifts its iron door, in the same room or another. |
+| Platforms | Moving platforms that carry the hero; crumbling platforms that fall and come back. |
+| Fast travel | Every save stone used is a travel point; Up at a stone after saving opens the travel map. |
+| Backgrounds | New wall and rock texture, parallax layers and large props for the Keep, Cave and Ruins; deep window reveals; ledges with ends and brackets. |
+| Save | Version 5: held keys and travel stones. Older saves load with none. |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| Room page | Brushes Archer, Wisp and Leaper; a new **Devices** group with fields for colour, the lever's door and the platform run. |
+| Check page | Doors without a key, iron doors no lever names, levers that name nothing, platforms that leave the room or run through rock, short doors, crumbling platforms without room below. |
+| Sample world | 30 rooms, with the new Lock Vault above Quiet Stone. |
 
 ## Combat and gear set
 

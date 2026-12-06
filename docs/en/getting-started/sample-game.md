@@ -19,7 +19,7 @@ The kit ships with a finished sample world. Play it to see every feature at work
 | Ending Altar | 1, in the Dawn Altar |
 | Gear | 11 pieces: 4 weapons, 2 sub-weapons, 5 charms; 6 chests, 1 merchant, 2 elites. See [Combat and gear](../world/combat-and-gear.md) |
 
-A new game starts in the Ruined Gate. The route check of the sample world reads `29/29 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`.
+A new game starts in the Ruined Gate. The route check of the sample world reads `30/30 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`.
 
 ## Places of the core set
 
@@ -44,13 +44,13 @@ The two shortcut doors lead from the Sunken Vault back to the Echo Well (it open
 
 1. Open **Tools > Pixel Metroidvania Maker > Studio**.
 2. Drop `Assets/PixelMetroidvania/Data/SampleWorld.asset` on the world field if another world is open.
-3. Press `F` on the Map page to see all 29 rooms.
+3. Press `F` on the Map page to see all 30 rooms.
 
 Make a copy of `SampleWorld.asset` before you change it, so the original stays as a reference.
 
 ## Figure
 
-![The Studio Map page showing the 29 rooms of the sample world.](../../assets/sample-map.png)
+![The Studio Map page showing the 30 rooms of the sample world.](../../assets/sample-map.png)
 
 The sample world on the Map page.
 

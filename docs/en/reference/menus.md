@@ -34,7 +34,7 @@ This page lists every Unity menu item the kit adds, the assets you can create fr
 
 | Asset | What it is |
 | --- | --- |
-| `Assets/PixelMetroidvania/Data/SampleWorld.asset` | The sample world "Sunken Keep": 29 rooms and their doorways. |
+| `Assets/PixelMetroidvania/Data/SampleWorld.asset` | The sample world "Sunken Keep": 30 rooms and their doorways. |
 | `Assets/PixelMetroidvania/Data/ArtSet.asset` | Every sprite, effect sheet, material and sound the game uses. Filled by **Rebuild Art Set**. |
 | `Assets/PixelMetroidvania/Data/FeelSettings.asset` | The hero's movement, attack and damage numbers. |
 | `Assets/PixelMetroidvania/Data/WardenBoss.asset` | The Gate Warden's numbers. |

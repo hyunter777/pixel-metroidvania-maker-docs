@@ -46,6 +46,11 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `The merchant in '...' has an empty item in its stock.` | A blank row in the stock, for example after a hand edit. | Remove the row with ✕. |
 | `The merchant in '...' sells gear '...', which is not in the world's gear list.` | The stock names a piece the gear list does not have. | Remove the row with ✕, or add the piece back on the Gear page. |
 | `Gear id '...' is used twice, so a save would mix the two up.` | Two pieces in the gear list share an id. | Give one of them a new **Id** on the Gear page. |
+| `The red door in '...' never opens: there is no red key.` | A locked door (red, blue or gold) has no key of its colour anywhere in the world. | Place a **Key** of that colour, or change the door's **Colour**. |
+| `The iron door '...' in '...' never opens: no lever names it.` | No lever lifts the iron door. | Place a **Lever** and pick the door in its **Opens** list. |
+| `The lever in '...' names no iron door.` | The lever's **Opens** is empty. | Pick an iron door in **Opens**. |
+| `The lever in '...' names '...', which is not an iron door.` | The lever names a door that was removed or is something else. | Pick an iron door in **Opens**. |
+| `The moving platform in '...' runs out of the room.` | The platform's run takes it past the room's border. | Shorten **Run X** or **Run Y**. |
 
 ## Warnings
 
@@ -66,6 +71,10 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `Room '...' has no doorway path from the start room.` | No chain of doorways leads from the start room to this room, even with every ability. A shortcut door counts only from the side it opens from. | Link the room to a room the hero reaches, or turn the shortcut door so it opens from the side the hero arrives on. |
 | `The chest in '...' is in a room the new-game route never reaches.` | The chest's room is not on any path a new game can walk. | Link the room, or move the chest to a room the hero reaches. |
 | `The merchant in '...' is in a room the new-game route never reaches.` | As above, for a merchant. | Link the room, or move the merchant. |
+| `The red key in '...' opens nothing: there is no red door.` | A key has no locked door of its colour. | Place a **Locked door** of that colour, or remove the key. |
+| `The red door in '...' is 2 tiles tall; it needs 4 open tiles above its floor to close the way.` | Rock, a ledge or spikes stop the door before it is 4 tiles tall, so the hero may jump over it. The same message names an iron door by its id. | Give the door a gap of 4 open tiles above its floor. |
+| `The moving platform in '...' runs through rock.` | Rock lies on the platform's path. | Clear the path or change **Run X** and **Run Y**. |
+| `The crumbling platform in '...' needs three open tiles under its top.` | There is too little room under the platform for the hero to fall. | Open the tiles under it, or move it. |
 | `A gear item has no id, so a save can never remember it.` | A piece in the gear list has an empty id. | Type an **Id** on the Gear page. |
 | `Gear '...' can never be found: no chest holds it and no merchant sells it.` | A piece that no chest, merchant or starting weapon hands out. The Gear page shows it as **Never found**. | Put it in a chest or on a merchant's stock, or remove it. |
 

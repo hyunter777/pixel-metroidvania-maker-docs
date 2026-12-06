@@ -62,11 +62,11 @@ The Studio walks the world the way a new game does. It starts in the room that h
 
 The result is the route line at the bottom of the Studio and on the Check page, for example:
 
-`Route: 29/29 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`
+`Route: 30/30 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`
 
 | Part | Meaning |
 |---|---|
-| `29/29 rooms` | Rooms a new game reaches, out of all rooms |
+| `30/30 rooms` | Rooms a new game reaches, out of all rooms |
 | `5 abilities` | Relics found on the way (`1 ability`, or `no abilities`) |
 | `Dash > DoubleJump > ...` | The order the abilities are found |
 
