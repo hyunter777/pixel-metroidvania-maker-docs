@@ -10,6 +10,8 @@ The Check page tells you whether the world is ready to play: what a full run fin
 
 **Tools > Pixel Metroidvania Maker > Studio**, left menu **Check** (key `4`). The problems panel at the bottom of the window shows the same problems list on every page.
 
+The route runs across the top of the page. The other four cards sit two by two on a wide window and one under another on a narrow one.
+
 ## What a full run finds
 
 A table of rooms, relics, hearts, upgrades, bosses and gear chests with their count, the points each one is worth and their share of the 100% a save shows.
@@ -23,7 +25,7 @@ A table of rooms, relics, hearts, upgrades, bosses and gear chests with their co
 | Boss | 4 |
 | Chest with gear | 3 |
 
-The line under the table says what one of each is worth in this world. A save reads 100% only when everything is found.
+The line over the table says what one of each is worth in this world. A save reads 100% only when everything is found.
 
 ## Route
 
@@ -40,7 +42,7 @@ The order a new game finds the abilities in, walking only through rooms it can a
 | **Mana vessels** | How many are placed; hover to read the mana each adds |
 | **Ending altar** | `reachable` when a new game walks to it, `NOT reachable` when no route from the start leads to it, `none` when the world has no altar |
 
-With a reachable altar, a line under the table reminds you that the check only tests whether the altar is reachable. To make it the last stop, place it behind the bosses or the last gate. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md).
+With a reachable altar, a line over the table reminds you that the check only tests whether the altar is reachable. To make it the last stop, place it behind the bosses or the last gate. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md).
 
 ## Gear and gold
 
