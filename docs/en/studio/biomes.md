@@ -1,6 +1,6 @@
 # Biomes
 
-The Biomes page lists the kit's three biomes and your own. A biome of your own starts as a kit biome and takes only the pieces you change: a new sky, new rock, new light or new music. Use it for an outdoor area, a frozen tower or a sunlit garden, without changing any code.
+The Biomes page lists the kit's three biomes and your own. A biome of your own starts as a kit biome and takes only the pieces you change: a new sky, rain or snow, new rock, new light or new music. Use it for an outdoor area, a frozen tower or a sunlit garden, without changing any code.
 
 ## What you need
 
@@ -32,24 +32,61 @@ A kit biome shows its preview and two buttons:
 | Card | Fields |
 | --- | --- |
 | Name and base | **Name** for the Studio's lists. **Based on**: the kit biome that fills every empty piece. |
-| Preview | The three backdrop layers, and a sample room in the biome's tiles and props. |
-| Backdrop | **Sky**, **Far layer**, **Near layer**. The sky stays put; the far and near layers drift slower than the room. The pictures repeat side by side, so make their left and right edges meet. |
+| Preview | The backdrop as the game shows it from the room's floor, and a sample room in the biome's tiles and props. |
+| Backdrop layers | Up to six pictures behind the room, farthest first. See [Backdrop layers](#backdrop-layers). |
+| Simple backdrop | **Sky**, **Far layer**, **Near layer** at the kit's own distances. Used when the biome has no layers. |
+| Weather | **Weather** and its **Amount**. See [Weather](#weather). |
 | Walls and floors | **Rock body** (one picture cut into 16 x 16 pieces, laid over every solid tile), **Rock rim**, **Rock tiles** (16 tiles picked by their open sides), **Rock fill**, **Ledge**, **Ledge pieces**, **Back wall body**, **Back wall tiles**, **Opening edges**. |
 | Props | **Floor props**, **Ceiling props**, **Wall props**, **Tall pieces**, **Floor tufts**, **Ceiling drips**. The game sets them in rooms by itself. |
 | Light and colour | **Haze** (mist low in the room and between the backdrop layers), **Light shafts**, **Shaft strength**, **Ambient light** (the room's own light; brighter for open sky). |
 | Music | Plays in every room of the biome. |
 
-Pieces that work together come as one group: set any rock piece and the base's rock pieces stay out, so a kit texture never covers your tiles. The same goes for the back wall pieces and the ledge pieces. Rock tiles take all 16 slots; an empty slot uses the base biome's tile.
+Pieces that work together come as one group: set any rock piece and the base's rock pieces stay out, so a kit texture never covers your tiles. The same goes for the back wall pieces, the ledge pieces and the backdrop: with one backdrop picture of your own, nothing of the base's backdrop shows. Rock tiles take all 16 slots; an empty slot uses the base biome's tile.
 
 **Delete** removes the biome. Rooms, Run floors and templates that use it, in every world, go back to the biome it is based on.
+
+## Backdrop layers
+
+Press **+ Add layer** for a new layer in front of the others. The arrows move a layer back or forward, and **✕** removes it.
+
+| Field | Does |
+| --- | --- |
+| **Picture** | The layer's picture. It repeats side by side, so make its left and right edges meet. The view is 640 x 360 pixels at 16 pixels per unit. |
+| **Distance** | 1 stays still on screen like the sky; 0 moves with the room. Far hills sit near 0.9, close trees near 0.5. |
+| **Height** | Raises the picture by this many tiles; below zero lowers it. At 0 the picture sits in the middle of the view when the camera rests on the room's floor. |
+| **Drift** | Tiles per second the picture slides on its own, for clouds and fog. Below zero slides left. |
+| **Tint** | Colours the picture. A lower alpha lets the layers behind show through. |
+
+In a tall room, near layers sink as the camera climbs. Use a picture with a clear top edge there, or a taller one.
+
+![The Backdrop layers card of a biome](../../assets/studio-biomes-layers.png)
+The Backdrop layers card.
+
+## Weather
+
+| Weather | Looks like |
+| --- | --- |
+| Embers | The kit's slow sparks. |
+| None | Clear air. |
+| Rain | Slanted streaks. |
+| Snow | Slow white flakes. |
+| Leaves | Orange and green leaves on the wind. |
+| Fireflies | A few warm points that wander and fade. |
+| Dust | Small pale motes. |
+
+**Amount** 1 is the usual, 3 is a storm and 0 is none. The weather is a look only: it changes nothing in the hero's movement.
+
+![A room in the rain](../../assets/biome-rain.png)
+A room with three backdrop layers and rain.
 
 ## An outdoor room
 
 1. Press **+ New biome** and name it, for example Forest.
-2. Set **Sky**, **Far layer** and **Near layer** to your outdoor pictures, and raise **Ambient light** for daylight.
-3. On the Map page, pick a room and set its **Biome** in the side panel to Forest.
-4. On the Room page, use the **Air** brush (Terrain group) where the sky shows: Air tiles have no back wall, so the backdrop shows through.
-5. Press **▶ Play Test Room**.
+2. Press **+ Add layer** for the sky, the clouds, the hills and the trees, and set each **Picture** and **Distance**. Give the clouds a **Drift** of 0.5.
+3. Pick a **Weather**, and raise **Ambient light** for daylight.
+4. On the Map page, pick a room and set its **Biome** in the side panel to Forest.
+5. On the Room page, use the **Air** brush (Terrain group) where the sky shows: Air tiles have no back wall, so the backdrop shows through.
+6. Press **▶ Play Test Room**.
 
 ## Figure
 
@@ -60,7 +97,7 @@ The Biomes page with a kit biome picked: its backdrop layers and a sample room.
 
 1. The new biome is in the list and in the **Biome** choices of the side panel, the Settings page and the Run page.
 2. The preview shows your pictures, with the base biome's pieces where you left fields empty.
-3. In a play test, the room shows your backdrop, light and music.
+3. In a play test, the room shows your backdrop, weather, light and music.
 
 ## Related pages
 
