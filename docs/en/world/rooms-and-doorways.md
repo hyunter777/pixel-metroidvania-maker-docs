@@ -34,6 +34,7 @@ A room made by **Add Room** without a template has a one-tile outer wall, a two-
 ### Long and outdoor rooms
 
 - The view scrolls through the whole room, so one room of 16 screens is a level the hero runs through without a fade.
+- Two rooms of the same biome are joined: at the doorway the view slides from one room into the other in about half a second, with both rooms in sight. The hero keeps walking in slow motion and the enemies wait. A doorway into another biome fades. Turn **Join rooms** off on the [Settings](../studio/settings.md) page to fade at every doorway.
 - **Open air** in the side panel makes a room an outdoor room: the back wall goes, and so does a ceiling up to four tiles thick. Floors, ledges, pillars and objects stay. The room's top edge still stops the hero.
 - A boss in a long room sleeps until the hero is about a screen and a half away.
 

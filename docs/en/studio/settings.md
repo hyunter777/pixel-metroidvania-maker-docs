@@ -18,6 +18,7 @@ The Settings page holds what belongs to the whole world: its title, ending text,
 | **Ending text** | Shown line by line on the ending screen, under the title. Empty: `THE JOURNEY IS COMPLETE` |
 | **Credits** | One name or role per line. They scroll under the ending's numbers. Empty: no credits |
 | **Start room** | The room a new game begins in |
+| **Join rooms** | On: between two rooms of the same biome the view slides through the doorway. Off: every doorway fades. See [Rooms and doorways](../world/rooms-and-doorways.md) |
 | **Biome of new rooms** | The biome a room gets from **Add Room** (Keep, Cave, Ruins, Forest or a biome of your own). Remembered on this computer for each world |
 | **Skills and upgrades** | A card with the mana, heal, Spirit Bolt and sword numbers from `FeelSettings` (see below) |
 | **Rebuild Art Set** | Reads every picture under `Assets/PixelMetroidvania/Art` again. Use it after you replace sprites with your own of the same name |
