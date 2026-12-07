@@ -55,6 +55,7 @@ When an object is picked, the side panel shows it:
 | Field | What it does |
 |---|---|
 | X / Y | Tiles from the left and up from the bottom of the room |
+| **Relic** | For relics: the ability it gives. Changing it gives the relic a new save id |
 | **Save id** | For save stones, relics, heart vessels, sword shards, mana vessels, chests and bosses: the name the save uses to remember that it was taken, opened or beaten |
 | **Elite** | Enemies only: makes it an elite (ember-gold rim, tougher, more gold). The line under it shows the gold it drops. On the room an elite has a gold outline |
 | **Holds** | Chests only: a piece of gear from the world's gear list, or **Gold**. A warning shows when another chest holds the same piece |

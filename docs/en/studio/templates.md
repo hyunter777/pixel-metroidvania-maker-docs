@@ -18,7 +18,7 @@ Map page, tool **Add Room**. The template list opens on the left of the map. Tem
 | Corridor | 2 × 1 | One-way ledges at two heights and one Crawler |
 | Shaft | 1 × 2 | One-way ledges four tiles apart, taking turns left and right, so the hero climbs straight up |
 | Save Room | 1 × 1 | A save stone on a low step between two torches |
-| Relic Room | 1 × 1 | A Dash relic on a stone pedestal; change the relic on the Room page |
+| Relic Room | 1 × 1 | A Dash relic on a stone pedestal; pick it on the Room page and choose another in **Relic** in the side panel |
 | Boss Room | 2 × 1 | The Gate Warden with side ledges and a middle bridge |
 
 Each row of the list shows a small picture, the size, and marks: `☠` boss, `S` save stone, `◆` relic. The picked template's description shows under the list.
