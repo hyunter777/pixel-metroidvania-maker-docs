@@ -39,9 +39,13 @@ Music rules: a room with an unbeaten boss plays the boss music from the moment t
 
 When a biome entry of the Art Set has no tiles, its rooms use the Keep tiles, backgrounds and music.
 
+## Biomes of your own
+
+Make more biomes on the Studio's [Biomes](../studio/biomes.md) page: start from a kit biome and change the sky, the tiles, the light or the music. A room picks one in the same **Biome** field as the kit's three.
+
 ## The sample world
 
-The sample world `Assets/PixelMetroidvania/Data/SampleWorld.asset` uses all three biomes: 9 Keep rooms, 6 Cave rooms and 10 Ruins rooms.
+The sample world `Assets/PixelMetroidvania/Data/SampleWorld.asset` uses all three biomes: 11 Keep rooms, 6 Cave rooms and 13 Ruins rooms.
 
 ## New-room biome
 
@@ -67,6 +71,7 @@ Rooms of the sample world in Keep, Cave and Ruins.
 
 ## Related pages
 
+- [Biomes page](../studio/biomes.md)
 - [Settings](../studio/settings.md)
 - [Room](../studio/room.md)
 - [Replacing the art](../extending/art.md)

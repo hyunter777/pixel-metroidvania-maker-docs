@@ -15,6 +15,7 @@ All 36 image slots are listed below. Each lives under `docs/assets/<asset-id>.pn
 | `studio-templates` | needed | `studio/templates.md` | Add Room tool with the template list and the green fit outline |
 | `studio-room` | needed | `studio/room.md` | Room page with Game tiles preview and a picked object |
 | `studio-enemies` | needed | `studio/enemies.md` | Enemies page with enemy and boss cards |
+| `studio-biomes` | needed | `studio/biomes.md` | Biomes page with a kit biome picked and its preview |
 | `studio-check` | needed | `studio/check.md` | Check page with the completion table and problems |
 | `studio-playtest` | needed | `studio/play-test.md` | Play Test page |
 | `studio-settings` | needed | `studio/settings.md` | Settings page |

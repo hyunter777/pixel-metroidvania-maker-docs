@@ -34,6 +34,7 @@ The run set adds a second way to play every world: runs made fresh from rooms yo
 | Window | A new look: the left menu in groups with counts, a status badge on the top bar, the problems panel at the bottom, a list and a detail on the Enemies and Gear pages, cards on every form page (two by two on the Check page of a wide window), and the side panel on the Map and Room pages only. |
 | Light | A faint shaft of light falls through every opening in the back wall: cold moonlight in the keep, teal in the cave, warm sun in the ruins. |
 | Jump reach | The Check page warns when a relic, an upgrade or the Ending Altar is out of jump reach of every floor the hero can get to. It also warns when one sits in a gap too low for the hero. The Corridor template's low ledges now reach within one running jump of the high ones. |
+| Biomes page | The kit's three biomes and biomes of your own: a new biome takes only the pieces you change (backdrop layers, rock, back wall, ledges, props, light, music) from a kit biome. Every biome choice lists them. Key `9`. See [Biomes](../studio/biomes.md). |
 | Your own objects | A class with a `MakerObject` attribute becomes a Room page brush; the world saves it and the game spawns it. Game events (`GameEvents`) for rooms, saves, pickups, kills, bosses, hits, gold and the ending. Three examples in `Assets/PixelMetroidvania/Examples/Extensions`. See [Your own objects and events](../extending/own-objects.md). |
 | Objects | A picked relic has a **Relic** choice in the side panel. A new gear list starts with a sword icon. |
 
