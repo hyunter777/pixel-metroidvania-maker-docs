@@ -20,9 +20,9 @@ A world is a grid of screen-sized cells. This page gives the sizes of screens an
 | One screen (one cell of the map) | 40 tiles wide, 23 tiles tall (`WorldData.CellW`, `WorldData.CellH`) |
 | One tile | 16 pixels |
 | Game camera | 640x360 pixels, so 40 x 22.5 tiles of one screen are in view |
-| Room width | 1 to 4 screens (side panel **Width**) |
-| Room height | 1 to 3 screens (side panel **Height**) |
-| Largest room | 4x3 screens: 160 x 69 tiles |
+| Room width | 1 to 16 screens (side panel **Width**) |
+| Room height | 1 to 6 screens (side panel **Height**) |
+| Largest room | 16x6 screens: 640 x 138 tiles |
 | Tile position inside a room | x counts from the left edge, y counts up from the bottom row |
 
 A room covers a block of cells. Two rooms never share a cell: the Studio refuses a resize or move that runs into another room and shows "Another room is in the way".
@@ -31,12 +31,18 @@ A room covers a block of cells. Two rooms never share a cell: the Studio refuses
 
 A room made by **Add Room** without a template has a one-tile outer wall, a two-tile floor, a one-tile ceiling, back wall behind every open tile and two torches. Its id is `room` plus a number (for example `room26`) and its name is `Room` plus a number. Rooms made from a template take the template's tiles and objects instead; see [Room templates](../studio/templates.md).
 
+### Long and outdoor rooms
+
+- The view scrolls through the whole room, so one room of 16 screens is a level the hero runs through without a fade.
+- **Open air** in the side panel makes a room an outdoor room: the back wall goes, and so does a ceiling up to four tiles thick. Floors, ledges, pillars and objects stay. The room's top edge still stops the hero.
+- A boss in a long room sleeps until the hero is about a screen and a half away.
+
 ### Resizing, moving and deleting
 
 | Action | What happens to doorways and objects |
 |---|---|
-| Grow a room | Tiles stay where they are, anchored at the bottom-left corner. Doorways between the room's own cells are removed. |
-| Shrink a room | As above, and objects outside the new size are removed. |
+| Grow a room | Tiles stay where they are, anchored at the bottom-left corner. An outdoor room (open along the top) grows outdoors, any other room gets back wall and a ceiling. Doorways between the room's own cells are removed. |
+| Shrink a room | As above, and objects outside the new size are removed. The Studio says how many; `Ctrl+Z` brings them back. |
 | Move rooms | Doorways between rooms that move together move along. Doorways to rooms left behind are removed. |
 | Delete rooms | Every doorway that touches a deleted room is removed. A world keeps at least one room. |
 

@@ -63,7 +63,7 @@ Touching any enemy costs the hero one heart. Enemies come back each time the her
 ## Boss room sealing
 
 1. A boss sleeps until the fight starts.
-2. The fight starts when the hero stands on the ground more than 4 tiles inside the room from its left and right edges. A sword hit also wakes the boss.
+2. The fight starts when the hero stands on the ground more than 4 tiles inside the room from its left and right edges, and within a screen and a half of the boss. A sword hit also wakes the boss.
 3. Every open doorway of the room closes, the boss name appears with `THE DOORS SLAM SHUT`, and the boss music plays (`Assets/PixelMetroidvania/Audio/Music/boss.ogg`, or `harrier.ogg` for the Cinder Harrier).
 4. A boss bar shows the boss health while it fights.
 5. When the boss falls, the doors open and `GATE WARDEN FALLS` / `THE WAY IS OPEN` appears (with the boss's own name). When the last boss of a world with two or more bosses falls, `EVERY GUARDIAN HAS FALLEN` appears with the completion line.

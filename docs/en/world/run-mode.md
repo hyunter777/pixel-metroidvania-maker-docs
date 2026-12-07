@@ -42,7 +42,7 @@ The line at the bottom left shows the floor, the souls of this run and the seed.
 | First room | Needs a doorway on the right. The hero starts on open floor near its left wall. |
 | Last room | Needs a doorway on the left. The way down stands on open floor near its right wall. |
 | Boss | Only the last floor's last room has a boss. Boss rooms are never used elsewhere. |
-| Tall rooms | A room two or three screens tall can be entered on one row and left on another; the next room lines up with that doorway. |
+| Tall rooms | A room two or more screens tall can be entered on one row and left on another; the next room lines up with that doorway. |
 | Variety | A room never follows itself, and a floor uses each template once before it repeats one. |
 | Seed | The same seed always makes the same floors. |
 

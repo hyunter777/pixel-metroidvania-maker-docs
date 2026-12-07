@@ -18,7 +18,7 @@ No. Rooms, doorways, gates, pickups, enemies and bosses are all placed in the St
 
 ### How large can a room be?
 
-A room is 1 to 4 screens wide and 1 to 3 screens high. One screen is 40x23 tiles. Set the size with the **Width** and **Height** sliders in the side panel. See [Rooms and doorways](../world/rooms-and-doorways.md).
+A room is 1 to 16 screens wide and 1 to 6 screens high, and the view scrolls through it without a break. One screen is 40x23 tiles. Set the size with the **Width** and **Height** sliders in the side panel. See [Rooms and doorways](../world/rooms-and-doorways.md).
 
 ### How do I choose where a new game starts?
 

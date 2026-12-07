@@ -43,10 +43,10 @@ With **Game tiles** on, a secret wall shows as rock with its cracks plain and a 
 | Left drag | Places the brush; terrain follows the mouse in a line with no gaps |
 | Right drag | Erases with any tool. Erasing an object removes the object first |
 | Click an object | Picks it; drag it to move it. A rock tile or another object refuses the move |
-| Wheel | Zooms around the mouse (12.5% to 400%) |
+| Wheel | Zooms around the mouse (5% to 400%) |
 | Middle drag, or `Space` + drag | Scrolls the room |
 
-Objects go one per click. Placing an object on rock or on a secret wall turns that tile into back wall so the object has room to stand.
+Objects go one per click. Placing an object on rock or on a secret wall turns that tile into back wall (air in an outdoor room) so the object has room to stand.
 
 ## Object properties
 

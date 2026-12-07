@@ -69,7 +69,7 @@ The map screen shows every room the hero has entered, centred on the current roo
 | `MAP` and the room name | The header and the name of the room the hero is in. |
 | Rooms | Rooms entered; screens of a room never entered are dimmed. |
 | Doorways and gates | Doorways between rooms; closed gates as violet bars. |
-| Marks | SAVE (rooms with a save stone), BOSS (living bosses), RELIC and HEART (pickups still out there), GATE. |
+| Marks | SAVE (save stones) and BOSS (living bosses) in screens the hero has walked, RELIC and HEART (pickups still out there), GATE. |
 | Hero | A blinking mark where the hero stands. |
 | Completion line | For example `73%  ROOMS 18/25  RELICS 2/4  HEARTS 1/3  BOSSES 1/2`. |
 

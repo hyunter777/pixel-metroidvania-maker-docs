@@ -85,7 +85,7 @@ A room with three backdrop layers and rain.
 2. Press **+ Add layer** for the sky, the clouds, the hills and the trees, and set each **Picture** and **Distance**. Give the clouds a **Drift** of 0.5.
 3. Pick a **Weather**, and raise **Ambient light** for daylight.
 4. On the Map page, pick a room and set its **Biome** in the side panel to Forest.
-5. On the Room page, use the **Air** brush (Terrain group) where the sky shows: Air tiles have no back wall, so the backdrop shows through.
+5. Set its **Width**, up to 16 screens, and press **Open air**: the back wall and the ceiling go, and the backdrop shows through. For a window in an indoor room, use the **Air** brush (Terrain group) on the Room page.
 6. Press **▶ Play Test Room**.
 
 ## Figure

@@ -25,7 +25,7 @@ Palette group **Terrain**.
 | `w` | Back wall | None | Wall tile behind the room, for depth. |
 | `x` | Secret wall | Solid | Looks like rock with faint cracks on faces open to air. Breaks after 3 sword hits and becomes air; the save keeps it broken. Objects on it get a `buried in rock` warning. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md). |
 
-Erasing a tile (right drag) leaves back wall inside the room, and air on the outer wall, the two floor rows and the top row. The Box tool (R, or Shift+drag) fills a box with a Terrain brush.
+Erasing a tile (right drag) leaves back wall inside the room, and air on the outer wall, the two floor rows and the top row. In an outdoor room (open along the top) it leaves air everywhere. The Box tool (R, or Shift+drag) fills a box with a Terrain brush.
 
 ## Objects
 
