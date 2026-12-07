@@ -10,7 +10,7 @@ This page lists the problems that come up after importing the kit or while testi
 ## Where it is
 
 - Project settings: **Edit > Project Settings > Graphics**, **Quality** and **Player**.
-- The Studio: **Tools > Pixel Metroidvania Maker > Studio**, with the **Settings** page and the problems list in the side panel.
+- The Studio: **Tools > Pixel Metroidvania Maker > Studio**, with the **Settings** page and the problems panel at the bottom.
 - The game scene: `Assets/PixelMetroidvania/Scenes/SampleGame.unity`.
 
 ## Problems and fixes
@@ -27,7 +27,7 @@ This page lists the problems that come up after importing the kit or while testi
 | The Console shows "Missing effect sheet". | A file under `Art/Vfx` was renamed or removed. | Restore the file with its original name and `.json`, then rebuild. |
 | A sound or the music is silent. | The `.ogg` file is missing or renamed, or the volume is low. | Check the names in [Sounds and music](../extending/sounds.md), rebuild, and check MASTER, MUSIC and SFX in the game's settings menu. |
 | Sprites look blurry or uneven. | The art is not at 16 pixels per tile, or the file was imported by hand with other settings. | Resize the art to the kit's scale and run **Rebuild Art Set**, which sets point filter and no compression. |
-| **▶ Play from Start** shows "The world has errors (see Problems). Play anyway?" | The problems list has at least one error. | Press **Cancel**, open the problems list in the side panel and fix the red lines. See [Problems list](problems.md). |
+| **▶ Play from Start** shows "The world has errors (see Problems). Play anyway?" | The problems list has at least one error. | Press **Cancel**, read the problems panel at the bottom of the Studio and fix the red lines. See [Problems list](problems.md). |
 | The Studio shows "Pick a World asset above, or press New World." | The Studio has no world loaded. | Pick a world in the top bar, or press **New World**. |
 | "Select a room first" appears on **▶ Play Test Room**. | No room is selected. | Click a room on the Map page, then press the button again. |
 | The hero appears in the middle of the start room. | The start room has no Player Start. | Place the **Start** brush where the hero begins. The problems list shows this as a warning. |

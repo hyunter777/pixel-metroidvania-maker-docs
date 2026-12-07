@@ -12,7 +12,7 @@ The Run page sets up [Run mode](../world/run-mode.md): which rooms runs copy, th
 
 ## Run mode on
 
-**Run mode on (RUN shows on the title screen)** turns the mode on. The first time it fills in three floors (Keep, Cave, Ruins), the start abilities and five upgrades; change them freely. With it off the page shows nothing else and the Check page reports nothing about runs.
+**Run mode on** turns the mode on; the line under it says that RUN shows on the title screen. The first time it fills in three floors (Keep, Cave, Ruins), the start abilities and five upgrades; change them freely. With it off the page shows nothing else and the Check page reports nothing about runs.
 
 Run messages from the Check page show at the top of the page while Run mode is on.
 
@@ -33,7 +33,7 @@ One row per room of the world.
 
 ## Floors
 
-One box per floor, played from the top down. The last floor ends with the boss.
+One card per floor, played from the top down. The last floor ends with the boss.
 
 | Field | What it sets |
 |---|---|
@@ -43,7 +43,7 @@ One box per floor, played from the top down. The last floor ends with the boss.
 | **Enemies** | Share of each template's enemies that appear, 0 to 1. |
 | **Elites** | Chance each enemy that appears is an elite, 0 to 1. |
 
-**Remove** takes a floor out (one floor always stays). **Add floor** adds one after the last, up to six.
+**Remove** takes a floor out (one floor always stays). **+ Add floor** adds one after the last, up to six.
 
 ## Start and souls
 
@@ -55,7 +55,7 @@ One box per floor, played from the top down. The last floor ends with the boss.
 
 ## Upgrades bought with souls
 
-One row per upgrade: name, kind, the amount (Heart, Gold, Mana) or the ability or gear it gives, the cost in souls and the id. **×** removes it; **Add upgrade** adds one, up to 12 (as many as the UPGRADES menu shows).
+One card per upgrade, with its cost in souls as a badge: **Name**, **Gives** (the kind), the **Amount** (Heart, Gold, Mana) or the **Ability** or **Gear** it gives, **Cost (souls)** and **Id**. **Remove** takes it out; **+ Add upgrade** adds one, up to 12 (as many as the UPGRADES menu shows).
 
 !!! warning
     The id is what a player's run profile remembers. Change it after release and players lose that upgrade.
@@ -80,6 +80,12 @@ The preview draws the floor's rooms as boxes in the floor's biome colour, each w
 5. Press **▶ Play Test Run**.
 
 Every change can be undone with `Ctrl+Z`.
+
+## Figure
+
+![The Run page with Run mode on and the rooms used as templates.](../../assets/studio-run.png)
+
+The Run page of the sample world: sixteen of thirty rooms are templates.
 
 ## Check your result
 

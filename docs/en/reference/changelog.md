@@ -31,6 +31,7 @@ The run set adds a second way to play every world: runs made fresh from rooms yo
 | Room page | **Run template** in the side panel. |
 | Check page | Run messages: no templates, rooms that open on one side only, no boss room, too few templates, unknown upgrades. |
 | Sample world | Sixteen run templates and three floors. |
+| Window | A new look: the left menu in groups with counts, a status badge on the top bar, the problems panel at the bottom, a list and a detail on the Enemies and Gear pages, cards on every form page, and the side panel on the Map and Room pages only. |
 
 ## World set: new enemies, devices and backgrounds
 

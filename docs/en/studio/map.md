@@ -82,7 +82,7 @@ The Map page with a group of rooms picked.
 
 ## Check your result
 
-The Check page and the status line show `Route:` with every room reachable.
+The Check page and the problems panel show `Route:` with every room reachable.
 
 ## Related pages
 

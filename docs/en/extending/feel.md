@@ -104,7 +104,7 @@ Units are tiles (one tile is 16 pixels) and seconds. Speeds are tiles per second
 | Drops | 5 entries | One entry per enemy kind: **Kind**, **Mana Orbs** and **Health Chance**. Shipped: Crawler 1 and 0.15, Flyer 1 and 0.15, Spitter 2 and 0.2, Brute 3 and 0.35, Shield Knight 3 and 0.35. |
 | Secret Wall Hits | 3 | Sword hits a secret wall takes before it breaks. |
 
-Bosses do not use this group: they always drop 6 mana orbs and a health orb. The **Drops** row on the Studio's Enemies page edits the same list, and the **Skills and upgrades** fold-out on the Settings page edits the Mana, Heal and Spirit Bolt groups. See [Skills, mana and upgrades](../world/skills-and-upgrades.md).
+Bosses do not use this group: they always drop 6 mana orbs and a health orb. The **Drops** card on the Studio's Enemies page edits the same list, and the **Skills and upgrades** card on the Settings page edits the Mana, Heal and Spirit Bolt groups. See [Skills, mana and upgrades](../world/skills-and-upgrades.md).
 
 ### Damage
 

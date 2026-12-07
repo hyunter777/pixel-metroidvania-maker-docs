@@ -38,7 +38,7 @@ The world has one room, **Entrance**, with a Player Start, and the Map page show
 
 1. Press `4` for the Check page.
 2. The route reads `3/3 rooms, 1 ability: Dash`: a new game finds the Dash before the gate.
-3. Fix any problem in the list by clicking it. The list ends at `Problems: none — ready to play.`
+3. The list holds one warning: `There is no Ending Altar, so the game has no ending.` The world plays without one. To finish the game, double-click the boss room, open the **Objects** group, choose **Ending altar** and click a tile just above the floor behind the boss. The list then reads `No problems: ready to play.`
 
 ## 6. Play it
 
@@ -54,7 +54,7 @@ The finished world: Entrance, Corridor and Boss Room.
 
 ## Check your result
 
-The Check page shows the route `3/3 rooms` and no errors, and the game opens the crystal wall only after the Dash relic is taken.
+The Check page shows the route `3/3 rooms` and no errors (the top bar badge reads **Ready**, or **1 warning** without the altar), and the game opens the crystal wall only after the Dash relic is taken.
 
 ## Next steps
 

@@ -19,7 +19,7 @@ The Settings page holds what belongs to the whole world: its title, ending text,
 | **Credits** | One name or role per line. They scroll under the ending's numbers. Empty: no credits |
 | **Start room** | The room a new game begins in |
 | **Biome of new rooms** | The biome a room gets from **Add Room** (Keep, Cave or Ruins). Remembered on this computer for each world |
-| **Skills and upgrades** | A fold-out with the mana, heal, Spirit Bolt and sword numbers from `FeelSettings` (see below) |
+| **Skills and upgrades** | A card with the mana, heal, Spirit Bolt and sword numbers from `FeelSettings` (see below) |
 | **Rebuild Art Set** | Reads every picture under `Assets/PixelMetroidvania/Art` again. Use it after you replace sprites with your own of the same name |
 | **Show World File** | Selects the world asset in the Project window |
 | **Open Game Scene** | Opens `Assets/PixelMetroidvania/Scenes/SampleGame.unity`, the scene the game and play tests run in |
@@ -29,7 +29,7 @@ The Settings page holds what belongs to the whole world: its title, ending text,
 
 ## Skills and upgrades
 
-Open the **Skills and upgrades** fold-out to change these numbers. They live in `Assets/PixelMetroidvania/Data/FeelSettings.asset`, so they apply to every world in the project. Changes are saved with the project and used by the next play test.
+Change these numbers on the **Skills and upgrades** card. They live in `Assets/PixelMetroidvania/Data/FeelSettings.asset`, so they apply to every world in the project. Changes are saved with the project and used by the next play test.
 
 | Group | Fields (default) |
 |---|---|

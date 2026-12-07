@@ -16,7 +16,7 @@ Each boss reads its health, speed, timings and attacks from a data asset. This p
 
 Both fields sit on the game object `Pixel Metroidvania Game` in the sample scene. A boss whose field is empty uses the built-in numbers in the code, so the game always runs.
 
-In the Studio, open the **Enemies** page. Each boss card has a **Numbers** fold-out that shows every field of the boss asset with its heading and tooltip. It edits the same asset as the Inspector, changes can be undone, and the next play test uses them. **▶ Fight** on the card starts a play test in that boss's room, with the abilities and hearts set on the Play Test page.
+In the Studio, open the **Enemies** page and click a boss in the list. Its **Numbers** card shows every field of the boss asset with its heading and tooltip. It edits the same asset as the Inspector, changes can be undone, and the next play test uses them. **▶ Fight** above the card starts a play test in that boss's room, with the abilities and hearts set on the Play Test page.
 
 Units are tiles (16 pixels) and seconds.
 
@@ -60,17 +60,17 @@ The attack order is part of each boss's code, not a number:
 ## Workflow
 
 1. Open **Tools > Pixel Metroidvania Maker > Studio** and pick the **Enemies** page.
-2. Under the Gate Warden card, open **Numbers (health, speed, attacks…)**.
+2. Click **Gate Warden** in the list and scroll to the **Numbers** card.
 3. Change **Max Health** from 30 to 20.
-4. Press **▶ Fight** on the Gate Warden card. The Studio saves the world, opens the game scene and starts the fight in the Warden's room.
+4. Press **▶ Fight** at the top of the Gate Warden page. The Studio saves the world, opens the game scene and starts the fight in the Warden's room.
 5. Stop Play Mode when you are done, and set the value back if you want the shipped fight.
 
-To give another world its own boss tuning, choose **Assets > Create > Pixel Metroidvania Maker > Boss Data** or **Harrier Data**, change the new asset, and drag it onto the **Boss Data** or **Harrier Data** field of `Pixel Metroidvania Game`. The Numbers fold-out on the Enemies page always edits `WardenBoss.asset` and `HarrierBoss.asset`; edit any other boss asset in the Inspector.
+To give another world its own boss tuning, choose **Assets > Create > Pixel Metroidvania Maker > Boss Data** or **Harrier Data**, change the new asset, and drag it onto the **Boss Data** or **Harrier Data** field of `Pixel Metroidvania Game`. The Numbers card on the Enemies page always edits `WardenBoss.asset` and `HarrierBoss.asset`; edit any other boss asset in the Inspector.
 
 ## Figure
 
-![Boss Numbers fold-out on the Enemies page](../../assets/extend-boss.png)
-The Numbers fold-out under a boss card on the Studio's Enemies page.
+![Boss Numbers card on the Enemies page](../../assets/extend-boss.png)
+The Gate Warden's Numbers card on the Studio's Enemies page.
 
 ## Check your result
 

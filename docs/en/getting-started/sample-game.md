@@ -56,7 +56,7 @@ The sample world on the Map page.
 
 ## Check your result
 
-The Check page of the sample world reads `Problems: none — ready to play.`
+The Check page of the sample world reads `No problems: ready to play.`, and the top bar badge reads **Ready**.
 
 ## Related pages
 

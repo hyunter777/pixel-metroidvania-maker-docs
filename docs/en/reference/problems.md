@@ -8,18 +8,18 @@ The Studio checks the world after every change and lists each mistake it finds. 
 
 ## Where it is
 
-- The Problems list is in the side panel and, in full, on the [Check](../studio/check.md) page.
-- The status line at the bottom of the Studio shows the counts; clicking it opens the Check page.
+- The Problems list is in the problems panel at the bottom of the Studio and on the [Check](../studio/check.md) page.
+- The badge on the top bar shows the counts: **Ready**, `n warnings` or `n errors`. Clicking it shows or hides the problems panel.
 - Code: `Assets/PixelMetroidvania/Runtime/Data/WorldCheck.cs`.
 
 ## Reading the list
 
 | Part | Meaning |
 |---|---|
-| `Problems: none — ready to play.` | The world has no errors and no warnings. |
-| `Problems: 1 error(s), 2 warning(s)` | The counts of each level. |
-| Red error icon | Something is broken: the world loads, but a part of it does not work. **▶ Play from Start** asks "The world has errors (see Problems). Play anyway?" |
-| Yellow warning icon | The world plays, but a rule of good design is broken. |
+| `No problems: ready to play.` | The world has no errors and no warnings. |
+| `PROBLEMS (3)` | The panel's title: the number of problems. The top bar badge splits it into errors and warnings. |
+| Red line | An error. Something is broken: the world loads, but a part of it does not work. **▶ Play from Start** asks "The world has errors (see Problems). Play anyway?" |
+| Orange line | A warning. The world plays, but a rule of good design is broken. |
 | Click a line | A doorway problem shows the doorway on the map; an object problem opens the room and picks the object; a room problem opens the room. The place blinks yellow. A line about the whole world has no place to show. |
 
 In the messages below, `'...'` stands for a room name, `<Kind>` for an object kind such as `DashRelic` or `Warden` (see [Tiles and objects](tiles-and-objects.md)), and `X` for an ability name: Dash, Double Jump, Wall Jump, Down Slam or Spirit Bolt.
@@ -103,11 +103,11 @@ Run mode's errors keep **RUN** off the title screen and disable **▶ Play Test 
 ## Figure
 
 ![The Problems list on the Check page](../../assets/ref-problems.png)
-The Problems list on the Check page, with two rooms that no doorway reaches.
+The Problems list on the Check page and in the problems panel, with two rooms that no doorway reaches.
 
 ## Check your result
 
-- The list reads `Problems: none — ready to play.`
+- The list reads `No problems: ready to play.`
 - **▶ Play from Start** starts without the errors dialog.
 
 ## Related pages

@@ -10,7 +10,7 @@ The kit has eight enemies and two bosses. This page lists their health and behav
 ## Where it is
 
 - Enemies are placed on the [Room](../studio/room.md) page, palette group **Enemies** (Crawler, Flyer, Brute, Spitter, Shield, Archer, Wisp, Leaper). Bosses are in the group **Bosses** (Boss, Boss 2).
-- The [Enemies](../studio/enemies.md) page lists each kind with its health, a **Show** button and, for bosses, **▶ Fight** and the **Numbers** fold-out.
+- The [Enemies](../studio/enemies.md) page lists each kind with its health, a **Show** button and, for bosses, **▶ Fight** and the **Numbers** card.
 - Boss numbers live in `Assets/PixelMetroidvania/Data/WardenBoss.asset` and `Assets/PixelMetroidvania/Data/HarrierBoss.asset`. See [Boss numbers](../extending/boss-numbers.md).
 - Code: `Assets/PixelMetroidvania/Runtime/Game/Enemies.cs`, `Assets/PixelMetroidvania/Runtime/Game/Enemies3.cs`, `Assets/PixelMetroidvania/Runtime/Game/Enemies4.cs`, `Assets/PixelMetroidvania/Runtime/Game/Warden.cs` and `Assets/PixelMetroidvania/Runtime/Game/Harrier.cs`.
 

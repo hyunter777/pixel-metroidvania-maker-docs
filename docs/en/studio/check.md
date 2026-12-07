@@ -8,7 +8,7 @@ The Check page tells you whether the world is ready to play: what a full run fin
 
 ## Where it is
 
-**Tools > Pixel Metroidvania Maker > Studio**, left menu **Check** (key `4`), or click the status line at the bottom of the window. The side panel shows the same problems list on the other pages.
+**Tools > Pixel Metroidvania Maker > Studio**, left menu **Check** (key `4`). The problems panel at the bottom of the window shows the same problems list on every page.
 
 ## What a full run finds
 
@@ -56,7 +56,7 @@ A line under the table compares the two. Enemies come back when a room is entere
 
 ## Problems
 
-The list is rebuilt after every change. A red icon is an error: something is broken. A yellow icon is a warning: the world plays, but a rule of thumb is broken.
+The list is rebuilt after every change. A red line is an error: something is broken. An orange line is a warning: the world plays, but a rule of thumb is broken.
 
 Click a problem to go to it:
 
@@ -64,7 +64,7 @@ Click a problem to go to it:
 - A problem about a doorway shows the doorway on the Map page.
 - A problem about a room opens that room.
 
-The place blinks with a yellow outline for about two seconds. Problems about the whole world (for example no save stone) are grey and have nowhere to go.
+The place blinks with a yellow outline for about two seconds. Problems about the whole world (for example no save stone) have nowhere to go.
 
 Every message and its fix is listed in [Problems list](../reference/problems.md).
 
@@ -72,7 +72,7 @@ Every message and its fix is listed in [Problems list](../reference/problems.md)
 
 1. Open **Check**.
 2. Click the first problem and fix it on the page that opens.
-3. Repeat until the list reads `Problems: none — ready to play.`
+3. Repeat until the list reads `No problems: ready to play.`
 
 ## Figure
 
@@ -82,7 +82,7 @@ The Check page of the sample world.
 
 ## Check your result
 
-The page shows `Problems: none — ready to play.` and the route reaches every room.
+The page shows `No problems: ready to play.` and the route reaches every room.
 
 ## Related pages
 
