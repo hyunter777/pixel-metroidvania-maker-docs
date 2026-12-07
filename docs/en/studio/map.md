@@ -59,7 +59,7 @@ The line next to the tools repeats what the current tool does. After each click 
 |---|---|
 | **Name** | The name on the map and in the slot list of the title screen |
 | **Width** / **Height** | Screens across (1 to 16) and down (1 to 6). A drag counts when you let go, a typed number when you press `Enter`. A size that overlaps another room is refused |
-| **Biome** | **Keep**, **Cave** or **Ruins**: tiles, backgrounds, light and music (see [Biomes](../world/biomes.md)) |
+| **Biome** | **Keep**, **Cave**, **Ruins**, **Forest** or a biome of your own: tiles, backgrounds, light and music (see [Biomes](../world/biomes.md)) |
 | **Run template** | [Run mode](../world/run-mode.md) can copy this room to make its floors (also on the [Run](run.md) page) |
 | **Make start room** | A new game starts in this room |
 | **Delete room** | Deletes the room and its doorways |

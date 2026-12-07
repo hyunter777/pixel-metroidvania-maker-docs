@@ -106,9 +106,9 @@ The completion percentage on the slot list, the map screen and the Check page we
 
 The percentage is the points found divided by the points in the world, rounded down. It reads 100% only when everything is found; until then it stops at 99%.
 
-The sample world holds 29 rooms, 5 relics, 4 heart vessels, 4 upgrades (2 sword shards, 2 mana vessels) and 2 bosses: 29 + 15 + 8 + 8 + 8 = 68 points. One relic there is worth about 4.4%.
+The sample world holds 32 rooms, 5 relics, 4 heart vessels, 4 upgrades (2 sword shards, 2 mana vessels) and 2 bosses: 32 + 15 + 8 + 8 + 8 = 71 points. One relic there is worth about 4.2%.
 
-The map screen shows the same numbers as one line, for example `63%  ROOMS 22/29  RELICS 3/5  HEARTS 2/4  UPGRADES 2/4  BOSSES 1/2`. A kind the world does not hold is left out of the line.
+The map screen shows the same numbers as one line, for example `63%  ROOMS 22/32  RELICS 3/5  HEARTS 2/4  UPGRADES 2/4  BOSSES 1/2`. A kind the world does not hold is left out of the line.
 
 ## Workflow
 

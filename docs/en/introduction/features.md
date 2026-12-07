@@ -21,11 +21,11 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Map and completion | A map of visited rooms and a gear screen in the pause menu; a completion percentage per save |
 | Saves | Three slots with room, play time, completion, gold and gear; a backup of the last good save |
 | Settings | Sound volumes, screen mode and size, screen shake, hit stop, key rebinding |
-| Look | 640x360 pixel-perfect screen, 2D lights, three biomes (Keep, Cave, Ruins) with their own tiles, backgrounds, light and music |
+| Look | 640x360 pixel-perfect screen, 2D lights, four biomes (Keep, Cave, Ruins and the outdoor Forest) with their own tiles, backgrounds, light and music |
 
 ## The sample world
 
-30 rooms in three biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, six chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
+32 rooms in four biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, nine chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 

@@ -1,6 +1,6 @@
 # Biomes
 
-The Biomes page lists the kit's three biomes and your own. A biome of your own starts as a kit biome and takes only the pieces you change: a new sky, rain or snow, new rock, new light or new music. Use it for an outdoor area, a frozen tower or a sunlit garden, without changing any code.
+The Biomes page lists the kit's four biomes and your own. A biome of your own starts as a kit biome and takes only the pieces you change: a new sky, rain or snow, new rock, new light or new music. Use it for an outdoor area, a frozen tower or a sunlit garden, without changing any code.
 
 ## What you need
 
@@ -16,7 +16,7 @@ The Biomes page lists the kit's three biomes and your own. A biome of your own s
 
 | Row | Shows |
 | --- | --- |
-| Keep, Cave, Ruins | The kit's biomes, with the number of rooms that use each. |
+| Keep, Cave, Ruins, Forest | The kit's biomes, with the number of rooms that use each. |
 | Your biomes | The biome it is based on and the number of rooms that use it. |
 | **+ New biome** | Makes a biome based on the Keep. It looks like the Keep until you change a piece. |
 
@@ -31,14 +31,14 @@ A kit biome shows its preview and two buttons:
 
 | Card | Fields |
 | --- | --- |
-| Name and base | **Name** for the Studio's lists. **Based on**: the kit biome that fills every empty piece. |
+| Name and base | **Name** for the Studio's lists. **Based on**: the kit biome that fills every empty piece. Change the base and the light, haze and weather you left alone follow it. |
 | Preview | The backdrop as the game shows it from the room's floor, and a sample room in the biome's tiles and props. |
 | Backdrop layers | Up to six pictures behind the room, farthest first. See [Backdrop layers](#backdrop-layers). |
 | Simple backdrop | **Sky**, **Far layer**, **Near layer** at the kit's own distances. Used when the biome has no layers. |
 | Weather | **Weather** and its **Amount**. See [Weather](#weather). |
-| Walls and floors | **Rock body** (one picture cut into 16 x 16 pieces, laid over every solid tile), **Rock rim**, **Rock tiles** (16 tiles picked by their open sides), **Rock fill**, **Ledge**, **Ledge pieces**, **Back wall body**, **Back wall tiles**, **Opening edges**. |
-| Props | **Floor props**, **Ceiling props**, **Wall props**, **Tall pieces**, **Floor tufts**, **Ceiling drips**. The game sets them in rooms by itself. |
-| Light and colour | **Haze** (mist low in the room and between the backdrop layers), **Light shafts**, **Shaft strength**, **Ambient light** (the room's own light; brighter for open sky). |
+| Walls and floors | **Rock body** (one picture cut into 16 x 16 pieces, laid over every solid tile), **Rock rim**, **Rock tiles** (16 tiles picked by their open sides), **Rock fill**, **Ledge**, **Ledge pieces**, **Spikes** (one tile; the Forest has brambles, an empty field takes the base biome's), **Back wall body**, **Back wall tiles**, **Opening edges**. |
+| Props | **Floor props**, **Ceiling props**, **Wall props**, **Tall pieces**, **Floor tufts**, **Ceiling drips**. The game sets them in rooms by itself. A floor prop taller than 4 tiles stands only where the room has no back wall, so trees grow outdoors. |
+| Light and colour | **Haze** (mist low in the room and between the backdrop layers), **Light shafts**, **Shaft strength**, **Ambient light** (the room's own light; brighter for open sky), **Light strength** (0 to 2: 1 indoors, 1.5 in the Forest; the hero's own light fades as it rises). |
 | Music | Plays in every room of the biome. |
 
 Pieces that work together come as one group: set any rock piece and the base's rock pieces stay out, so a kit texture never covers your tiles. The same goes for the back wall pieces, the ledge pieces and the backdrop: with one backdrop picture of your own, nothing of the base's backdrop shows. Rock tiles take all 16 slots; an empty slot uses the base biome's tile.

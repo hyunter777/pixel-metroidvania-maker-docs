@@ -29,7 +29,7 @@ The line over the table says what one of each is worth in this world. A save rea
 
 ## Route
 
-The order a new game finds the abilities in, walking only through rooms it can already reach, for example `30/30 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`. Fewer reachable rooms than rooms in the world means a doorway is missing or a relic is locked behind its own gate.
+The order a new game finds the abilities in, walking only through rooms it can already reach, for example `32/32 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`. Fewer reachable rooms than rooms in the world means a doorway is missing or a relic is locked behind its own gate.
 
 ## Secrets, shortcuts and the ending
 

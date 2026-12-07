@@ -32,8 +32,8 @@ Two rules: keep the file names, and keep the pixel size. A missing file leaves i
 | `Art/Hero/run`, `jump`, `dash`, `attack`, `combo` | `run_00.png`, `jump_00.png`, `dash_00.png`, `attack_00.png`, `combo_00.png`, ... | The hero's main actions. |
 | `Art/Hero/idle`, `hurt`, `land` | `idle_00.png`, `hurt_00.png`, `land_00.png`, ... | Breathing loop, flinch, landing crouch. An empty folder makes the hero reuse frames of other actions. |
 | `Art/Hero/hero_frames.json` | entries `run`, `jump`, `dash`, `attack`, `combo`, `idle`, `hurt`, `land` | Each entry holds `cell` (frame size), `anchor` (feet position in pixels from the top left) and `frames`. |
-| `Art/Tiles` | `world_tiles.png`, `world_tiles_cave.png`, `world_tiles_ruins.png` | Keep, Cave and Ruins tile sheets; layout below. |
-| `Art/Backgrounds` | `bg_sky`, `bg_far`, `bg_near`, plus `_cave` and `_ruins` versions | They repeat sideways, so the left and right edges must match. |
+| `Art/Tiles` | `world_tiles.png`, `world_tiles_cave.png`, `world_tiles_ruins.png`, `world_tiles_forest.png` | Keep, Cave, Ruins and Forest tile sheets; layout below. |
+| `Art/Backgrounds` | `bg_sky`, `bg_far`, `bg_near`, plus `_cave` and `_ruins` versions; `bg_forest_sky`, `_clouds`, `_hills`, `_far`, `_mid`, `_near` | They repeat sideways, so the left and right edges must match. |
 | `Art/Enemies` | `crawler_N`, `flyer_N`, `brute_N`, `warden_N`, `spitter_N`, `knight_N`, `harrier_N`, `bolt_N` | Basic frames. The Harrier and the bolt (the projectile of the Spitter and the Harrier) use only these. |
 | `Art/Enemies/Brute` | `walk`, `windup`, `charge`, `death` folders and `brute_frames.json` | The charge starts on wind-up frame 7. |
 | `Art/Enemies/Crawler` | `walk`, `hurt`, `death` folders and `crawler_frames.json` | |
