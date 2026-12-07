@@ -93,6 +93,7 @@ nav:
   - Sounds and music: extending/sounds.md
   - Adding an ability: extending/new-ability.md
   - Adding an enemy: extending/new-enemy.md
+  - Your own objects and events: extending/own-objects.md
   - Save data: extending/save-data.md
 - Reference:
   - Menus and assets: reference/menus.md

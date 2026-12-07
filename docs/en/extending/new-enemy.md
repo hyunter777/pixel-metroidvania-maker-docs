@@ -2,6 +2,9 @@
 
 A new enemy is a code change: one value in `EntityKind`, a class that moves it, a line that spawns it and a Studio brush that places it. This page walks through each step, then the extra steps for a boss.
 
+!!! tip
+    For an enemy made from a kit enemy, with no change to the kit's files, see [Your own objects and events](own-objects.md).
+
 ## What you need
 
 - A code editor and basic C# knowledge.

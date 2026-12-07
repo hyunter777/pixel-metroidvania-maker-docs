@@ -33,6 +33,7 @@ All 36 image slots are listed below. Each lives under `docs/assets/<asset-id>.pn
 | `extend-sounds` | needed | `extending/sounds.md` | Audio folder in the Project window |
 | `extend-ability` | needed | `extending/new-ability.md` | Diagram of ability, relic and gate |
 | `extend-enemy` | needed | `extending/new-enemy.md` | Diagram of enemy kind, brush and behaviour |
+| `extend-objects` | needed | `extending/own-objects.md` | Room page with the Custom group open and the example hint statue picked |
 | `extend-save` | needed | `extending/save-data.md` | Save slot list on the title screen |
 | `ref-menus` | needed | `reference/menus.md` | Tools > Pixel Metroidvania Maker menu |
 | `ref-problems` | needed | `reference/problems.md` | Problems list in the side panel |

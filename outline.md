@@ -63,6 +63,7 @@ Every guide states its purpose in one or two sentences, what you need first, whe
 | `extending/sounds.md` — Sounds and music | Audio folders, names the game looks for, music per biome | `extend-sounds` |
 | `extending/new-ability.md` — Adding an ability | Code steps for a new ability, relic and gate | `extend-ability` |
 | `extending/new-enemy.md` — Adding an enemy | Code steps for a new enemy kind and its Studio brush | `extend-enemy` |
+| `extending/own-objects.md` — Your own objects and events | Game events; the MakerObject attribute and CustomObject; the example folder | `extend-objects` |
 | `extending/save-data.md` — Save data | Save file format, version, ids, backups | `extend-save` |
 
 ## 7. Reference
