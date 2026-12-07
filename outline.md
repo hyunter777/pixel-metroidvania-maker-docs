@@ -61,7 +61,7 @@ Every guide states its purpose in one or two sentences, what you need first, whe
 | `extending/feel.md` — Hero feel | `FeelSettings` groups and units; jump as height and time | `extend-feel` |
 | `extending/boss-numbers.md` — Boss numbers | `WardenBoss.asset`, `HarrierBoss.asset`; groups; editing from the Enemies page | `extend-boss` |
 | `extending/art.md` — Replacing the art | Art folders and file names; Rebuild Art Set; `ArtSet` asset | `extend-art` |
-| `extending/sounds.md` — Sounds and music | Audio folders, names the game looks for, music per biome | `extend-sounds` |
+| `extending/sounds.md` — Sounds and music | The Sounds page, music per biome | `studio-sounds` |
 | `extending/new-ability.md` — Adding an ability | Code steps for a new ability, relic and gate | `extend-ability` |
 | `extending/new-enemy.md` — Adding an enemy | Code steps for a new enemy kind and its Studio brush | `extend-enemy` |
 | `extending/own-objects.md` — Your own objects and events | Game events; the MakerObject attribute and CustomObject; the example folder | `extend-objects` |

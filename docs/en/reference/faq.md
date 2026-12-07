@@ -54,7 +54,7 @@ Each room visited counts 1, each relic 3, each heart vessel, sword shard or mana
 
 ### Can I use my own art and sounds?
 
-Yes. Replace files under `Assets/PixelMetroidvania/Art` and `Assets/PixelMetroidvania/Audio` with your own of the same name, then press **Rebuild Art Set**. See [Replacing the art](../extending/art.md) and [Sounds and music](../extending/sounds.md).
+Yes. Replace files under `Assets/PixelMetroidvania/Art` with your own of the same name, then press **Rebuild Art Set**. Put your own sounds in on the Studio's **Sounds** page. See [Replacing the art](../extending/art.md) and [Sounds and music](../extending/sounds.md).
 
 ### Can players change the keys?
 

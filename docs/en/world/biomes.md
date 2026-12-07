@@ -21,7 +21,7 @@ A biome sets the look and sound of one room: its tiles, backgrounds, light colou
 | `Keep` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles.png` | `bg_sky`, `bg_far`, `bg_near` | 0.52, 0.60, 0.86 (cool blue) | `Assets/PixelMetroidvania/Audio/Music/keep.ogg` |
 | `Cave` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_cave.png` | `bg_sky_cave`, `bg_far_cave`, `bg_near_cave` | 0.50, 0.68, 0.70 (cold teal) | `Assets/PixelMetroidvania/Audio/Music/cave.ogg` |
 | `Ruins` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_ruins.png` | `bg_sky_ruins`, `bg_far_ruins`, `bg_near_ruins` | 0.66, 0.74, 0.60 (warm green) | `Assets/PixelMetroidvania/Audio/Music/ruins.ogg` |
-| `Forest` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_forest.png` | Six layers: `bg_forest_sky`, `bg_forest_clouds`, `bg_forest_hills`, `bg_forest_far`, `bg_forest_mid`, `bg_forest_near` | 0.96, 0.97, 0.90 (daylight, strength 1.5) | `Assets/PixelMetroidvania/Audio/Music/ruins.ogg` |
+| `Forest` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_forest.png` | Six layers: `bg_forest_sky`, `bg_forest_clouds`, `bg_forest_hills`, `bg_forest_far`, `bg_forest_mid`, `bg_forest_near` | 0.96, 0.97, 0.90 (daylight, strength 1.5) | `Assets/PixelMetroidvania/Audio/Music/forest.ogg` |
 
 The backgrounds are in `Assets/PixelMetroidvania/Art/Backgrounds`. The light colour is the dim global light of the room; torches, the hero's light and the glow of pickups and gates add to it.
 

@@ -39,7 +39,7 @@ A kit biome shows its preview and two buttons:
 | Walls and floors | **Rock body** (one picture cut into 16 x 16 pieces, laid over every solid tile), **Rock rim**, **Rock tiles** (16 tiles picked by their open sides), **Rock fill**, **Ledge**, **Ledge pieces**, **Spikes** (one tile; the Forest has brambles, an empty field takes the base biome's), **Back wall body**, **Back wall tiles**, **Opening edges**. |
 | Props | **Floor props**, **Ceiling props**, **Wall props**, **Tall pieces**, **Floor tufts**, **Ceiling drips**. The game sets them in rooms by itself. A floor prop taller than 4 tiles stands only where the room has no back wall, so trees grow outdoors. |
 | Light and colour | **Haze** (mist low in the room and between the backdrop layers), **Light shafts**, **Shaft strength**, **Ambient light** (the room's own light; brighter for open sky), **Light strength** (0 to 2: 1 indoors, 1.5 in the Forest; the hero's own light fades as it rises). |
-| Music | Plays in every room of the biome. |
+| Sound | The music of every room in the biome, and the hero's left and right footstep. |
 
 Pieces that work together come as one group: set any rock piece and the base's rock pieces stay out, so a kit texture never covers your tiles. The same goes for the back wall pieces, the ledge pieces and the backdrop: with one backdrop picture of your own, nothing of the base's backdrop shows. Rock tiles take all 16 slots; an empty slot uses the base biome's tile.
 

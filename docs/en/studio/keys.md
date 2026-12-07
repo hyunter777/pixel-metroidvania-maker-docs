@@ -10,7 +10,7 @@ Every Studio key comes from one table, and the **Keys** button on the top bar sh
 
 | Key | What it does |
 |---|---|
-| `1` to `9` (also on the number pad) | Opens Map, Room, Enemies, Check, Play Test, Settings, Gear, Run, Biomes |
+| `1` to `9` and `0` (also on the number pad) | Opens Map, Room, Enemies, Check, Play Test, Settings, Gear, Run, Biomes, Sounds |
 | `P` | **▶ Play Test Room** for the picked room |
 | `Ctrl+Z` / `Ctrl+Y` | Undo and redo (Unity's own keys) |
 
