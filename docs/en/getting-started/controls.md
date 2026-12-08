@@ -26,7 +26,7 @@ This page lists the default keys and gamepad buttons and what each action does. 
 - **Skill**: casts the Spirit Bolt once its relic is found. It costs mana.
 - **Heal**: hold it on the ground to turn mana into a heart. A hit, leaving the ground or another action stops it.
 - **Guard**: hold it to raise the shield. A hit from the front does no damage and pushes the hero back a little. Press it just before a hit lands to **parry**: the enemy is stunned, its next hit taken is a critical hit, a bolt flies back, and you gain mana. The hero walks slowly while guarding. A boss slam goes through the guard.
-- **Sub-weapon**: throws the sub-weapon in hand (knives or a fire bomb). The HUD slot under the purse darkens while it cools down.
+- **Sub-weapon**: throws the sub-weapon in hand (knives or a fire bomb). The diamond-shaped HUD slot beside the hearts darkens while it cools down.
 - **Dash**: once on the ground and once in the air. It carries the hero over gaps and breaks crystal walls.
 - **Up at a save stone**: saves the game and refills the hearts.
 - **Up at the Ending Altar**: ends the game and shows the ending screen.
