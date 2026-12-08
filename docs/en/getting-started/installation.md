@@ -6,20 +6,20 @@ This page brings the kit into a Unity project and runs the sample game once.
 
 - Unity `6000.0.47f1` or a later Unity 6.0 release (see [Requirements](../introduction/requirements.md)).
 
-## Open the kit as its own project
+## Set up your project
 
-1. Open the project folder in Unity Hub with Unity 6.0.
-2. Open the scene `Assets/PixelMetroidvania/Scenes/SampleGame.unity`.
-3. Press Play. The title screen shows **CONTINUE**, **NEW GAME**, **LOAD**, **SETTINGS** and **QUIT**.
+1. Create or open a project in Unity 6.0. The **Universal 2D** template is a good start.
+2. In **Window > Package Manager**, install **Universal RP**, **2D** (the feature set), **Input System** and **Unity UI** if the project does not have them.
+3. In **Window > Package Manager > My Assets**, find Pixel Metroidvania Maker, then download and import the whole package. Keep the folders inside `Assets/PixelMetroidvania` as they are: the Studio and the art importer find art, sounds and data by these paths.
+4. In **Edit > Project Settings > Player > Active Input Handling**, choose **Both** or **Input System Package**.
+5. In **Edit > Project Settings > Graphics**, set the render pipeline asset to `Assets/PixelMetroidvania/Settings/UniversalRP.asset`. It uses the 2D renderer `Assets/PixelMetroidvania/Settings/Renderer2D.asset`, which the game's lights need.
+6. In **Edit > Project Settings > Quality**, check each quality level: a level with its own pipeline asset overrides the Graphics setting, so point those at `UniversalRP.asset` too. A project with its own URP asset that uses a 2D Renderer keeps that asset.
 
-## Add the kit to your own project
+## Run the sample game
 
-1. In **Window > Package Manager**, install **Input System** and **Universal RP** if the project does not have them.
-2. Import the whole `Assets/PixelMetroidvania` folder. Keep its inner folders as they are: the Studio and the art importer find art, sounds and data by these paths.
-3. In **Edit > Project Settings > Player > Active Input Handling**, choose **Both** or **Input System Package**.
-4. In **Edit > Project Settings > Graphics**, set the render pipeline asset to `Assets/PixelMetroidvania/Settings/UniversalRP.asset`. It uses the 2D renderer `Assets/PixelMetroidvania/Settings/Renderer2D.asset`, which the game's lights need.
-5. In **Edit > Project Settings > Quality**, check each quality level: a level with its own pipeline asset overrides the Graphics setting, so point those at `UniversalRP.asset` too. A project with its own URP asset gives it a 2D Renderer instead.
-6. Open `Assets/PixelMetroidvania/Scenes/SampleGame.unity` and press Play.
+1. Open the scene `Assets/PixelMetroidvania/Scenes/SampleGame.unity`.
+2. Press Play. The title screen shows **CONTINUE**, **NEW GAME**, **LOAD**, **RUN**, **SETTINGS** and **QUIT**.
+3. Choose **NEW GAME**, then a slot.
 
 ## What is in the folder
 
@@ -28,10 +28,14 @@ This page brings the kit into a Unity project and runs the sample game once.
 | `Art` | Sprites: hero, enemies, tiles, backgrounds, props, effects, interface |
 | `Audio` | Music and sound effects |
 | `Data` | The sample world, room templates, the art set, hero feel and boss numbers |
+| `Docs` | A short README with the setup steps |
 | `Editor` | The Studio and the art importer |
+| `Examples` | Example scripts for your own objects and game events |
+| `Licenses` | License texts for `Third-Party Notices.txt` |
 | `Runtime` | The game |
 | `Scenes` | `SampleGame.unity` |
 | `Settings` | The render pipeline and 2D renderer assets |
+| `Shaders` | The kit's shaders |
 
 ## Figure
 

@@ -4,11 +4,13 @@ The kit runs in a Unity 6 project with the Universal Render Pipeline's 2D render
 
 ## Versions
 
-| Item | Version in the project |
+| Item | Tested version |
 |---|---|
 | Unity | `6000.0.47f1` (Unity 6.0) |
 | Universal RP | `17.0.4`, with the 2D renderer |
+| 2D (feature set) | `2.0.1` |
 | Input System | `1.14.0` |
+| Unity UI | `2.0.0` |
 
 ## Screen
 
