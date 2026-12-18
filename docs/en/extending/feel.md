@@ -32,13 +32,13 @@ Units are tiles (one tile is 16 pixels) and seconds. Speeds are tiles per second
 
 | Field | Shipped value | What it does |
 | --- | --- | --- |
-| Jump Height | 4.4 | Height of a full jump (tiles). |
-| Time To Apex | 0.33 | Seconds from take-off to the top of a full jump. |
-| Fall Gravity | 1.7 | Gravity multiplier while falling, for quicker landings. |
+| Jump Height | 5.6 | Height of a full jump (tiles). |
+| Time To Apex | 0.46 | Seconds from take-off to the top of a full jump. |
+| Fall Gravity | 1.35 | Gravity multiplier while falling, for quicker landings. |
 | Jump Cut | 0.42 | Share of upward speed kept when jump is released early. This gives the variable jump height. |
-| Apex Threshold | 2.5 | Below this vertical speed near the top of a jump, gravity is reduced while jump is held (tiles/s). |
-| Apex Gravity | 0.55 | Gravity multiplier in that float near the top. |
-| Max Fall | 21 | Top fall speed (tiles/s). |
+| Apex Threshold | 3.5 | Below this vertical speed near the top of a jump, gravity is reduced while jump is held (tiles/s). |
+| Apex Gravity | 0.45 | Gravity multiplier in that float near the top. |
+| Max Fall | 18 | Top fall speed (tiles/s). |
 | Coyote Time | 0.1 | Seconds after leaving a ledge when a jump still counts. |
 | Jump Buffer | 0.12 | Seconds a jump press is remembered before landing. |
 | Corner Correction | 0.35 | Tiles the hero is nudged past a ceiling corner when a jump clips it. |
@@ -156,9 +156,9 @@ The `FeelSettings` asset in the Inspector, with its ten groups: Run to Attack on
 
 ## Check your result
 
-1. Set **Jump Height** to 6 and press Play.
+1. Set **Jump Height** to 7 and press Play.
 2. Jump next to a wall in the first room: the hero clears more of the wall than before.
-3. Set the value back to 4.4 when you are done.
+3. Set the value back to 5.6 when you are done.
 
 ## Related pages
 

@@ -6,7 +6,7 @@ The kit ships with a finished sample world. Play it to see every feature at work
 
 | Item | Count |
 |---|---|
-| Rooms | 32, in the Keep, Cave, Ruins and Forest biomes |
+| Rooms | 34, in the Keep, Cave, Ruins, Forest, Bamboo and Temple biomes |
 | Save stones | 6 |
 | Relics | 5: Dash, Air (double jump), Claw (wall jump), Strike (down slam), Bolt (Spirit Bolt) |
 | Heart vessels | 4 |
@@ -19,7 +19,7 @@ The kit ships with a finished sample world. Play it to see every feature at work
 | Ending Altar | 1, in the Dawn Altar |
 | Gear | 11 pieces: 4 weapons, 2 sub-weapons, 5 charms; 9 chests, 1 merchant, 2 elites. See [Combat and gear](../world/combat-and-gear.md) |
 
-A new game starts in the Ruined Gate. The route check of the sample world reads `32/32 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`.
+A new game starts in the Ruined Gate. The route check of the sample world reads `34/34 rooms, 5 abilities: Dash > DoubleJump > WallJump > Slam > Bolt`.
 
 ## Places to find
 
@@ -46,7 +46,7 @@ The two shortcut doors lead from the Sunken Vault back to the Echo Well (it open
 
 1. Open **Tools > Pixel Metroidvania Maker > Studio**.
 2. Drop `Assets/PixelMetroidvania/Data/SampleWorld.asset` on the world field if another world is open.
-3. Press `F` on the Map page to see all 32 rooms.
+3. Press `F` on the Map page to see all 34 rooms.
 
 Make a copy of `SampleWorld.asset` before you change it, so the original stays as a reference.
 

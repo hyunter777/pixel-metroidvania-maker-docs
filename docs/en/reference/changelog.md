@@ -1,6 +1,6 @@
 # Changelog
 
-This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set and the world set follow it.
+This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set, the world set and the run set follow it, and 1.1.0 is the newest.
 
 ## What you need
 
@@ -9,6 +9,30 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 ## Where it is
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
+
+## 1.1.0
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| New hero | A straw-hat swordsman with a tail of hair and a red scarf. New frames for every motion: idle, run, jump, landing, dash, hurt, the first hit, and a 20-frame combo sheet with its own second hit, finisher, up slash and thrust. |
+| Slash effects | The slash effects follow the new swings; the finisher's cleave shows a moment later, when the blade comes down. |
+| Jump | A higher and slower jump: 5.6 tiles high, 0.46 seconds to the top, a longer float at the top and a gentler fall. The jump reach on the Check page uses the same numbers. |
+| Spikes | After spikes, the hero comes back on the last ground it stood on, attacks included, one tile clear of the spikes. |
+| Built paths | Three new tiles: Masonry (`b`, solid stone base), Walkway (`_`, one-way wooden floor) and Roof (`r`, one-way tiled roof). Posts appear under walkways and roofs by themselves. |
+| Structures | A new object kind that places a picture of the biome (hall, gate, bridge arch, lantern, bell) behind the floors or in front of the hero. |
+| Front layer | A backdrop layer with **In front** passes in front of the hero and slides faster than the room. |
+| New biomes | Bamboo (misty day) and Temple (dusk), with stone bases, walkways, roofs, posts, ten structures, props, five backdrop layers and their own music. |
+| Sample world | The Bamboo Grove and the Mountain Temple above the Whispering Wood, reached by new ledges in its tree tops. The sample world has 34 rooms. |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| Newer Unity | The Studio no longer uses `Object.GetInstanceID()`, so it compiles on newer Unity 6 versions that mark that call as an error. |
+| Built brushes | A **Built** group on the Room page: Masonry, Walkway, Roof and Structure, with the structure's piece and **In front** picked above the canvas. The room preview shows posts and structures. |
+| Biomes page | A **Built pieces** card and an **In front** switch for each backdrop layer. |
 
 ## Run set: Run mode
 

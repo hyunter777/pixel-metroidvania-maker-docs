@@ -77,20 +77,21 @@ Keep the three tiles inside each opening (hero height) free of rock, spikes and 
 | `^` | Spikes | Hazard: touching it costs one heart and puts the hero back on the last safe ground. |
 | `w` | Back wall | Wall behind the room. No collision. |
 | `x` | Secret wall | Solid like rock until three sword hits break it. See [Secrets, shortcuts and the ending](secrets-and-ending.md). |
+| `b`, `_`, `r` | Masonry, Walkway, Roof | Solid, one-way, one-way: the built tiles. See [Built paths and structures](built-paths.md). |
 
 The full list with object kinds is in [Tiles and objects](../reference/tiles-and-objects.md).
 
 ## Jump reach for layout
 
-These numbers come from the default `Assets/PixelMetroidvania/Data/FeelSettings.asset` (run 10 tiles per second, jump height 4.4 tiles, time to the top 0.33 seconds). They are rounded; test a tight jump with **▶ Play Test Room**.
+These numbers come from the default `Assets/PixelMetroidvania/Data/FeelSettings.asset` (run 10 tiles per second, jump height 5.6 tiles, time to the top 0.46 seconds). They are rounded; test a tight jump with **▶ Play Test Room**.
 
 | Move | Reach |
 |---|---|
 | Hero body | About 0.7 tiles wide and 2.15 tiles tall: a passage needs 3 open tiles of height |
-| Full jump (hold Jump) | Rises about 4.3 tiles: the hero lands on a ledge 4 tiles above the floor |
+| Full jump (hold Jump) | Rises about 5.6 tiles: the hero lands on a ledge 5 tiles above the floor |
 | Short jump (tap Jump) | Lower; releasing Jump early keeps 42% of the upward speed |
-| Running jump over a flat gap | About 6 tiles; a gap of 5 tiles leaves room for error |
-| Double jump (Air relic) | The second jump rises about 3.5 tiles more: a ledge 7 tiles above the floor is in reach |
+| Running jump over a flat gap | About 9 tiles; a gap of 7 tiles leaves room for error |
+| Double jump (Air relic) | The second jump rises about 4.4 tiles more: a ledge 9 tiles above the floor is in reach |
 | Dash (Dash relic) | 27 tiles per second for 0.16 seconds: about 4 tiles with no fall; once on the ground and once in the air |
 | Wall jump (Claw relic) | Slides down a wall at up to 4.5 tiles per second; the jump kicks off at 12 tiles per second sideways |
 | Down slam (Strike relic) | Plunges at 32 tiles per second; hits every enemy within 2.6 tiles of the landing |
@@ -112,7 +113,7 @@ Bell Tower, a room two screens high, on the Map page (left) and the Room page (r
 ## Check your result
 
 - The **Check** page lists no doorway warnings ("A doorway leads to an empty cell", "A doorway sits inside room").
-- The route line counts every room, for example `32/32 rooms` in the sample world.
+- The route line counts every room, for example `34/34 rooms` in the sample world.
 - **▶ Play Test Room** lets the hero walk through each doorway of the room.
 
 ## Related pages

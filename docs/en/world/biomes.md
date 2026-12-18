@@ -1,6 +1,6 @@
 # Biomes
 
-A biome sets the look and sound of one room: its tiles, backgrounds, light colour and music. This page lists the four biomes, what each one changes, and how new rooms get their biome.
+A biome sets the look and sound of one room: its tiles, backgrounds, light colour and music. This page lists the six biomes, what each one changes, and how new rooms get their biome.
 
 ## What you need
 
@@ -14,7 +14,7 @@ A biome sets the look and sound of one room: its tiles, backgrounds, light colou
 - Art per biome: the **Biomes** list of the `ArtSet` asset (one `BiomeArt` entry per biome).
 - Code: the `Biome` enum in `Assets/PixelMetroidvania/Runtime/Data/WorldData.cs`.
 
-## The four biomes
+## The six biomes
 
 | Biome | Tile sheet | Backgrounds | Light colour (RGB) | Music |
 |---|---|---|---|---|
@@ -22,8 +22,12 @@ A biome sets the look and sound of one room: its tiles, backgrounds, light colou
 | `Cave` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_cave.png` | `bg_sky_cave`, `bg_far_cave`, `bg_near_cave` | 0.50, 0.68, 0.70 (cold teal) | `Assets/PixelMetroidvania/Audio/Music/cave.ogg` |
 | `Ruins` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_ruins.png` | `bg_sky_ruins`, `bg_far_ruins`, `bg_near_ruins` | 0.66, 0.74, 0.60 (warm green) | `Assets/PixelMetroidvania/Audio/Music/ruins.ogg` |
 | `Forest` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_forest.png` | Six layers: `bg_forest_sky`, `bg_forest_clouds`, `bg_forest_hills`, `bg_forest_far`, `bg_forest_mid`, `bg_forest_near` | 0.96, 0.97, 0.90 (daylight, strength 1.5) | `Assets/PixelMetroidvania/Audio/Music/forest.ogg` |
+| `Bamboo` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_bamboo.png` | Five layers: `bg_sky_bamboo`, `bg_far_bamboo`, `bg_mid_bamboo`, `bg_near_bamboo`, and `bg_front_bamboo` in front of the hero | 0.86, 0.92, 0.90 (misty day, strength 1.45) | `Assets/PixelMetroidvania/Audio/Music/temple.ogg` |
+| `Temple` | `Assets/PixelMetroidvania/Art/Tiles/world_tiles_temple.png` | Five layers: `bg_sky_temple`, `bg_far_temple`, `bg_mid_temple`, `bg_near_temple`, and `bg_front_temple` in front of the hero | 0.92, 0.76, 0.72 (dusk, strength 1.2) | `Assets/PixelMetroidvania/Audio/Music/temple.ogg` |
 
 The backgrounds are in `Assets/PixelMetroidvania/Art/Backgrounds`. The light colour is the dim global light of the room; torches, the hero's light and the glow of pickups and gates add to it.
+
+Bamboo and Temple are the built biomes: one set of stone bases, walkways, roofs, posts and structures, in a misty day and a dusk palette. Bamboo has falling leaves, Temple fireflies. See [Built paths and structures](built-paths.md).
 
 The Forest is the outdoor biome: daylight, drifting clouds and falling leaves. Use it with **Open air** in the side panel, which takes the back wall and the ceiling away. Its trees stand only where there is no back wall.
 
@@ -47,7 +51,7 @@ Make more biomes on the Studio's [Biomes](../studio/biomes.md) page: start from 
 
 ## The sample world
 
-The sample world `Assets/PixelMetroidvania/Data/SampleWorld.asset` uses all four biomes: 11 Keep rooms, 6 Cave rooms, 13 Ruins rooms and 2 Forest rooms.
+The sample world `Assets/PixelMetroidvania/Data/SampleWorld.asset` uses all six biomes: 11 Keep rooms, 6 Cave rooms, 13 Ruins rooms, 2 Forest rooms, 1 Bamboo room and 1 Temple room.
 
 ## New-room biome
 
@@ -63,8 +67,8 @@ The sample world `Assets/PixelMetroidvania/Data/SampleWorld.asset` uses all four
 
 ## Figure
 
-![Rooms in Keep, Cave, Ruins and Forest](../../assets/world-biomes.png)
-Rooms of the sample world in Keep, Cave, Ruins and Forest.
+![Rooms in all six biomes](../../assets/world-biomes.png)
+Rooms of the sample world in Keep, Cave, Ruins, Forest, Bamboo and Temple.
 
 ## Check your result
 
@@ -79,3 +83,4 @@ Rooms of the sample world in Keep, Cave, Ruins and Forest.
 - [Replacing the art](../extending/art.md)
 - [Sounds and music](../extending/sounds.md)
 - [Rooms and doorways](rooms-and-doorways.md)
+- [Built paths and structures](built-paths.md)

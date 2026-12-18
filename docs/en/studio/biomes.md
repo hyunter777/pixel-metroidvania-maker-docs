@@ -16,7 +16,7 @@ The Biomes page lists the kit's four biomes and your own. A biome of your own st
 
 | Row | Shows |
 | --- | --- |
-| Keep, Cave, Ruins, Forest | The kit's biomes, with the number of rooms that use each. |
+| Keep, Cave, Ruins, Forest, Bamboo, Temple | The kit's biomes, with the number of rooms that use each. |
 | Your biomes | The biome it is based on and the number of rooms that use it. |
 | **+ New biome** | Makes a biome based on the Keep. It looks like the Keep until you change a piece. |
 
@@ -37,6 +37,7 @@ A kit biome shows its preview and two buttons:
 | Simple backdrop | **Sky**, **Far layer**, **Near layer** at the kit's own distances. Used when the biome has no layers. |
 | Weather | **Weather** and its **Amount**. See [Weather](#weather). |
 | Walls and floors | **Rock body** (one picture cut into 16 x 16 pieces, laid over every solid tile), **Rock rim**, **Rock tiles** (16 tiles picked by their open sides), **Rock fill**, **Ledge**, **Ledge pieces**, **Spikes** (one tile; the Forest has brambles, an empty field takes the base biome's), **Back wall body**, **Back wall tiles**, **Opening edges**. |
+| Built pieces | **Masonry body**, **Masonry rim**, **Masonry tufts**, **Masonry drips**, **Walkway pieces** and **Roof pieces** (middle, left end, right end, alone), **Roof underside**, **Posts** (top, shaft, foot), **Structures** (the pictures the Structure brush places). Empty: masonry looks like rock, walkways and roofs like ledges. See [Built paths and structures](../world/built-paths.md). |
 | Props | **Floor props**, **Ceiling props**, **Wall props**, **Tall pieces**, **Floor tufts**, **Ceiling drips**. The game sets them in rooms by itself. A floor prop taller than 4 tiles stands only where the room has no back wall, so trees grow outdoors. |
 | Light and colour | **Haze** (mist low in the room and between the backdrop layers), **Light shafts**, **Shaft strength**, **Ambient light** (the room's own light; brighter for open sky), **Light strength** (0 to 2: 1 indoors, 1.5 in the Forest; the hero's own light fades as it rises). |
 | Sound | The music of every room in the biome, and the hero's left and right footstep. |
@@ -56,6 +57,7 @@ Press **+ Add layer** for a new layer in front of the others. The arrows move a 
 | **Height** | Raises the picture by this many tiles; below zero lowers it. At 0 the picture sits in the middle of the view when the camera rests on the room's floor. |
 | **Drift** | Tiles per second the picture slides on its own, for clouds and fog. Below zero slides left. |
 | **Tint** | Colours the picture. A lower alpha lets the layers behind show through. |
+| **In front** | Draws the layer in front of the hero, sliding past faster than the room, for dark leaves or eaves close to the eye. Keep the middle of the picture clear. |
 
 In a tall room, near layers sink as the camera climbs. Use a picture with a clear top edge there, or a taller one.
 

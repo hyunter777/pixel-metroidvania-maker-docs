@@ -21,11 +21,11 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Map and completion | A map of visited rooms and a gear screen in the pause menu; a completion percentage per save |
 | Saves | Three slots with room, play time, completion, gold and gear; a backup of the last good save |
 | Settings | Sound volumes, screen mode and size, screen shake, hit stop, key rebinding |
-| Look | 640x360 pixel-perfect screen, 2D lights, four biomes (Keep, Cave, Ruins and the outdoor Forest) with their own tiles, backgrounds, light and music |
+| Look | 640x360 pixel-perfect screen, 2D lights, six biomes (Keep, Cave, Ruins, the outdoor Forest, and the built Bamboo and Temple) with their own tiles, backgrounds, light and music; paths built of stone bases, walkways on posts, roofs and placed structures |
 
 ## The sample world
 
-32 rooms in four biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, nine chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
+34 rooms in six biomes, six save stones, five relics, four heart vessels, two sword shards, two mana vessels, five secret walls, two shortcut doors, two bosses and the Ending Altar, plus eleven pieces of gear, nine chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 
@@ -44,7 +44,7 @@ Six [room templates](../studio/templates.md) ship with the kit, and any room can
 
 ## Figure
 
-![Four game screens: combat, a gate, the map screen and a boss fight.](../../assets/feature-tour.png)
+![Four game screens: the Bamboo Grove, the Mountain Temple, the map screen and a boss fight.](../../assets/feature-tour.png)
 
 The game: combat, a gate, the map and a boss.
 

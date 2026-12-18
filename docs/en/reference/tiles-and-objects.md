@@ -8,7 +8,7 @@ Every room is made of tiles and objects. This page lists each tile character wit
 
 ## Where it is
 
-- The palette is on the [Room](../studio/room.md) page, in five groups: Terrain, Objects, Enemies, Bosses and Relics.
+- The palette is on the [Room](../studio/room.md) page, in groups: Terrain, Objects, Enemies, Bosses, Devices, Built and Relics.
 - In the world asset, each room stores its tiles as text rows (`RoomData.rows`, top row first) and its objects as a list (`RoomData.entities`) with a kind, a tile position (`x` from the left, `y` up from the bottom) and an id.
 - Code: `Assets/PixelMetroidvania/Runtime/Data/WorldData.cs` (the `EntityKind` enum and `RoomData`).
 
@@ -24,6 +24,14 @@ Palette group **Terrain**.
 | `^` | Spikes | Hazard | Touching it costs one heart and puts the hero back on the last safe ground. |
 | `w` | Back wall | None | Wall tile behind the room, for depth. |
 | `x` | Secret wall | Solid | Looks like rock with faint cracks on faces open to air. Breaks after 3 sword hits and becomes air; the save keeps it broken. Objects on it get a `buried in rock` warning. See [Secrets, shortcuts and the ending](../world/secrets-and-ending.md). |
+
+Palette group **Built**. See [Built paths and structures](../world/built-paths.md).
+
+| Character | Brush | Collision | In the game |
+|---|---|---|---|
+| `b` | Masonry | Solid | Stone base. In a biome without masonry pieces it looks like rock. |
+| `_` | Walkway | One-way | Wooden floor on posts. In a biome without walkway pieces it looks like a ledge. |
+| `r` | Roof | One-way | Tiled roof to stand on, with eaves under it. In a biome without roof pieces it looks like a ledge. |
 
 Erasing a tile (right drag) leaves back wall inside the room, and air on the outer wall, the two floor rows and the top row. In an outdoor room (open along the top) it leaves air everywhere. The Box tool (R, or Shift+drag) fills a box with a Terrain brush.
 
@@ -54,6 +62,8 @@ The number is the value stored in the world asset; the list only grows at the en
 | 18 | `EndingAltar` | Ending altar (Objects) | Up or Confirm in front of it saves the game and shows the ending screen. | None |
 | 19 | `Merchant` | Merchant (Objects) | Up in front of it opens the shop; sells its stock list. Shown only in a world with a gear list. | None |
 | 20 | `Chest` | Chest (Objects) | Any strike opens it; gives its piece of gear, or 20 gold when it holds none. Stays open in the save. | `chest_<room id>` |
+
+The **Structure** object (Built group, number 31) is a picture of the room's biome: a hall, a gate, a bridge arch. Its **Piece** names the picture and **In front** draws it in front of the hero. It has no collision and no save id, and it stands on rock as well as in air. See [Built paths and structures](../world/built-paths.md).
 
 Save id rules:
 
@@ -92,6 +102,7 @@ The palette groups on the Room page.
 ## Related pages
 
 - [Room](../studio/room.md)
+- [Built paths and structures](../world/built-paths.md)
 - [Rooms and doorways](../world/rooms-and-doorways.md)
 - [Save stones, hearts and relics](../world/pickups.md)
 - [Enemies and bosses](../world/enemies-and-bosses.md)
