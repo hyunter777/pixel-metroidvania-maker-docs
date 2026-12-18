@@ -52,7 +52,7 @@ A built path reads best when the walkways and roofs sit where the structure's ow
 
 ## The front layer
 
-A backdrop layer with **In front** on is drawn in front of the hero and slides past faster than the room, like leaves close to the eye. It keeps its place up and down on screen. Keep the middle of its picture clear, so the hero stays in view.
+A backdrop layer with **In front** on shows in front of the hero and slides past faster than the room, like leaves close to the eye. It keeps its place up and down on screen. Keep the middle of its picture clear, so the hero stays in view.
 
 ## Jump reach
 
