@@ -30,6 +30,7 @@ A new enemy is a code change: one value in `EntityKind`, a class that moves it, 
 | `Think(float dt, RoomGrid g)` | Move the enemy each step by setting `body.vel`. Runs at a fixed 120 steps per second. |
 | `LateUpdate()` | Pick the sprite (`sr.sprite`), then call `base.LateUpdate()` for position, facing and the hit flash. |
 | `facing`, `flying`, `telegraph` | Direction (-1 or 1), no gravity when true, and the 0 to 1 red warning glow before an attack. |
+| `FlinchFrames` | Frames played once when a hit lands. `CanFlinch` is false while an attack is under way, so its warning stays visible. Null: only the flash and the knockback show the hit. |
 | `DeathFrames` | Frames to play where it falls. Leave it null and the enemy vanishes in a cloud. |
 | `Has`, `Loop`, `MotionFrame` | Helpers: an array has frames, loop frames over time, 12 frames per second. |
 

@@ -37,16 +37,18 @@ Two rules: keep the file names, and keep the pixel size. A missing file leaves i
 | `Art/Decor/<Biome>/Structures` | any `.png` | The pictures of the Structure brush, at 16 pixels per tile; each stands on its bottom middle. |
 | `Art/Backgrounds` | `bg_sky`, `bg_far`, `bg_near`, plus `_cave` and `_ruins` versions; `bg_forest_sky`, `_clouds`, `_hills`, `_far`, `_mid`, `_near`; `bg_sky`, `bg_far`, `bg_mid`, `bg_near`, `bg_front` with `_bamboo` and `_temple` | They repeat sideways, so the left and right edges must match. |
 | `Art/Enemies` | `crawler_N`, `flyer_N`, `brute_N`, `warden_N`, `spitter_N`, `knight_N`, `harrier_N`, `bolt_N` | Basic frames. The bolt (the projectile of the Spitter and the Harrier) uses only these. |
-| `Art/Enemies/Brute` | `walk`, `windup`, `charge`, `death` folders and `brute_frames.json` | The charge starts on wind-up frame 7. |
+| `Art/Enemies/Brute` | `walk`, `windup`, `charge`, `hurt`, `death` folders and `brute_frames.json` | The charge starts on wind-up frame 7. |
 | `Art/Enemies/Crawler` | `walk`, `hurt`, `death` folders and `crawler_frames.json` | |
-| `Art/Enemies/Flyer` | `fly`, `dash`, `death` folders and `flyer_frames.json` | `dash` is a dive the default Flyer does not use. |
-| `Art/Enemies/Spitter` | `idle`, `shoot`, `death` folders and `spitter_frames.json` | The bolt leaves on shoot frame 6. |
-| `Art/Enemies/Knight` | `walk`, `block`, `attack`, `death` folders and `knight_frames.json` | The Shield Knight; the shield edge lands on attack frame 4. |
+| `Art/Enemies/Flyer` | `fly`, `dash`, `hurt`, `death` folders and `flyer_frames.json` | `dash` is a dive the default Flyer does not use. |
+| `Art/Enemies/Spitter` | `idle`, `shoot`, `hurt`, `death` folders and `spitter_frames.json` | The bolt leaves on shoot frame 6. |
+| `Art/Enemies/Knight` | `walk`, `block`, `attack`, `hurt`, `death` folders and `knight_frames.json` | The Shield Knight; the shield edge lands on attack frame 4. |
 | `Art/Enemies/Warden` | `idle`, `walk`, `windup`, `slam`, `leap`, `land`, `stagger`, `death` folders and `warden_frames.json` | The slam hits on frame 0 (the first slam frame); the leap takes off on frame 4. |
-| `Art/Enemies/BoneArcher` | `idle`, `draw`, `shoot`, `back`, `death` folders and `bonearcher_frames.json` | `back` plays while it steps away from the hero. |
-| `Art/Enemies/LanternWisp` | `float`, `flare`, `lunge`, `death` folders and `lanternwisp_frames.json` | `flare` warns of the lunge. |
-| `Art/Enemies/BogLeaper` | `lurk`, `coil`, `leap`, `land`, `death` folders and `bogleaper_frames.json` | The leap frames follow the arc of the jump. |
+| `Art/Enemies/BoneArcher` | `idle`, `draw`, `shoot`, `back`, `hurt`, `death` folders and `bonearcher_frames.json` | `back` plays while it steps away from the hero. |
+| `Art/Enemies/LanternWisp` | `float`, `flare`, `lunge`, `hurt`, `death` folders and `lanternwisp_frames.json` | `flare` warns of the lunge. |
+| `Art/Enemies/BogLeaper` | `lurk`, `coil`, `leap`, `land`, `hurt`, `death` folders and `bogleaper_frames.json` | The leap frames follow the arc of the jump. |
 | `Art/Enemies/Harrier` | `fly`, `fold`, `dive`, `screech`, `stagger`, `fall`, `death` folders and `harrier_frames.json` | `fall` loops while a Harrier killed in the air drops; `death` plays on the floor. |
+| `Art/Enemies/Samurai`, `SpearMonk`, `AxeRaider` | `idle`, `walk`, `run`, `hurt`, `death` and one folder per attack, with a frames `.json` | **Rebuild Art Set** puts them into the fighter's asset in `Data`. |
+| `Art/Enemies/Captain` | One folder per action; `f_` for the second phase, `fire_` for its glow; `banner` | They go into `Data/CaptainBoss.asset`. |
 | `Art/Props` | `savestone_0`, `savestone_1`, `relic_dash`, `relic_air`, `relic_claw`, `relic_strike`, `torch_N` | Save stone off and on, four relics, torch frames. |
 | `Art/UI` | `heart_full`, `heart_empty` | HUD hearts. |
 | `Art/Fx` | `spark_N`, `slash_N`, `dust_N`, `debris_N`, `ember`, `glow_warm`, `glow_cool` | Small effects and light glows. |

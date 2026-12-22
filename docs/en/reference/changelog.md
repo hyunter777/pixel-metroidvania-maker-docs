@@ -1,6 +1,6 @@
 # Changelog
 
-This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set, the world set and the run set follow it, and 1.1.0 is the newest.
+This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set, the world set and the run set follow it, then 1.1.0, and 1.2.0 is the newest.
 
 ## What you need
 
@@ -9,6 +9,30 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 ## Where it is
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
+
+## 1.2.0
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| Three fighters | The Samurai, the Spear Monk and the Axe Raider: enemies with full movement that walk, run, attack, flinch and fall. Only their weapons hurt. Each attack shows a warning first and takes a guard or a parry. |
+| Banner Captain | A third boss with 40 health: three cuts in a row, a dash across the room and an overhead that sends a wave. At half health it plants its banner and its blade burns. |
+| Flinches | The Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp and Bog Leaper now flinch when a hit lands. A flinch never hides the warning of an attack. |
+| War banners | Two new structures for the Temple biome. |
+| Sample world | Six new optional rooms west of the Mountain Temple and the Bamboo Grove, 40 in all: Grove's End, Temple Steps, Lantern Vigil, Banner Court, Banner Treasury and Raiders' Camp, with one more save stone, heart vessel and shortcut door and two more chests. A Samurai stands in the Bamboo Grove and a Spear Monk in the Mountain Temple. |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| Brushes | Samurai, Spear monk and Raider in the **Enemies** group, Boss 3 in the **Bosses** group. |
+| Enemies page | A **Numbers** card for each fighter and for the Banner Captain. |
+
+### Updating from 1.1.0
+
+- Saves made in the sample world of 1.1.0 keep working. Their completion percentage drops, because the world now holds more rooms, hearts and bosses.
+- After the import, press **Rebuild Art Set** on the Studio's Settings page if you replaced sprites or sounds of the kit.
 
 ## 1.1.0
 

@@ -63,6 +63,13 @@ The number is the value stored in the world asset; the list only grows at the en
 | 19 | `Merchant` | Merchant (Objects) | Up in front of it opens the shop; sells its stock list. Shown only in a world with a gear list. | None |
 | 20 | `Chest` | Chest (Objects) | Any strike opens it; gives its piece of gear, or 20 gold when it holds none. Stays open in the save. | `chest_<room id>` |
 
+| No. | Object kind | Palette name (group) | What it does | Save id made by the Studio |
+|---|---|---|---|---|
+| 32 | `Samurai` | Samurai (Enemies) | Duels at sword's length: a cut, two cuts or an overhead. 7 hits. | None |
+| 33 | `SpearMonk` | Spear monk (Enemies) | Keeps its distance, thrusts and sweeps, and leaps back after two hits. 5 hits. | None |
+| 34 | `AxeRaider` | Raider (Enemies) | Runs in; its big blows go on when it is hit. 8 hits. | None |
+| 35 | `Captain` | Boss 3 (Bosses) | The Banner Captain: cuts, dashes and an overhead with floor waves. Seals the room while the fight lasts. 40 hits. | `boss_<room id>` |
+
 The **Structure** object (Built group, number 31) is a picture of the room's biome: a hall, a gate, a bridge arch. Its **Piece** names the picture and **In front** draws it in front of the hero. It has no collision and no save id, and it stands on rock as well as in air. See [Built paths and structures](../world/built-paths.md).
 
 Save id rules:

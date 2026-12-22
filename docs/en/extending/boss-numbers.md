@@ -1,11 +1,11 @@
 # Boss numbers
 
-Each boss reads its health, speed, timings and attacks from a data asset. This page lists the groups of both boss assets and shows how to change them from the Inspector or from the Studio's Enemies page.
+Each boss reads its health, speed, timings and attacks from a data asset. This page lists the groups of the three boss assets and shows how to change them from the Inspector or from the Studio's Enemies page.
 
 ## What you need
 
 - The sample scene `Assets/PixelMetroidvania/Scenes/SampleGame.unity` and the Studio (**Tools > Pixel Metroidvania Maker > Studio**).
-- A world with a boss in it, if you want to try the fight right away. The sample world has both bosses.
+- A world with a boss in it, if you want to try the fight right away. The sample world has all three bosses.
 
 ## Where it is
 
@@ -13,8 +13,9 @@ Each boss reads its health, speed, timings and attacks from a data asset. This p
 | --- | --- | --- | --- |
 | Gate Warden | `Assets/PixelMetroidvania/Data/WardenBoss.asset` | **Boss Data** | `Runtime/Data/BossData.cs` |
 | Cinder Harrier | `Assets/PixelMetroidvania/Data/HarrierBoss.asset` | **Harrier Data** | `Runtime/Data/HarrierData.cs` |
+| Banner Captain | `Assets/PixelMetroidvania/Data/CaptainBoss.asset` | None: the **Captain** field of the Art Set | `Runtime/Data/CaptainData.cs` |
 
-Both fields sit on the game object `Pixel Metroidvania Game` in the sample scene. A boss whose field is empty uses the built-in numbers in the code, so the game always runs.
+The two **Data** fields sit on the game object `Pixel Metroidvania Game` in the sample scene. A boss whose field is empty uses the built-in numbers in the code, so the game always runs.
 
 In the Studio, open the **Enemies** page and click a boss in the list. Its **Numbers** card shows every field of the boss asset with its heading and tooltip. It edits the same asset as the Inspector, changes can be undone, and the next play test uses them. **▶ Fight** above the card starts a play test in that boss's room, with the abilities and hearts set on the Play Test page.
 
@@ -50,11 +51,26 @@ Shockwave counts go from 0 to 6.
 | Sweep (second phase) | Sweep Windup, Sweep Height, Sweep Speed. | 0.5, 1.6, 11 |
 | Stagger | Stagger Time: seconds it hangs still when the second phase starts. | 0.8 |
 
+## Banner Captain groups
+
+| Group | Fields | Shipped values |
+| --- | --- | --- |
+| Name | Display Name: the text on the boss health bar. | BANNER CAPTAIN |
+| Body and combat | Half Width, Height, Max Health, Contact Damage (0: only its blade hurts), Enrage Fraction, Enrage Speed Up. | 0.6, 4, 40, 0, 0.5, 1.2 |
+| Movement | Wake Delay, Walk Speed, Run Speed, Run Distance, Patience (seconds with the hero far away before it dashes), Rest between attacks, Attack Range. | 0.8, 2.4, 6.5, 8, 3, 0.7, 4.8 |
+| Cuts | First Cut, Second Cut and Third Cut, each with its Windup, Frame Time, Damage, Reach, Height and Lunge; Cuts Recovery; Kneel Time after a parried third cut. | Windups 0.5, 0.28 and 0.62; 0.8; 1.8 |
+| Dash | Dash Windup, Dash Speed, Dash Past (how far it runs past the hero), Dash Length, Dash Damage, Dash Height, Dash Recovery, Dashes Phase 2, Dash Again. | 0.65, 24, 5, 18, 1, 2.2, 0.75, 2, 0.4 |
+| Overhead | Overhead (the same fields as a cut), Overhead Recovery, Waves, Waves Phase 2. | Windup 0.85; 0.9, 1, 2 |
+| Second phase | Plant Time: seconds it takes to plant the banner. | 1.6 |
+
+The asset also holds the Captain's frames for both phases. **Rebuild Art Set** fills them in and leaves the numbers alone.
+
 ## Attack order
 
 The attack order is part of each boss's code, not a number:
 
 - The Harrier alternates dive and volley. In the second phase it puts a sweep between them: dive, sweep, volley.
+- The Captain repeats cuts, dash, overhead. In the second phase it starts from the dash.
 - The Warden picks a slam or a leap from **Attack Choice**, and its second phase starts at **Enrage Fraction**.
 
 ## Workflow
@@ -65,7 +81,7 @@ The attack order is part of each boss's code, not a number:
 4. Press **▶ Fight** at the top of the Gate Warden page. The Studio saves the world, opens the game scene and starts the fight in the Warden's room.
 5. Stop Play Mode when you are done, and set the value back if you want the shipped fight.
 
-To give another world its own boss tuning, choose **Assets > Create > Pixel Metroidvania Maker > Boss Data** or **Harrier Data**, change the new asset, and drag it onto the **Boss Data** or **Harrier Data** field of `Pixel Metroidvania Game`. The Numbers card on the Enemies page always edits `WardenBoss.asset` and `HarrierBoss.asset`; edit any other boss asset in the Inspector.
+To give another world its own boss tuning, choose **Assets > Create > Pixel Metroidvania Maker > Boss Data** or **Harrier Data**, change the new asset, and drag it onto the **Boss Data** or **Harrier Data** field of `Pixel Metroidvania Game`. The Numbers card on the Enemies page always edits `WardenBoss.asset`, `HarrierBoss.asset` and the Art Set's Captain asset; edit any other boss asset in the Inspector.
 
 ## Figure
 

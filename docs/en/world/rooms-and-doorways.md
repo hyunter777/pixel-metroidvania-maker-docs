@@ -113,7 +113,7 @@ Bell Tower, a room two screens high, on the Map page (left) and the Room page (r
 ## Check your result
 
 - The **Check** page lists no doorway warnings ("A doorway leads to an empty cell", "A doorway sits inside room").
-- The route line counts every room, for example `34/34 rooms` in the sample world.
+- The route line counts every room, for example `40/40 rooms` in the sample world.
 - **▶ Play Test Room** lets the hero walk through each doorway of the room.
 
 ## Related pages

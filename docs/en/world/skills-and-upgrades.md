@@ -88,7 +88,10 @@ A beaten enemy leaves mana orbs and, by chance, a health orb.
 | Spitter | 2 | 20% |
 | Brute | 3 | 35% |
 | Shield Knight | 3 | 35% |
-| Gate Warden, Cinder Harrier | 6 | Always |
+| Samurai | 3 | 35% |
+| Spear Monk | 3 | 25% |
+| Axe Raider | 3 | 40% |
+| Gate Warden, Cinder Harrier, Banner Captain | 6 | Always |
 
 - These are the shipped values of the **Drops** list in `FeelSettings` (`DropTable.Defaults`). A kind not in the list uses **Mana Orbs Per Kill** (2) and **Health Orb Chance** (0.2).
 - The boss drop is fixed: 6 mana orbs and a health orb (`DropTable.BossManaOrbs`).

@@ -101,7 +101,7 @@ Units are tiles (one tile is 16 pixels) and seconds. Speeds are tiles per second
 | --- | --- | --- |
 | Mana Orbs Per Kill | 2 | Mana orbs an enemy drops when its kind is not in the **Drops** list. |
 | Health Orb Chance | 0.2 | Chance (0 to 1) of a health orb for a kind not in the **Drops** list. |
-| Drops | 5 entries | One entry per enemy kind: **Kind**, **Mana Orbs** and **Health Chance**. Shipped: Crawler 1 and 0.15, Flyer 1 and 0.15, Spitter 2 and 0.2, Brute 3 and 0.35, Shield Knight 3 and 0.35. |
+| Drops | 8 entries | One entry per enemy kind: **Kind**, **Mana Orbs** and **Health Chance**. Shipped: Crawler 1 and 0.15, Flyer 1 and 0.15, Spitter 2 and 0.2, Brute 3 and 0.35, Shield Knight 3 and 0.35, Samurai 3 and 0.35, Spear Monk 3 and 0.25, Axe Raider 3 and 0.4. |
 | Secret Wall Hits | 3 | Sword hits a secret wall takes before it breaks. |
 
 Bosses do not use this group: they always drop 6 mana orbs and a health orb. The **Drops** card on the Studio's Enemies page edits the same list, and the **Skills and upgrades** card on the Settings page edits the Mana, Heal and Spirit Bolt groups. See [Skills, mana and upgrades](../world/skills-and-upgrades.md).
