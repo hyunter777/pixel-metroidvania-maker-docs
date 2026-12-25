@@ -19,7 +19,7 @@ The Room page shows the picked room at full size. Here you place tiles, secret w
 | **Paint (B)** | Left drag places the brush. Click an object to pick it |
 | **Erase (E)** | Left drag erases |
 | **Box (R)** | Drag a box to fill it with a terrain brush. `Shift` + drag does the same with any tool; a box with the right button or the Erase tool clears it |
-| Brush groups | **Terrain**, **Objects**, **Enemies**, **Bosses**, **Devices**, **Built**, **Relics**; the brushes of the open group show below |
+| Brush groups | **Terrain**, **Objects**, **Enemies**, **Bosses**, **Devices**, **Built**, **Story**, **Relics**, and a group for [your own objects](../extending/own-objects.md); the brushes of the open group show below |
 
 ## Brushes
 
@@ -27,10 +27,11 @@ The Room page shows the picked room at full size. Here you place tiles, secret w
 |---|---|
 | Terrain | Air, Rock, Ledge, Spikes, Back wall, Secret wall |
 | Objects | Start, Save, Torch, Heart, Sword shard, Mana vessel, Ending altar, Chest, Merchant |
-| Enemies | Crawler, Flyer, Brute, Spitter, Shield, Archer, Wisp, Leaper |
-| Bosses | Boss (Gate Warden), Boss 2 (Cinder Harrier) |
+| Enemies | Crawler, Flyer, Brute, Spitter, Shield, Archer, Wisp, Leaper, Samurai, Spear monk, Raider, then the [enemies you made](own-enemies.md) |
+| Bosses | Boss (Gate Warden), Boss 2 (Cinder Harrier), Boss 3 (Banner Captain) |
 | Devices | Key, Locked door, Lever, Iron door, Moving platform, Crumbling platform. See [Keys, levers, platforms and fast travel](../world/devices.md) |
 | Built | Masonry, Walkway, Roof, Structure. With Structure open, **Piece** and **In front of the hero** above the canvas set what the next click places. See [Built paths and structures](../world/built-paths.md) |
+| Story | Person, Sign, Request item. **Who** and **Request** above the canvas set what the next click places. See [People and requests](../world/people-and-requests.md) |
 | Relics | Dash relic, Air relic, Claw relic, Strike relic, Bolt relic |
 
 Every brush is listed with its meaning in [Tiles and objects](../reference/tiles-and-objects.md).
@@ -61,10 +62,16 @@ When an object is picked, the side panel shows it:
 | **Elite** | Enemies only: makes it an elite (ember-gold rim, tougher, more gold). The line under it shows the gold it drops. On the room an elite has a gold outline |
 | **Holds** | Chests only: a piece of gear from the world's gear list, or **Gold**. A warning shows when another chest holds the same piece |
 | **Sells** | Merchants only: the stock in shop order with prices, ▲ ▼ to reorder, ✕ to take out, **Add to the shop…** and the total. Without a gear list the merchant stays away in the game |
+| **Who** | People only: the person who stands here. **Open on the People page** shows their lines |
+| **Text** | Signs only: what the sign says. Each line is a page |
+| **Request** | Request items only: the request the item belongs to |
+| **Fighter** | Enemies of your own only: which one stands here. **Edit this fighter** opens it on the Enemies page |
 | **Delete object** | Removes it (or press `Delete`) |
 | **Unpick** | Clears the pick |
 
 Save ids are made when the object is placed, for example `save_room3`, `relic_dash_room5`, `shard_room7` or `chest_room2`. Renaming the room later keeps the id, so existing saves keep working.
+
+A placed structure shows its picture with a thin frame at its tile; click the frame to pick it.
 
 ## Workflow
 
@@ -76,9 +83,9 @@ Save ids are made when the object is placed, for example `save_room3`, `relic_da
 
 ## Figure
 
-![The Room page with the game tile preview and the merchant picked, its stock in the side panel.](../../assets/studio-room.png)
+![The Room page with the game tile preview of the Lantern Village and the Shrine Keeper picked.](../../assets/studio-room.png)
 
-The Room page with **Game tiles** on and the merchant picked.
+The Room page with **Game tiles** on, the **Story** group open and a person picked.
 
 ## Check your result
 

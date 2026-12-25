@@ -8,13 +8,13 @@ Short answers to the questions that come up most when building a world with the 
 
 ## Where it is
 
-The answers refer to the Studio pages (Map, Room, Enemies, Gear, Check, Play Test, Settings), the assets in `Assets/PixelMetroidvania/Data`, and the game's own menus.
+The answers refer to the Studio pages (Map, Room, Enemies, People, Gear, Check, Play Test, Settings), the assets in `Assets/PixelMetroidvania/Data`, and the game's own menus.
 
 ## Questions
 
 ### Do I need to write code to make a world?
 
-No. Rooms, doorways, gates, pickups, enemies and bosses are all placed in the Studio, and the hero and boss numbers are fields on data assets. Code is only needed for a new ability or a new enemy kind. See [First world in ten minutes](../getting-started/first-world.md).
+No. Rooms, doorways, gates, pickups, enemies, bosses, people and requests are all placed in the Studio, and the hero and boss numbers are fields on data assets. An enemy that walks and strikes with a weapon needs no code either; see [Making your own enemies](../studio/own-enemies.md). Code is needed for a new ability, a flying or shooting enemy and a new boss. See [First world in ten minutes](../getting-started/first-world.md).
 
 ### How large can a room be?
 
@@ -55,6 +55,10 @@ Each room visited counts 1, each relic 3, each heart vessel, sword shard or mana
 ### Can I use my own art and sounds?
 
 Yes. Replace files under `Assets/PixelMetroidvania/Art` with your own of the same name, then press **Rebuild Art Set**. Put your own sounds in on the Studio's **Sounds** page. See [Replacing the art](../extending/art.md) and [Sounds and music](../extending/sounds.md).
+
+### How do I add a person who talks?
+
+Open the **People** page, press **+ Person**, write their lines and press **Place in a room**. See [People page](../studio/people.md).
 
 ### Can players change the keys?
 

@@ -21,6 +21,8 @@ There are two parts:
 | `Runtime/Game/GameCustom.cs` | How the game spawns your objects, `ShowToast` and `MetroidvaniaGame.Current`. |
 | `Assets/PixelMetroidvania/Examples/Extensions` | Three working examples: a hint statue, a hopping enemy and a kill counter. |
 
+An enemy that walks and strikes with a weapon needs no script: see [Making your own enemies](../studio/own-enemies.md).
+
 ## Game events
 
 Subscribe to an event in `OnEnable` and unsubscribe in `OnDisable`. A listener that throws an error is logged and skipped, and the game goes on.
@@ -49,6 +51,9 @@ public class BossBell : MonoBehaviour
 | `PlayerHurt` | damage, health left | The hero takes a hit. |
 | `PlayerDied` | nothing | The hero's health reaches zero. |
 | `GoldGained` | amount, new total | Gold is picked up. |
+| `PersonTalked` | `PersonData` | A talk with a person begins. |
+| `RequestAccepted` | `RequestData` | The hero takes a request. |
+| `RequestDone` | `RequestData` | A request is finished and paid. |
 | `EndingReached` | nothing | The hero reaches the Ending Altar. |
 
 The kit drops every listener when play mode starts, so none are left over from an earlier run. A script with no object in the scene hooks in with `[RuntimeInitializeOnLoadMethod]`, as the kill counter example does.

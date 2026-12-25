@@ -10,7 +10,7 @@ The Studio checks the world after every change and lists each mistake it finds. 
 
 - The Problems list is in the problems panel at the bottom of the Studio and on the [Check](../studio/check.md) page.
 - The badge on the top bar shows the counts: **Ready**, `n warnings` or `n errors`. Clicking it shows or hides the problems panel.
-- Code: `Assets/PixelMetroidvania/Runtime/Data/WorldCheck.cs`.
+- Code: `Assets/PixelMetroidvania/Runtime/Data/WorldCheck.cs`, with `StoryCheck.cs` for people and requests and `OwnEnemyCheck.cs` for your own enemies.
 
 ## Reading the list
 
@@ -58,6 +58,27 @@ In the messages below, `'...'` stands for a room name, `<Kind>` for an object ki
 | `Run upgrade '...' has a missing or repeated id.` | Two upgrades share an id, or one has none, so the profile mixes them up. | Give each upgrade its own id on the Run page. |
 | `Run upgrade '...' names an unknown ability '...'.` | An Ability upgrade names no ability the game knows. | Pick the ability in the upgrade's row. |
 | `Run upgrade '...' names gear '...' that is not in the world's gear.` | A Gear upgrade names a piece the gear list does not have. | Pick a piece in the upgrade's row. |
+| `The person '...' has no id, so no room can place it.` | A person has an empty id. | Give the person a **Name** on the People page, or delete the entry. |
+| `The person id '...' is used twice; the second one is never seen.` | Two people share an id. | Duplicate one on the People page (the copy gets a new id) and delete the old one. |
+| `The person '...' sells gear '...', which is not in the world's gear list.` | The goods name a piece the gear list does not have. | Remove the row on the person's **Goods for sale** card, or add the piece on the Gear page. |
+| `A person in '...' has the id '...', which is not in the world's list of people; nobody stands there.` | A placed person was deleted from the People page. | Click the problem, then pick someone else in **Who** or delete the object. |
+| `A request item in '...' belongs to the request '...', which the world does not have.` | The request was deleted. | Pick another **Request** in the side panel or delete the item. |
+| `Two request items share the save id '...', so only one of them can be found. Erase one and place it again.` | Two items have the same save id. | Erase one and place it again. |
+| `The request '...' has no id, so a save can never remember it.` | A request has an empty id. | Give it a **Title** on the People page. |
+| `The request id '...' is used twice; the second one is never offered.` | Two requests share an id. | Duplicate one (the copy gets a new id) and delete the old one. |
+| `The request '...' has nobody to give it.` | **Given by** is empty. | Pick a person in **Given by**. |
+| `The request '...' is given by '...', who is not in the world's list of people.` | The giver was deleted. | Pick another person in **Given by**. |
+| `The request '...' can never be taken: '...' stands in no room.` | The giver is not placed. | Press **Place in a room** on the person's page. |
+| `The request '...' can never be finished: it needs n items, but ... placed.` | Fewer items are placed than **How many** asks for. | Place more items, or lower **How many**. |
+| `The request '...' can never be finished: no ... is placed in any room.` | The enemy to defeat is in no room. | Place the enemy, or pick another one. |
+| `The request '...' can never be finished: it needs n ..., but only n ... placed, and a beaten boss does not come back.` | It asks for more bosses than the world holds. | Lower **How many**. |
+| `The request '...' asks for your own enemy '...', which the world does not have.` | The enemy was deleted from **Your fighters**. | Pick another **Enemy**. |
+| `The request '...' asks to defeat a ..., which is no enemy.` | The request names something else than an enemy. | Pick an **Enemy**. |
+| `The request '...' pays gear '...', which is not in the world's gear list.` | The reward names a missing piece. | Pick another piece in **Gear**, or **None**. |
+| `The request '...' comes after the request '...', which the world does not have, so it is never offered.` | The earlier request was deleted. | Pick another one in **After**, or **From the start**. |
+| `The request '...' is never offered: the requests it comes after wait for each other.` | The **After** fields form a circle. | Set one of them to **From the start**. |
+| `Your fighter '...' has no id, so no room can use it.` | One of your enemies has an empty id. | Open **Your fighters** on the Enemies page and press **Repair ids**. |
+| `Your fighter '...' has the id '...', which another one has too, so rooms only find the first.` | Two of your enemies share an id. | Open **Your fighters** on the Enemies page and press **Repair ids**. |
 
 
 Run mode's errors keep **RUN** off the title screen and disable **▶ Play Test Run**. The Check page lists them as warnings, so an unfinished Run mode never stops the story game.
@@ -94,6 +115,23 @@ Run mode's errors keep **RUN** off the title screen and disable **▶ Play Test 
 | `Run template '...' has no open doorway on its left or right side; runs never use it.` | The room opens only up or down, or not at all. A boss room needs its left side open. | Open a side doorway, or untick the room. |
 | `No boss room is a run template; the last floor ends at a way out instead of a boss.` | Runs have no boss to finish on. | Tick a boss room that opens on its left side. |
 | `Only N run templates open on both sides; floors of M rooms will repeat rooms.` | Long floors use some rooms twice. | Mark more rooms, or make floors shorter. |
+| `The sign in '...' says nothing.` | A sign has no text. | Pick the sign and write its **Text**. |
+| `A request item in '...' belongs to the request '...', which asks to defeat enemies; the game leaves it out.` | The request's **Kind** was changed. | Delete the item, or set **Kind** back to **Bring**. |
+| `A request item in '...' has no save id, so the save mixes it up with others. Erase it and place it again.` | The item has no id of its own. | Erase it and place it again. |
+| `... in '...' is in a room the new-game route never reaches.` | A person, sign or request item is out of reach. | Open a way to the room, or move the object. |
+| `Lines of '...' wait for the request '...', which the world does not have.` | A set's condition names a deleted request. | Pick another one in the set, or remove the set. |
+| `Lines of '...' wait for the boss '...', which stands in no room.` | The boss of the condition is not placed. | Pick another boss, or place it. |
+| `Lines of '...' wait for the ability '...', which does not exist.` | The condition names no ability of the kit. | Pick an ability in the set. |
+| `The person '...' has an empty page or an empty set of lines.` | A page has no text. | Write it, or remove it with ✕. |
+| `The person '...' has nothing to say.` | No lines, no goods and no request. | Add a set of lines. |
+| `The request '...' asks for n; the game asks for 1.` | **How many** is below 1. | Set **How many** to 1 or more. |
+| `The request '...' has empty lines (the offer, the waiting line or the thanks).` | One of the three texts is empty. | Write it on the **What the giver says** card. |
+| `An enemy in '...' at x,y names no enemy of your own; the game leaves it out.` | A placed enemy of yours was deleted (`is '...', which is not one of your fighters` reads the same way). | Pick another one in **Fighter**, or delete the object. |
+| `Your fighter '...' has no numbers and frames; the game uses the Samurai's built-in numbers and a stand-in picture.` | Its data file is gone. | Open it on the Enemies page and press one of the kit's fighters to start again. |
+| `Your fighter '...' has no idle and walk frames; a stand-in picture shows instead.` | The **Idle** or **Walk** row is empty. | Choose a folder, or press **Use the original's**. |
+| `Your fighter '...' never starts an attack: ...` | It has no attack, sees too short, or no attack fits. The end of the line says which. | Follow the line: add an attack, raise **Sight**, or set **Every** to 1, **Range** above 0 and **Follow Only** off on one attack. |
+| `Your fighter '...', attack '...' has no frames; a stand-in picture shows instead.` | The **Blow** row is empty. | Choose a folder, or press **Use the original's**. |
+| `Your fighter '...', attack '...': hit frame n is outside its frames (0 to n).` | The **Hit frame** or the **Hold frame** is past the last picture. | Pick a frame that exists. |
 
 ## Workflow
 

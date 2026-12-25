@@ -3,7 +3,7 @@
 A new enemy is a code change: one value in `EntityKind`, a class that moves it, a line that spawns it and a Studio brush that places it. This page walks through each step, then the extra steps for a boss.
 
 !!! tip
-    For an enemy made from a kit enemy, with no change to the kit's files, see [Your own objects and events](own-objects.md).
+    An enemy that walks and strikes with a weapon needs no code: see [Making your own enemies](../studio/own-enemies.md). This page is for enemies that fly, shoot or move in a new way, and for bosses. For an enemy class of yours with no change to the kit's files, see [Your own objects and events](own-objects.md).
 
 ## What you need
 

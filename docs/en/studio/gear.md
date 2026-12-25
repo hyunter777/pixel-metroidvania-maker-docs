@@ -45,7 +45,7 @@ On the **Gear list and merchants** row: one box per merchant in the world, with 
 | **Add to the shop…** | Add any piece that is not already for sale |
 | **All …g** | Gold to buy the whole stock |
 
-The same list appears in the side panel when you pick a merchant on the Room page.
+The same list appears in the side panel when you pick a merchant on the Room page. A person with a name of their own sells too: set their goods on the [People](people.md) page.
 
 ## Gear and gold
 
@@ -53,7 +53,7 @@ The [Check](check.md) page shows how many pieces there are, how many are in ches
 
 ## Figure
 
-![The Gear page with eleven pieces and the Rusted Sword picked.](../../assets/studio-gear.png)
+![The Gear page with the gear list and the stock of both merchants.](../../assets/studio-gear.png)
 
 The Gear page of the sample world.
 

@@ -1,6 +1,6 @@
 # Changelog
 
-This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set, the world set and the run set follow it, then 1.1.0, and 1.2.0 is the newest.
+This page lists what each version of Pixel Metroidvania Maker contains, newest first. Version 1.0.0 is the first release; the core set, the combat and gear set, the world set and the run set follow it, then 1.1.0 and 1.2.0, and 1.3.0 is the newest.
 
 ## What you need
 
@@ -9,6 +9,44 @@ This page lists what each version of Pixel Metroidvania Maker contains, newest f
 ## Where it is
 
 Everything ships in the folder `Assets/PixelMetroidvania`, with the subfolders Art, Audio, Data, Docs, Editor, Runtime, Scenes, Settings and Shaders.
+
+## 1.3.0
+
+### Game
+
+| Part | Contents |
+| --- | --- |
+| People | People stand in rooms and talk. Their lines change with what the hero has done: a first meeting, an ability, a beaten boss, a finished request, the ending. A person can also trade. |
+| Signs | A sign to read, one page per line. |
+| Requests | People ask the hero to bring something or to defeat enemies, and pay with gold, gear or a vessel. A mark over the giver, a paper scroll with a portrait, and a **REQUESTS** list in the pause menu. |
+| Hero motions | New frames for the guard, a blocked blow, the heal, the wall slide, the wall jump and the last fall. The hero now guards with the sword. Speeds and timing are the same as before. |
+| Music per room | A room can have music of its own. |
+| Village pieces | Structures for a village in the Temple biome: house fronts, an inn curtain, a market stall, a well, a shrine, a handcart, benches, signs, lanterns and more, 29 pieces in all. Lanterns and lit windows give light. |
+| Sounds | Five new sounds for talks and requests, and a village track. |
+| Sample world | The Lantern Village, three screens wide, east of the Mountain Temple: five people, a merchant, a save stone and two requests. The Dusk Ronin stands at the Temple Steps. 41 rooms in all. |
+
+### Studio
+
+| Part | Contents |
+| --- | --- |
+| People page | A new page for people, their lines and goods, and the requests they give. Key `-`. |
+| Your own enemies | **Duplicate as your own** on the Enemies page turns a kit fighter into an enemy of yours: name, tint, frames from your folders, numbers, attacks and drops, without code. |
+| Room page | A **Story** group with Person, Sign and Request item. Your own enemies have brushes in the **Enemies** group. Placed structures show their whole picture. |
+| Checks | The Check page finds requests that are impossible to finish, people without lines and enemies without frames. |
+| Events | `PersonTalked`, `RequestAccepted` and `RequestDone` for your scripts. |
+
+### Fixes
+
+- A room template keeps its built tiles and its structures.
+- A small structure placed on a bigger one always shows in front of it.
+- Save stones on walkways stand on the floor.
+
+### Updating from 1.2.0
+
+- Worlds and saves made with 1.0.0 to 1.2.0 open unchanged. The completion percentage of a save in the sample world drops a little, because the world holds one more room.
+- Make a copy of `SampleWorld.asset` first if you changed it: the import replaces it.
+- A hero of your own without the new frames keeps the old poses, shield included.
+- After the import, press **Rebuild Art Set** on the Studio's Settings page if you replaced sprites or sounds of the kit.
 
 ## 1.2.0
 

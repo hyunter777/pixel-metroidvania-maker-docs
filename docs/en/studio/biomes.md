@@ -92,7 +92,7 @@ A room with three backdrop layers and rain.
 
 ## Figure
 
-![The Biomes page with the Ruins picked](../../assets/studio-biomes.png)
+![The Biomes page with the Temple picked](../../assets/studio-biomes.png)
 The Biomes page with a kit biome picked: its backdrop layers and a sample room.
 
 ## Check your result

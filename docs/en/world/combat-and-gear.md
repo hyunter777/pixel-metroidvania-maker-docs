@@ -12,7 +12,7 @@ Without a gear list the world plays as before: no coins, chests hold gold, merch
 
 | Move | How | What happens |
 |---|---|---|
-| Guard | Hold Guard (`Q`, `G`, left trigger) | The hero raises the shield and walks slowly. A touch or a bolt from the front does no damage; the hero slides back a little and the enemy is pushed away |
+| Guard | Hold Guard (`Q`, `G`, left trigger) | The hero raises the sword and walks slowly. A touch or a bolt from the front does no damage; the hero slides back a little and the enemy is pushed away |
 | Parry | Press Guard just before a hit lands | The enemy is stunned for about a second (less for bosses), its next hit taken is a critical hit, a spitter's bolt flies back, the screen flashes and the hero gains 2 mana |
 
 Hits from behind, spikes and the Gate Warden's slam go through the guard. A strike breaks a Shield Knight's guard only with a weapon that breaks guards (the Warden's Cleaver finisher), or from above.

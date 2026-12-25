@@ -1,6 +1,6 @@
 # Enemies
 
-The Enemies page lists every enemy kind and all three bosses with what they do and where they are in the world. For an enemy you set what it drops. For a boss you start a fight at once and change the boss numbers.
+The Enemies page lists every enemy kind and all three bosses with what they do and where they are in the world. For an enemy you set what it drops. For a boss you start a fight at once and change the boss numbers. Enemies you make yourself are listed here too.
 
 ## What you need
 
@@ -13,6 +13,8 @@ The Enemies page lists every enemy kind and all three bosses with what they do a
 ## The list
 
 The left column lists the eleven enemies (Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp, Bog Leaper, Samurai, Spear Monk, Axe Raider) and the three bosses. Each row shows the health (`HP 3`) or **Boss**, and how many are placed. Type in the box above the list to find one by name. Click a row to see it on the right.
+
+Under the bosses, **Your fighters** holds the enemies you made from the kit's fighters. See [Making your own enemies](own-enemies.md).
 
 ## An enemy
 
@@ -39,6 +41,8 @@ A change is saved in `Assets/PixelMetroidvania/Data/FeelSettings.asset` at once 
 ## A fighter
 
 The Samurai, the Spear Monk and the Axe Raider also have a **Numbers** card: body, movement, and every attack with its warning, reach, damage and rest. It edits the fighter's own asset, such as `Assets/PixelMetroidvania/Data/Samurai.asset`. Changes can be undone and are used by the next play test.
+
+**Duplicate as your own** makes a copy of the fighter for this world, with its own name, tint, frames, numbers and drops.
 
 ## A boss
 
@@ -69,6 +73,7 @@ The Enemies page of the sample world with the Samurai picked.
 
 ## Related pages
 
+- [Making your own enemies](own-enemies.md)
 - [Enemies and bosses](../world/enemies-and-bosses.md)
 - [Boss numbers](../extending/boss-numbers.md)
 - [Play Test](play-test.md)

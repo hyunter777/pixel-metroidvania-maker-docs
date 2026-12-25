@@ -32,6 +32,9 @@ Every guide states its purpose in one or two sentences, what you need first, whe
 | `studio/templates.md` — Room templates | The six templates; the list and the fit outline; placing; Save as Template; `RoomTemplate` asset fields; what is ignored (id, cell, biome) | `studio-templates` |
 | `studio/room.md` — Room | Canvas zoom and scroll; Game tiles / Colours preview; tools Paint / Erase / Box; palette groups; picking and moving objects; object properties; save ids | `studio-room` |
 | `studio/enemies.md` — Enemies | Enemy cards with health and behaviour; Show cycling; boss cards with ▶ Fight and Numbers | `studio-enemies` |
+| `studio/own-enemies.md` — Making your own enemies | Copying a kit fighter; name, tint, drops, frames, numbers and attacks; when a script is needed | `studio-own-enemy` |
+| `studio/people.md` — People | People, lines with conditions, goods, requests and rewards | `studio-people` |
+| `world/people-and-requests.md` — People and requests | Talk, signs, the stages of a request, building a story, the Lantern Village | `world-people` |
 | `studio/biomes.md` — Biomes | Kit biomes and biomes of your own; New, Make a copy, Delete; backdrop, walls, props, light, music; outdoor room steps | `studio-biomes` |
 | `studio/check.md` — Check | Completion table; route line; problems list and click-to-find with the yellow blink | `studio-check` |
 | `studio/play-test.md` — Play Test | Abilities, hearts, where the hero appears; ▶ Play Test Room and ▶ Play from Start; scratch save slot | `studio-playtest` |

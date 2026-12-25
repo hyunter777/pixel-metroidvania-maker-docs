@@ -36,6 +36,7 @@ Choose **None** to leave a sound out. A few sounds then use a similar one: witho
 | Cave | `cave` | Rooms of the Cave biome. |
 | Ruins | `ruins` | Rooms of the Ruins biome. |
 | Forest | `forest` | Rooms of the Forest biome. |
+| Bamboo and Temple | `temple` | Rooms of the Bamboo and Temple biomes. |
 | Save room | `saveroom` | Any room with a save stone, in place of the biome music. |
 | Boss fight | `boss` | The boss fights. |
 | Cinder Harrier fight | `harrier` | The Cinder Harrier's fight. An empty row uses the boss fight music. |
@@ -44,8 +45,9 @@ Choose **None** to leave a sound out. A few sounds then use a similar one: witho
 Which music plays in a room:
 
 1. Near an unbeaten boss, the boss music plays.
-2. Otherwise, a room with a save stone plays the save room music.
-3. Otherwise, the room plays the music of its biome. A biome without music uses the Keep's.
+2. Otherwise, a room with music of its own plays that: the **Music** field in the side panel of the [Map](../studio/map.md) and Room pages.
+3. Otherwise, a room with a save stone plays the save room music.
+4. Otherwise, the room plays the music of its biome. A biome without music uses the Keep's.
 
 When a boss falls, the room switches back to the music of its biome. A biome of your own has its music and footsteps on the [Biomes](../studio/biomes.md) page.
 
@@ -58,7 +60,7 @@ When a boss falls, the room switches back to the music of its biome. A biome of 
 | Skills and gear | Heal, Spirit Bolt, no mana, knife, fire bomb |
 | Pickups and world | Pickup, orb, coin, new ability, upgrade, chest, purchase, equip, save stone, doors, gates, secret wall, torch |
 | Enemies and bosses | Enemy falls, enemy shots, boss roar, slam, shockwave, boss falls, the Cinder Harrier's three sounds |
-| Menus | Move, confirm, back |
+| Menus | Move, confirm, back; a talk opens, turns a page and closes; a request is taken and finished |
 
 The hero's steps sound like earth in the Cave and the Forest, and like stone in the Keep and the Ruins.
 

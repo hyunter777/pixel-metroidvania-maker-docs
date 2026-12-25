@@ -46,9 +46,13 @@ A **Structure** is a picture of the room's biome placed like an object: a hall, 
 - The picture stands with its bottom middle on the object's tile.
 - A structure stands on rock or masonry as well as in air; the Check page gives it no `buried in rock` warning.
 - Pick the piece above the canvas before placing, or pick a placed structure and change its **Piece** in the side panel.
+- A piece placed on a bigger one goes in front of it, whichever was placed first.
+- Lanterns and lit windows of the Temple biome light the hero and the floor near them.
 - A piece missing from the biome shows as `(missing)` and draws nothing.
 
 A built path reads best when the walkways and roofs sit where the structure's own floors and roof are: a 5-tile-high hall under a walkway, its upper storey under a roof.
+
+The Temple biome has 29 pieces: halls and gates, and what a village needs, such as house fronts, an inn curtain, a market stall, a well, a shrine, a handcart, baskets, benches, banners, signs and strings of lanterns.
 
 ## The front layer
 
@@ -60,10 +64,11 @@ The hero rises about 5.6 tiles. Steps of 4 or 5 tiles between floors work well; 
 
 ## The sample world
 
-Above the Whispering Wood, ledges in the tree tops lead up to two built rooms:
+Above the Whispering Wood, ledges in the tree tops lead up to the built rooms, among them:
 
 - **Bamboo Grove** (Bamboo, 2 screens wide): stone piers and an arched bridge over bamboo stakes, and a two-storey hall whose floor and roof are walkways.
 - **Mountain Temple** (Temple, 2 x 2 screens): the way in under a stone gatehouse, terraces, a long gallery on posts, a summit with a bell and a hall whose roof holds a chest.
+- **Lantern Village** (Temple, 3 screens wide): an inn, houses on two levels, a stall, a watch post and a shrine.
 
 ## Workflow
 

@@ -67,6 +67,8 @@ nav:
   - Room templates: studio/templates.md
   - Room: studio/room.md
   - Enemies: studio/enemies.md
+  - Making your own enemies: studio/own-enemies.md
+  - People: studio/people.md
   - Gear: studio/gear.md
   - Biomes: studio/biomes.md
   - Run: studio/run.md
@@ -82,6 +84,7 @@ nav:
   - Secrets, shortcuts and the ending: world/secrets-and-ending.md
   - Enemies and bosses: world/enemies-and-bosses.md
   - Combat and gear: world/combat-and-gear.md
+  - People and requests: world/people-and-requests.md
   - Keys, levers, platforms and fast travel: world/devices.md
   - Run mode: world/run-mode.md
   - Biomes: world/biomes.md

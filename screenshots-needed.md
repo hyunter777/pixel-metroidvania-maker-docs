@@ -1,6 +1,6 @@
 # Screenshot and diagram inventory
 
-All 36 image slots are listed below. Each lives under `docs/assets/<asset-id>.png` once prepared by the PM.
+All image slots are listed below. Each lives under `docs/assets/<asset-id>.png` once prepared by the PM.
 
 | Asset id | Status | Used on | What to show |
 |---|---|---|---|
@@ -42,3 +42,11 @@ All 36 image slots are listed below. Each lives under `docs/assets/<asset-id>.pn
 | `ref-faq` | needed | `reference/faq.md` | Studio window |
 | `ref-troubleshooting` | needed | `reference/troubleshooting.md` | Console with no errors after import |
 | `ref-changelog` | needed | `reference/changelog.md` | Title screen |
+| `studio-people` | done | `studio/people.md` | People page with a person picked |
+| `studio-request` | done | `studio/people.md` | People page with a request picked |
+| `studio-own-enemy` | done | `studio/own-enemies.md` | Enemies page with the Dusk Ronin picked |
+| `studio-own-frames` | done | `studio/own-enemies.md` | The frame cards of the Dusk Ronin |
+| `world-own-enemy` | done | `studio/own-enemies.md` | The hero fighting the Dusk Ronin |
+| `world-people` | done | `world/people-and-requests.md` | A talk, an offer, the message after it and the request list |
+| `world-village` | done | `world/people-and-requests.md` | The Lantern Village |
+| `hero-motions` | done | `getting-started/controls.md` | Guard, heal, wall slide and wall jump |

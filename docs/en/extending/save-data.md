@@ -25,7 +25,7 @@ The game saves each slot as a plain JSON file. This page describes the file, its
 
 | Field | Meaning |
 | --- | --- |
-| `version` | Format version of the file. The current version is 5. |
+| `version` | Format version of the file. The current version is 6. |
 | `worldTitle` | Title of the world the slot belongs to. |
 | `roomId`, `x`, `y`, `facing` | Where the hero stands and which way the hero faces. |
 | `maxHealth`, `health` | Hearts owned and hearts filled. |
@@ -48,6 +48,9 @@ The game saves each slot as a plain JSON file. This page describes the file, its
 | `openedChests` | Opened chests, by save id (version 4). |
 | `keys` | Key colours the hero holds, for example `"red"` (version 5). |
 | `stones` | Save stones the hero has used, by save id; these are the fast-travel points (version 5). Opened doors and pulled levers go in `openedGates`, taken keys in `taken`. |
+| `met` | People the hero has spoken to, by person id (version 6). |
+| `requests` | Requests taken: the id, whether it is accepted and done, and how many enemies were beaten for it (version 6). |
+| `requestItems` | Request items picked up, by save id (version 6). A vessel given as a reward goes in `taken` as `request_` plus the request's id. |
 
 ### Save ids
 
@@ -55,15 +58,15 @@ An object's save id is the id the Studio gave it when you placed it, such as `re
 
 ## Versions and safety
 
-- **Version.** `SaveData.CurrentVersion` is 5. A file without a `version` key counts as version 1.
-- **Upgrade.** `Migrate` upgrades an older file in memory when it is read, one version at a time. The step from version 1 to version 2 gave play time and the timestamp their own fields. The step from version 2 to version 3 starts `mana` at 0, `brokenWalls` empty, `cleared` off and `clearSeconds` at 0. The step from version 3 to version 4 starts `gold` at 0 and the gear lists and `openedChests` empty, with the starting weapon in hand. The step from version 4 to version 5 starts `keys` and `stones` empty.
+- **Version.** `SaveData.CurrentVersion` is 6. A file without a `version` key counts as version 1.
+- **Upgrade.** `Migrate` upgrades an older file in memory when it is read, one version at a time. The step from version 1 to version 2 gave play time and the timestamp their own fields. The step from version 2 to version 3 starts `mana` at 0, `brokenWalls` empty, `cleared` off and `clearSeconds` at 0. The step from version 3 to version 4 starts `gold` at 0 and the gear lists and `openedChests` empty, with the starting weapon in hand. The step from version 4 to version 5 starts `keys` and `stones` empty. The step from version 5 to version 6 starts `met`, `requests` and `requestItems` empty.
 - **Newer files.** A file with a version above the build's is refused and left untouched, so an older build does not wipe a newer save by reading it. The Console shows a warning with both version numbers, and the slot list shows the slot as BROKEN.
 - **Safe writes.** A save first writes `slotN.json.tmp`, copies the current file to `slotN.json.bak`, then puts the new file in place.
 - **Broken files.** A slot that does not parse falls back to its `.bak` copy, with a warning in the Console. The title menu shows an unreadable slot as BROKEN.
 
 The slot list on the title screen shows each slot's room, play time and completion percentage, and `CLEAR` once the ending was reached.
 
-Most changes reach the slot file at a save stone. A broken secret wall, an opened shortcut door, an opened chest and gear found or bought are written to the slot file at once, and so is a beaten boss. The Ending Altar saves the whole game.
+Most changes reach the slot file at a save stone. A broken secret wall, an opened shortcut door, an opened chest, gear found or bought and every step of a request are written to the slot file at once, and so is a beaten boss. The Ending Altar saves the whole game.
 
 ## Workflow: add a field
 
@@ -72,11 +75,11 @@ Most changes reach the slot file at a save stone. A broken secret wall, an opene
 3. Add a `case` for the previous version to `Migrate` that fills the field for older files:
 
     ```csharp
-    public const int CurrentVersion = 6;
-    public int deaths;                     // version 6
+    public const int CurrentVersion = 7;
+    public int deaths;                     // version 7
 
     // in Migrate:
-    case 5:     // 5 -> 6: deaths start at zero
+    case 6:     // 6 -> 7: deaths start at zero
         d.deaths = 0;
         break;
     ```
@@ -92,7 +95,7 @@ The slot list on the title screen, with room, play time and completion for each 
 
 1. Play the sample game, save at a save stone, and quit.
 2. Press **Open Save Folder** on the Studio's Settings page and open `slot0.json` (or the slot you used).
-3. The file shows `"version": 4`, your room id, your `mana`, your `gold` and the ids of what you collected.
+3. The file shows `"version": 6`, your room id, your `mana`, your `gold` and the ids of what you collected.
 
 ## Related pages
 

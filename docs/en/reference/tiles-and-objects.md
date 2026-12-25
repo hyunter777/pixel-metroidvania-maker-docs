@@ -8,7 +8,7 @@ Every room is made of tiles and objects. This page lists each tile character wit
 
 ## Where it is
 
-- The palette is on the [Room](../studio/room.md) page, in groups: Terrain, Objects, Enemies, Bosses, Devices, Built and Relics.
+- The palette is on the [Room](../studio/room.md) page, in groups: Terrain, Objects, Enemies, Bosses, Devices, Built, Story and Relics.
 - In the world asset, each room stores its tiles as text rows (`RoomData.rows`, top row first) and its objects as a list (`RoomData.entities`) with a kind, a tile position (`x` from the left, `y` up from the bottom) and an id.
 - Code: `Assets/PixelMetroidvania/Runtime/Data/WorldData.cs` (the `EntityKind` enum and `RoomData`).
 
@@ -69,6 +69,10 @@ The number is the value stored in the world asset; the list only grows at the en
 | 33 | `SpearMonk` | Spear monk (Enemies) | Keeps its distance, thrusts and sweeps, and leaps back after two hits. 5 hits. | None |
 | 34 | `AxeRaider` | Raider (Enemies) | Runs in; its big blows go on when it is hit. 8 hits. | None |
 | 35 | `Captain` | Boss 3 (Bosses) | The Banner Captain: cuts, dashes and an overhead with floor waves. Seals the room while the fight lasts. 40 hits. | `boss_<room id>` |
+| 36 | `Person` | Person (Story) | Someone from the People page: talks, trades and gives requests. Up in front of them. | None; the save keeps the person's own id |
+| 37 | `Sign` | Sign (Story) | Up in front of it reads its text, one page per line. | None |
+| 38 | `RequestItem` | Request item (Story) | An item a Bring request asks for. Walking into it takes it. | `request_item_<room id>` |
+| 39 | `OwnFighter` | The name you gave it (Enemies) | An enemy you made from a kit fighter. See [Making your own enemies](../studio/own-enemies.md). | None |
 
 The **Structure** object (Built group, number 31) is a picture of the room's biome: a hall, a gate, a bridge arch. Its **Piece** names the picture and **In front** draws it in front of the hero. It has no collision and no save id, and it stands on rock as well as in air. See [Built paths and structures](../world/built-paths.md).
 
@@ -91,7 +95,7 @@ Save id rules:
 ## Workflow
 
 1. Open the **Room** page and select a room.
-2. Pick a group (Terrain, Objects, Enemies, Bosses, Relics) and a brush.
+2. Pick a group and a brush.
 3. Left drag to place tiles, or click once to place an object.
 4. Click an object to pick it and read its **X**, **Y** and **Save id** in the side panel.
 

@@ -31,10 +31,13 @@ Two rules: keep the file names, and keep the pixel size. A missing file leaves i
 | --- | --- | --- |
 | `Art/Hero/run`, `jump`, `dash`, `attack`, `combo` | `run_00.png`, `jump_00.png`, `dash_00.png`, `attack_00.png`, `combo_00.png`, ... | The hero's main actions. A `combo` folder of 20 or more frames gives each move its own frames: 0-4 the second hit (the cut lands on frame 3), 5-11 the finisher (it lands on frame 8), 12-15 the up slash, 16-17 the thrust for the Spirit Bolt and the plunge. A folder of 19 frames or fewer shares frames between the moves. |
 | `Art/Hero/idle`, `hurt`, `land` | `idle_00.png`, `hurt_00.png`, `land_00.png`, ... | Breathing loop, flinch, landing crouch. An empty folder makes the hero reuse frames of other actions. |
-| `Art/Hero/hero_frames.json` | entries `run`, `jump`, `dash`, `attack`, `combo`, `idle`, `hurt`, `land` | Each entry holds `cell` (frame size), `anchor` (feet position in pixels from the top left) and `frames`. |
+| `Art/Hero/guard` | `guard_00.png`, ... 12 frames | 0-2 raise the sword, 3-8 hold (looped), 9-11 a blocked blow. Empty: the ready pose of the swing, with a shield. |
+| `Art/Hero/heal` | `heal_00.png`, ... 13 frames | 0-2 kneel, 3-10 hold (looped), 11-12 rise. Empty: the landing crouch. |
+| `Art/Hero/wall_slide`, `wall_jump`, `down` | `wall_slide_00.png`, `wall_jump_00.png`, `down_00.png`, ... | Sliding down a wall (looped), kicking off it, and the fall when the last heart is lost (its last frame is held). Empty: falling, rising and flinch frames. |
+| `Art/Hero/hero_frames.json` | one entry per folder above | Each entry holds `cell` (frame size), `anchor` (feet position in pixels from the top left) and `frames`. |
 | `Art/Tiles` | `world_tiles.png`, `world_tiles_cave.png`, `world_tiles_ruins.png`, `world_tiles_forest.png`, `world_tiles_bamboo.png`, `world_tiles_temple.png` | Keep, Cave, Ruins, Forest, Bamboo and Temple tile sheets; layout below. |
 | `Art/Tiles` (built pieces) | `world_masonry_<biome>` (256 x 256), `world_masonry_rim_<biome>` (128 x 48, laid out like the rock rim), `world_walkway_<biome>` (64 x 16: middle, left end, right end, alone), `world_roof_<biome>` (64 x 32: the roof row, then the eaves row), `world_posts_<biome>` (48 x 16: top, shaft, foot) | Built pieces of the Bamboo and Temple biomes. See [Built paths and structures](../world/built-paths.md). |
-| `Art/Decor/<Biome>/Structures` | any `.png` | The pictures of the Structure brush, at 16 pixels per tile; each stands on its bottom middle. |
+| `Art/Decor/<Biome>/Structures` | any `.png` | The pictures of the Structure brush, at 16 pixels per tile; each stands on its bottom middle. The **Piece Lights** list of `ArtSet.asset` gives a lantern or a lit window its glow. |
 | `Art/Backgrounds` | `bg_sky`, `bg_far`, `bg_near`, plus `_cave` and `_ruins` versions; `bg_forest_sky`, `_clouds`, `_hills`, `_far`, `_mid`, `_near`; `bg_sky`, `bg_far`, `bg_mid`, `bg_near`, `bg_front` with `_bamboo` and `_temple` | They repeat sideways, so the left and right edges must match. |
 | `Art/Enemies` | `crawler_N`, `flyer_N`, `brute_N`, `warden_N`, `spitter_N`, `knight_N`, `harrier_N`, `bolt_N` | Basic frames. The bolt (the projectile of the Spitter and the Harrier) uses only these. |
 | `Art/Enemies/Brute` | `walk`, `windup`, `charge`, `hurt`, `death` folders and `brute_frames.json` | The charge starts on wind-up frame 7. |
@@ -55,6 +58,10 @@ Two rules: keep the file names, and keep the pixel size. A missing file leaves i
 | `Art/Vfx` | `<category>_<name>.png` with a `.json` of the same name | The twelve effect sheets; see below. |
 
 Frames inside an enemy motion folder are named like the hero's: `Art/Enemies/Brute/walk/walk_00.png`, and so on. An enemy with an empty motion folder falls back to its basic frames.
+
+## People
+
+The pictures of the sample people are in `Art/People/<name>`: an `idle` folder with the standing frames and a `portrait.png`. **Rebuild Art Set** imports them; which person uses which pictures is set on the [People](../studio/people.md) page.
 
 ## Tile sheet layout
 

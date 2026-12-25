@@ -13,7 +13,8 @@ This page lists what the kit contains: the game, the sample world and the Studio
 | Gates | A doorway can need an ability: crystal wall (Dash), wind seal (Air), thorn seal (Claw), cracked floor (Strike), rune seal (Bolt) |
 | Secrets and shortcuts | Secret walls that break under the sword; shortcut doors that open from one side only |
 | World devices | Red, blue and gold keys and locked doors; levers and iron doors; moving and crumbling platforms; fast travel between save stones |
-| Enemies | Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp, Bog Leaper, and three fighters: Samurai, Spear Monk, Axe Raider |
+| Enemies | Crawler, Flyer, Brute, Spitter, Shield Knight, Bone Archer, Lantern Wisp, Bog Leaper, and three fighters: Samurai, Spear Monk, Axe Raider. Each fighter can be copied into an [enemy of your own](../studio/own-enemies.md) without code |
+| People and story | People with lines that change as the game goes on, signs to read, traders, and requests to bring something or defeat enemies, paid with gold, gear or a vessel; a list of requests in the pause menu. See [People and requests](../world/people-and-requests.md) |
 | Bosses | Gate Warden (ground, hammer, shockwaves, leap), Cinder Harrier (air, dives, bolt volleys) and Banner Captain (a sword duel with cuts, dashes and floor waves), each with a second phase; the room seals during the fight |
 | Pickups | Save stones (save, heal, respawn point), heart vessels (one more heart), sword shards (more sword damage), mana vessels (more mana), relics; mana and health orbs dropped by enemies |
 | Run mode | Runs made fresh from rooms marked as templates: floors of rooms side by side, a boss at the bottom, a fall ends the run; souls buy upgrades that last; seeds and records |
@@ -25,7 +26,7 @@ This page lists what the kit contains: the game, the sample world and the Studio
 
 ## The sample world
 
-40 rooms in six biomes, seven save stones, five relics, five heart vessels, two sword shards, two mana vessels, five secret walls, three shortcut doors, three bosses and the Ending Altar, plus eleven pieces of gear, thirteen chests, a merchant and two elites, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
+41 rooms in six biomes, eight save stones, five relics, five heart vessels, two sword shards, two mana vessels, five secret walls, three shortcut doors, three bosses and the Ending Altar, plus eleven pieces of gear, thirteen chests, two merchants and two elites, a village with five people and two requests, and the Lock Vault with a key, a locked door, a lever, an iron door, a moving and a crumbling platform. Sixteen rooms are run templates for three run floors. See [Sample game](../getting-started/sample-game.md).
 
 ## The Studio
 
@@ -33,7 +34,8 @@ This page lists what the kit contains: the game, the sample world and the Studio
 |---|---|
 | Map | Zoomable map of the world; add, move, delete and link rooms; set gates and shortcut doors |
 | Room | Tiles, secret walls and objects (chests, merchants, elites included) with a preview in the game's own tiles |
-| Enemies | Enemy and boss cards; drops and gold per enemy; fight a boss at once; boss numbers |
+| Enemies | Enemy and boss cards; drops and gold per enemy; fight a boss at once; boss numbers; your own enemies made from the kit's fighters |
+| People | Who talks, what they say and sell, and the requests they give |
 | Gear | Weapons, sub-weapons and charms with their numbers and prices; where each is found; each merchant's stock |
 | Run | Rooms used as run templates with their doorways, floors, start, souls, upgrades, a seed preview and a run play test |
 | Check | Problems, completion table, route, the secrets, shortcuts and ending table, and gear and gold |
@@ -44,9 +46,9 @@ Six [room templates](../studio/templates.md) ship with the kit, and any room can
 
 ## Figure
 
-![Four game screens: the Bamboo Grove, the Mountain Temple, the map screen and a boss fight.](../../assets/feature-tour.png)
+![Four game screens: the Bamboo Grove, the Lantern Village, a request on its scroll and a boss fight.](../../assets/feature-tour.png)
 
-The game: combat, a gate, the map and a boss.
+The game: an outdoor room, a village, a request and a boss.
 
 ## Related pages
 
